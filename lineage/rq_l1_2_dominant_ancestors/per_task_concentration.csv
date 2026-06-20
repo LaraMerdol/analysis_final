@@ -1,0 +1,64 @@
+se_task,n_derived_models,n_base_models,HHI,HHI_classification,top_1_model,top_1_count,top_1_pct,top_1_coverage_pct,top_3_coverage_pct,top_5_coverage_pct,top_10_coverage_pct
+quality management,1,1,1.0,Highly concentrated,Qwen/Qwen2.5-7B,1,100.0,100.0,100.0,100.0,100.0
+preventive maintenance,1,1,1.0,Highly concentrated,mistralai/Mistral-7B-v0.3,1,100.0,100.0,100.0,100.0,100.0
+corrective maintenance,1,1,1.0,Highly concentrated,Qwen/Qwen2.5-7B,1,100.0,100.0,100.0,100.0,100.0
+coreference detection,1,1,1.0,Highly concentrated,distilbert/distilbert-base-cased,1,100.0,100.0,100.0,100.0,100.0
+structural design,1,1,1.0,Highly concentrated,meta-llama/Llama-3.1-8B,1,100.0,100.0,100.0,100.0,100.0
+functional requirement,2,1,1.0,Highly concentrated,DeepPavlov/rubert-base-cased,2,100.0,100.0,100.0,100.0,100.0
+requirements engineering,1,1,1.0,Highly concentrated,google-bert/bert-base-uncased,1,100.0,100.0,100.0,100.0,100.0
+log parsing,1,1,1.0,Highly concentrated,deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,1,100.0,100.0,100.0,100.0,100.0
+security design,1,1,1.0,Highly concentrated,Salesforce/codet5p-220m,1,100.0,100.0,100.0,100.0,100.0
+specification generation,2,1,1.0,Highly concentrated,openai/gpt-oss-20b,2,100.0,100.0,100.0,100.0,100.0
+code coverage prediction,1,1,1.0,Highly concentrated,google-bert/bert-base-uncased,1,100.0,100.0,100.0,100.0,100.0
+code clone detection,1,1,1.0,Highly concentrated,Salesforce/codet5-base,1,100.0,100.0,100.0,100.0,100.0
+bug prediction,1,1,1.0,Highly concentrated,meta-llama/Llama-3.1-8B,1,100.0,100.0,100.0,100.0,100.0
+bug localization,1,1,1.0,Highly concentrated,meta-llama/Meta-Llama-3-8B-Instruct,1,100.0,100.0,100.0,100.0,100.0
+requirements analysis,3,2,0.5556,Highly concentrated,meta-llama/Llama-3.1-8B,2,66.7,66.67,100.0,100.0,100.0
+use cases generation,2,2,0.5,Highly concentrated,google/gemma-2b,1,50.0,50.0,100.0,100.0,100.0
+gui testing,2,2,0.5,Highly concentrated,HelloKKMe/GTA1-7B,1,50.0,50.0,100.0,100.0,100.0
+software security,2,2,0.5,Highly concentrated,Qwen/Qwen2.5-32B,1,50.0,50.0,100.0,100.0,100.0
+decompilation,2,2,0.5,Highly concentrated,LLM4Binary/llm4decompile-22b-v2,1,50.0,50.0,100.0,100.0,100.0
+requirements classification,4,2,0.5,Highly concentrated,DeepPavlov/rubert-base-cased,2,50.0,50.0,100.0,100.0,100.0
+code comment generation,4,3,0.375,Highly concentrated,google-t5/t5-base,2,50.0,50.0,100.0,100.0,100.0
+api recommendation,5,3,0.36,Highly concentrated,FacebookAI/roberta-base,2,40.0,40.0,100.0,100.0,100.0
+requirements specification,3,3,0.3333,Highly concentrated,FacebookAI/roberta-base,1,33.3,33.33,100.0,100.0,100.0
+system requirement,3,3,0.3333,Highly concentrated,Qwen/Qwen2.5-14B,1,33.3,33.33,100.0,100.0,100.0
+software architecture,3,3,0.3333,Highly concentrated,Qwen/Qwen2.5-32B,1,33.3,33.33,100.0,100.0,100.0
+testing automation,3,3,0.3333,Highly concentrated,microsoft/Phi-3-mini-4k-instruct,1,33.3,33.33,100.0,100.0,100.0
+type inference,3,3,0.3333,Highly concentrated,Qwen/Qwen2.5-1.5B,1,33.3,33.33,100.0,100.0,100.0
+software quality,3,3,0.3333,Highly concentrated,BAAI/bge-base-en-v1.5,1,33.3,33.33,100.0,100.0,100.0
+quality assurance,10,6,0.3,Highly concentrated,google-bert/bert-base-uncased,5,50.0,50.0,70.0,90.0,100.0
+instruction generation,5,4,0.28,Highly concentrated,ibm-granite/granite-20b-code-base-8k,2,40.0,40.0,80.0,100.0,100.0
+software design,4,4,0.25,Highly concentrated,Salesforce/codet5-base,1,25.0,25.0,75.0,100.0,100.0
+construction for security,15,8,0.2267,Moderately concentrated,Qwen/Qwen2.5-3B,6,40.0,40.0,66.67,80.0,100.0
+security testing,7,5,0.2245,Moderately concentrated,Qwen/Qwen2.5-3B,2,28.6,28.57,71.43,100.0,100.0
+software testing,5,5,0.2245,Moderately concentrated,meta-llama/CodeLlama-34b-hf,2,40.0,28.57,71.43,100.0,100.0
+software maintenance,6,5,0.2222,Moderately concentrated,FacebookAI/roberta-base,2,33.3,33.33,66.67,100.0,100.0
+software requirement,6,5,0.2222,Moderately concentrated,DeepPavlov/rubert-base-cased,2,33.3,33.33,66.67,100.0,100.0
+code representation,10,6,0.22,Moderately concentrated,FacebookAI/roberta-base,3,30.0,30.0,70.0,90.0,100.0
+program repair,5,5,0.2,Moderately concentrated,Qwen/Qwen2.5-1.5B,1,20.0,20.0,60.0,100.0,100.0
+architectural design,2,5,0.2,Moderately concentrated,Qwen/Qwen3-4B-Base,1,50.0,20.0,60.0,100.0,100.0
+test generation,8,7,0.16,Moderately concentrated,Salesforce/codet5p-220m,2,25.0,20.0,60.0,80.0,100.0
+code summarization,24,13,0.1354,Unconcentrated,Salesforce/codet5-base,6,25.0,25.0,54.17,66.67,87.5
+static analysis,21,13,0.1247,Unconcentrated,Qwen/Qwen2.5-7B,5,23.8,23.81,52.38,61.9,85.71
+defect detection,14,12,0.102,Unconcentrated,microsoft/codebert-base,3,21.4,21.43,35.71,50.0,85.71
+system design,18,12,0.0988,Unconcentrated,deepseek-ai/deepseek-coder-6.7b-base,3,16.7,16.67,38.89,61.11,88.89
+information security,33,19,0.0964,Unconcentrated,meta-llama/Llama-3.1-8B,7,21.2,21.21,45.45,57.58,72.73
+program synthesis,41,22,0.0958,Unconcentrated,Salesforce/codegen-350M-multi,10,24.4,24.39,41.46,53.66,70.73
+code editing,35,17,0.0857,Unconcentrated,Qwen/Qwen2.5-1.5B,6,17.1,17.14,40.0,54.29,80.0
+rapid prototyping,14,14,0.0802,Unconcentrated,Qwen/Qwen2.5-7B,2,14.3,11.11,33.33,50.0,77.78
+cybersecurity,28,18,0.0791,Unconcentrated,meta-llama/Llama-3.1-8B,4,14.3,14.29,39.29,53.57,71.43
+design pattern,18,15,0.0748,Unconcentrated,01-ai/Yi-Coder-9B,2,11.1,10.53,31.58,47.37,73.68
+vulnerability detection,35,20,0.0678,Unconcentrated,Qwen/Qwen2.5-7B,4,11.4,11.43,31.43,48.57,71.43
+code translation,35,21,0.0661,Unconcentrated,ibm-granite/granite-20b-code-base-8k,4,11.4,11.43,34.29,45.71,68.57
+sentiment analysis,26,20,0.0651,Unconcentrated,google-bert/bert-base-uncased,4,15.4,15.38,30.77,42.31,61.54
+code search,51,27,0.0588,Unconcentrated,nreimers/MiniLM-L6-H384-uncased,7,13.7,13.73,31.37,43.14,64.71
+code understanding,60,32,0.0567,Unconcentrated,Qwen/Qwen1.5-0.5B,8,13.3,13.33,31.67,45.0,61.67
+verification,36,27,0.054,Unconcentrated,meta-llama/Llama-3.1-8B,5,13.9,13.89,30.56,38.89,52.78
+debugging,16,22,0.0496,Unconcentrated,deepseek-ai/deepseek-coder-7b-instruct-v1.5,2,12.5,8.0,24.0,32.0,52.0
+data analysis,110,66,0.0437,Unconcentrated,Qwen/Qwen2.5-14B,20,18.2,16.26,27.64,34.15,45.53
+code review,55,37,0.0407,Unconcentrated,Qwen/Qwen2.5-7B,6,10.9,10.91,23.64,34.55,50.91
+logging,39,34,0.0335,Unconcentrated,distilbert/distilbert-base-uncased,3,7.7,7.69,17.95,25.64,38.46
+code completion,378,237,0.0149,Unconcentrated,infly/OpenCoder-1.5B-Base,29,7.7,5.65,15.2,21.05,31.19
+coding,880,254,0.013,Unconcentrated,Qwen/Qwen2.5-7B,47,5.3,5.0,11.7,16.38,26.81
+code generation,1886,546,0.0119,Unconcentrated,Qwen/Qwen2.5-7B,80,4.2,3.79,10.71,16.53,27.85

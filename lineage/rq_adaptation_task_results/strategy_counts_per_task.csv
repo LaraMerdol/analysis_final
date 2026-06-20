@@ -1,0 +1,71 @@
+task_id,Original,Fine-tuned,Quantized,Adapter,Merge,Mixed,total,task_name
+api recommendation,1,5,0,0,0,0,6,api recommendation
+architectural design,1,1,0,0,1,0,3,architectural design
+architecture pattern,3,0,0,0,0,0,3,architecture pattern
+bug localization,0,1,0,1,0,0,2,bug localization
+bug prediction,0,1,0,0,0,0,1,bug prediction
+code clone detection,3,1,1,0,0,0,5,code clone detection
+code comment generation,2,4,0,0,0,0,6,code comment generation
+code completion,141,195,173,19,6,0,534,code completion
+code coverage prediction,0,1,0,0,0,0,1,code coverage prediction
+code editing,7,16,16,3,0,0,42,code editing
+code generation,635,1060,775,95,70,0,2635,code generation
+code recommendation,2,0,0,0,0,0,2,code recommendation
+code representation,8,8,2,0,0,0,18,code representation
+code review,25,30,9,18,0,0,82,code review
+code search,25,28,8,17,1,0,79,code search
+code summarization,21,23,2,1,0,0,47,code summarization
+code translation,42,28,8,2,0,0,80,code translation
+code understanding,43,39,22,4,1,0,109,code understanding
+coding,193,467,441,25,21,0,1147,coding
+construction for security,3,4,4,7,0,0,18,construction for security
+coreference detection,0,0,1,0,0,0,1,coreference detection
+corrective maintenance,0,1,0,0,0,0,1,corrective maintenance
+cybersecurity,15,13,13,2,0,0,43,cybersecurity
+data analysis,35,66,33,4,8,0,146,data analysis
+debugging,11,8,3,5,3,0,30,debugging
+decompilation,7,0,1,1,0,0,9,decompilation
+defect detection,8,13,2,0,0,0,23,defect detection
+design pattern,1,13,3,0,2,0,19,design pattern
+duplicate bug report detection,1,0,0,0,0,0,1,duplicate bug report detection
+exploratory testing,1,0,0,0,0,0,1,exploratory testing
+functional requirement,1,2,0,0,0,0,3,functional requirement
+gui testing,1,1,1,0,0,0,3,gui testing
+information security,8,15,9,9,0,0,41,information security
+instruction generation,7,3,0,2,0,0,12,instruction generation
+log parsing,0,1,0,0,0,0,1,log parsing
+logging,18,26,5,7,1,0,57,logging
+preventive maintenance,0,1,0,0,0,0,1,preventive maintenance
+program repair,5,9,0,0,0,0,14,program repair
+program synthesis,40,19,21,1,0,0,81,program synthesis
+quality assurance,1,10,0,0,0,0,11,quality assurance
+quality management,0,0,1,0,0,0,1,quality management
+rapid prototyping,0,3,7,3,1,0,14,rapid prototyping
+requirements analysis,1,3,0,0,0,0,4,requirements analysis
+requirements classification,2,4,0,0,0,0,6,requirements classification
+requirements engineering,3,1,0,0,0,0,4,requirements engineering
+requirements specification,1,3,0,0,0,0,4,requirements specification
+requirements validation,2,0,0,0,0,0,2,requirements validation
+security design,0,1,0,0,0,0,1,security design
+security testing,0,4,0,3,0,0,7,security testing
+sentiment analysis,19,21,4,0,1,0,45,sentiment analysis
+software architecture,0,3,0,0,0,0,3,software architecture
+software design,0,3,1,0,0,0,4,software design
+software implementation,1,0,0,0,0,0,1,software implementation
+software maintenance,3,6,0,0,0,0,9,software maintenance
+software quality,1,3,1,0,0,0,5,software quality
+software requirement,4,6,0,0,0,0,10,software requirement
+software security,1,1,0,1,0,0,3,software security
+software testing,1,3,2,0,0,0,6,software testing
+specification generation,0,0,2,0,0,0,2,specification generation
+static analysis,4,13,3,6,0,0,26,static analysis
+structural design,0,1,0,0,0,0,1,structural design
+system design,20,9,7,2,1,0,39,system design
+system requirement,0,1,2,0,0,0,3,system requirement
+test generation,7,5,2,1,0,0,15,test generation
+testing automation,2,2,1,0,0,0,5,testing automation
+type inference,1,2,1,0,0,0,4,type inference
+use cases generation,1,1,1,0,0,0,3,use cases generation
+verification,19,17,8,11,0,0,55,verification
+vulnerability detection,22,29,3,3,0,0,57,vulnerability detection
+vulnerability management,1,0,0,0,0,0,1,vulnerability management

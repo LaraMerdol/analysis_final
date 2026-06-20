@@ -1,0 +1,603 @@
+base_model,family,n_derived_models,share_pct,rank,n_tasks,tasks
+allenai/OLMo-7B,AllenAI,5,0.16,126,3,code completion; code generation; information security
+allenai/Olmo-3-1025-7B,AllenAI,2,0.07,290,1,code generation
+allenai/OLMoE-1B-7B-0924,AllenAI,1,0.03,460,1,code generation
+allenai/Olmo-3-1125-32B,AllenAI,1,0.03,461,1,code generation
+BAAI/bge-base-en-v1.5,BAAI,1,0.03,394,2,software quality; verification
+BAAI/bge-m3,BAAI,1,0.03,407,1,sentiment analysis
+facebook/bart-large,BART,3,0.1,185,3,code generation; instruction generation; rapid prototyping
+uclanlp/plbart-base,BART,1,0.03,382,1,code translation
+facebook/bart-base,BART,1,0.03,506,1,logging
+google-bert/bert-base-uncased,BERT,23,0.75,31,12,code coverage prediction; code generation; construction for security; debugging; information security; logging; quality assurance; requirements classification; requirements engineering; security testing; sentiment analysis; software maintenance
+answerdotai/ModernBERT-base,BERT,6,0.2,93,5,cybersecurity; data analysis; logging; sentiment analysis; verification
+google-bert/bert-base-multilingual-cased,BERT,2,0.07,228,3,functional requirement; requirements classification; software requirement
+google-bert/bert-base-cased,BERT,2,0.07,239,2,logging; sentiment analysis
+answerdotai/ModernBERT-large,BERT,2,0.07,286,2,requirements specification; sentiment analysis
+GroNLP/bert-base-dutch-cased,BERT,1,0.03,429,1,software requirement
+sentence-transformers/bert-base-nli-mean-tokens,BERT,1,0.03,438,1,sentiment analysis
+albert/albert-base-v2,BERT,1,0.03,459,1,logging
+google-bert/bert-large-uncased,BERT,1,0.03,495,1,sentiment analysis
+bigscience/bloom,BLOOM,10,0.33,62,3,code generation; program synthesis; rapid prototyping
+bigscience/bloomz-7b1-mt,BLOOM,2,0.07,307,2,code generation; program synthesis
+bigscience/bloomz-3b,BLOOM,1,0.03,525,1,program synthesis
+baichuan-inc/Baichuan-7B,Baichuan,1,0.03,522,1,coding
+ByteDance-Seed/Seed-Coder-8B-Base,ByteDance,4,0.13,162,3,code completion; code editing; code generation
+ByteDance-Seed/Seed-OSS-36B-Base,ByteDance,1,0.03,387,1,code generation
+ByteDance-Seed/Stable-DiffCoder-8B-Base,ByteDance,1,0.03,388,2,code editing; code generation
+huggingface/CodeBERTa-small-v1,CodeBERT,4,0.13,145,2,code completion; code search
+microsoft/graphcodebert-base,CodeBERT,2,0.07,242,2,code completion; vulnerability detection
+mrm8488/codebert2codebert-finetuned-code-defect-detection,CodeBERT,1,0.03,335,1,defect detection
+Salesforce/codegen-350M-nl,CodeGen,22,0.72,32,7,code completion; code generation; code understanding; coding; data analysis; program synthesis; rapid prototyping
+Salesforce/codegen-16B-nl,CodeGen,8,0.26,75,4,code completion; code generation; code understanding; program synthesis
+Salesforce/codegen-6B-nl,CodeGen,6,0.2,94,4,code completion; code generation; code understanding; program synthesis
+Salesforce/codegen-2B-nl,CodeGen,6,0.2,101,2,code generation; program synthesis
+Salesforce/codegen2-1B_P,CodeGen,2,0.07,298,1,program synthesis
+Salesforce/codegen2-16B_P,CodeGen,1,0.03,596,1,program synthesis
+Salesforce/codegen2-7B_P,CodeGen,1,0.03,598,1,program synthesis
+CohereLabs/c4ai-command-r-plus,Cohere,5,0.16,113,1,code completion
+CohereLabs/c4ai-command-r7b-arabic-02-2025,Cohere,3,0.1,190,1,code translation
+CohereLabs/c4ai-command-r-08-2024,Cohere,3,0.1,193,1,code completion
+CohereLabs/c4ai-command-a-03-2025,Cohere,2,0.07,285,2,code generation; code translation
+CohereLabs/c4ai-command-r-plus-08-2024,Cohere,2,0.07,287,1,code completion
+CohereLabs/c4ai-command-r-v01,Cohere,2,0.07,288,1,code completion
+microsoft/deberta-v3-small,DeBERTa,1,0.03,547,1,coreference detection
+deepseek-ai/deepseek-coder-6.7b-base,DeepSeek,39,1.27,18,8,code completion; code editing; code generation; code review; code search; coding; system design; vulnerability detection
+deepseek-ai/deepseek-coder-1.3b-base,DeepSeek,30,0.98,21,6,code completion; code editing; code generation; code understanding; coding; construction for security
+deepseek-ai/deepseek-coder-33b-base,DeepSeek,15,0.49,46,4,code completion; code generation; code review; debugging
+deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,DeepSeek,12,0.39,58,6,code completion; code generation; code translation; coding; program repair; program synthesis
+deepseek-ai/DeepSeek-V2,DeepSeek,8,0.26,78,2,code completion; code generation
+deepseek-ai/deepseek-llm-7b-base,DeepSeek,5,0.16,122,3,code generation; code summarization; debugging
+Yhhhhhhhhh/deepseeker-coder-6.7b-base-yh,DeepSeek,5,0.16,131,2,code generation; verification
+deepseek-ai/DeepSeek-V3-Base,DeepSeek,3,0.1,196,2,code completion; code generation
+deepseek-ai/DeepSeek-V3.2-Exp-Base,DeepSeek,3,0.1,197,2,code generation; system design
+deepseek-ai/deepseek-coder-5.7bmqa-base,DeepSeek,2,0.07,306,1,code completion
+baidu/ERNIE-4.5-21B-A3B-Thinking,ERNIE,3,0.1,181,2,code generation; coding
+baidu/ERNIE-4.5-0.3B-Paddle,ERNIE,1,0.03,523,2,code generation; data analysis
+LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct,EXAONE,1,0.03,316,1,coding
+LGAI-EXAONE/EXAONE-3.5-32B-Instruct,EXAONE,1,0.03,340,1,coding
+LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct,EXAONE,1,0.03,344,1,coding
+LGAI-EXAONE/EXAONE-4.0-32B,EXAONE,1,0.03,354,1,code generation
+EleutherAI/gpt-neo-125m,EleutherAI,7,0.23,86,4,code completion; code generation; coding; program synthesis
+EleutherAI/gpt-neo-1.3B,EleutherAI,3,0.1,189,2,code generation; coding
+vwxyzjn/EleutherAI_pythia-1b-deduped__sft__tldr,EleutherAI,1,0.03,408,1,code generation
+EleutherAI/pythia-160m,EleutherAI,1,0.03,415,2,code generation; code understanding
+EleutherAI/pythia-1b-deduped,EleutherAI,1,0.03,416,1,code generation
+EleutherAI/pythia-70m,EleutherAI,1,0.03,417,1,logging
+EleutherAI/pythia-14m,EleutherAI,1,0.03,449,1,logging
+eunyounglee/GPT-NeoX-1.3B-viet-final,EleutherAI,1,0.03,556,1,code completion
+tiiuae/falcon-7b,Falcon,5,0.16,117,2,coding; instruction generation
+tiiuae/Falcon3-7B-Base,Falcon,2,0.07,231,2,code generation; data analysis
+tiiuae/Falcon3-3B-Instruct,Falcon,1,0.03,390,2,program repair; software quality
+zai-org/GLM-4.5,GLM,26,0.85,26,2,code generation; coding
+zai-org/GLM-4.7-Flash,GLM,5,0.16,121,2,code generation; coding
+zai-org/glm-4-9b,GLM,4,0.13,170,2,code completion; code generation
+zai-org/GLM-4.5-Air,GLM,3,0.1,198,1,code generation
+zai-org/GLM-5,GLM,2,0.07,240,1,code generation
+zai-org/chatglm2-6b,GLM,1,0.03,396,4,code generation; code summarization; code translation; coding
+zai-org/GLM-4.5-Air-FP8,GLM,1,0.03,399,1,code generation
+zai-org/GLM-4.5-Air-Base,GLM,1,0.03,400,1,code generation
+zai-org/GLM-4-32B-Base-0414,GLM,1,0.03,402,1,code generation
+yhavinga/GLM-4.7-REAP-40p-GGUF,GLM,1,0.03,405,1,code generation
+openai/gpt-oss-120b,GPT-2,35,1.14,19,11,code completion; code generation; code summarization; coding; data analysis; program synthesis; rapid prototyping; specification generation; static analysis; test generation; verification
+openai-community/gpt2,GPT-2,27,0.88,25,10,code completion; code generation; code search; code summarization; coding; construction for security; logging; rapid prototyping; sentiment analysis; vulnerability detection
+openai-community/gpt2-large,GPT-2,1,0.03,428,1,code generation
+microsoft/CodeGPT-small-java-adaptedGPT2,GPT-2,1,0.03,594,1,code understanding
+google/gemma-7b,Gemma,24,0.78,29,9,code completion; code generation; code search; code understanding; coding; debugging; defect detection; rapid prototyping; use cases generation
+google/gemma-4-26B-A4B,Gemma,14,0.46,49,2,code completion; code generation
+google/codegemma-7b-it,Gemma,8,0.26,79,7,code completion; code generation; code review; code search; coding; cybersecurity; verification
+google/gemma-3-1b-pt,Gemma,6,0.2,95,5,code generation; code summarization; information security; static analysis; vulnerability detection
+google/gemma-2b-it,Gemma,6,0.2,97,4,code generation; code review; logging; security testing
+google/gemma-3-4b-pt,Gemma,6,0.2,107,5,code generation; code review; coding; static analysis; vulnerability detection
+google/gemma-2-2b,Gemma,5,0.16,138,2,code generation; information security
+google/gemma-3-270m,Gemma,3,0.1,172,2,code completion; code generation
+mradermacher/Gemma-3-Darkest-Horror-4B-it-i1-GGUF,Gemma,3,0.1,215,2,code generation; coding
+google/codegemma-1.1-7b-it,Gemma,2,0.07,245,2,code completion; code generation
+google/gemma-3-27b-pt,Gemma,2,0.07,267,3,code generation; coding; quality assurance
+google/gemma-2-9b,Gemma,2,0.07,276,2,code generation; system requirement
+google/gemma-2-27b,Gemma,2,0.07,278,1,code generation
+unsloth/codegemma-2b-bnb-4bit,Gemma,1,0.03,380,2,code completion; code generation
+google/gemma-3n-E4B,Gemma,1,0.03,520,2,code generation; data analysis
+mradermacher/Gemma-3-Darkest-Horror-PIT-OF-DAMNATION-4B-it-i1-GGUF,Gemma,1,0.03,563,2,code generation; coding
+ibm-granite/granite-20b-code-base-8k,Granite,15,0.49,48,8,code generation; code review; code translation; code understanding; coding; instruction generation; verification; vulnerability detection
+ibm-granite/granite-8b-code-base-4k,Granite,13,0.42,57,4,code generation; code translation; coding; vulnerability detection
+ibm-granite/granite-3b-code-base-2k,Granite,8,0.26,81,4,code generation; code translation; coding; vulnerability detection
+ibm-granite/granite-3.1-8b-base,Granite,7,0.23,91,4,code completion; code generation; code understanding; coding
+ibm-granite/granite-3.0-2b-base,Granite,6,0.2,106,2,code completion; coding
+ibm-granite/granite-4.0-h-small-base,Granite,6,0.2,108,1,code completion
+ibm-granite/granite-4.0-h-micro-base,Granite,5,0.16,110,1,code completion
+ibm-granite/granite-4.0-h-tiny-base,Granite,5,0.16,133,1,code completion
+ibm-granite/granite-8b-code-base-128k,Granite,4,0.13,140,5,code completion; code generation; code translation; coding; vulnerability detection
+ibm-granite/granite-4.0-micro-base,Granite,4,0.13,141,1,code completion
+ibm-granite/granite-3b-code-base-128k,Granite,4,0.13,148,4,code generation; code translation; coding; vulnerability detection
+ibm-granite/granite-4.0-1b-base,Granite,4,0.13,149,1,code completion
+ibm-granite/granite-4.0-h-350m-base,Granite,2,0.07,250,1,code completion
+ibm-granite/granite-4.0-h-1b-base,Granite,2,0.07,251,1,code completion
+ibm-granite/granite-4.0-350m-base,Granite,2,0.07,252,1,code completion
+ibm-granite/granite-3.0-8b-base,Granite,1,0.03,463,1,verification
+ibm-granite/granite-20b-code-instruct-r1.1,Granite,1,0.03,464,2,code generation; coding
+ibm-granite/granite-20b-code-base-r1.1,Granite,1,0.03,465,4,code generation; code translation; coding; vulnerability detection
+HuggingFaceTB/SmolLM2-360M,HuggingFace,2,0.07,295,2,code generation; logging
+HuggingFaceTB/SmolLM-135M,HuggingFace,2,0.07,296,2,code generation; coding
+HuggingFaceTB/SmolLM-1.7B,HuggingFace,2,0.07,297,3,code completion; code generation; coding
+HuggingFaceTB/SmolLM3-3B-Base,HuggingFace,2,0.07,305,2,code generation; logging
+HuggingFaceM4/siglip-so400m-14-980-flash-attn2-navit,HuggingFace,1,0.03,324,1,defect detection
+inclusionAI/Ling-mini-base-2.0-20T,InclusionAI,1,0.03,482,1,code generation
+inclusionAI/Ling-mini-base-2.0,InclusionAI,1,0.03,483,1,coding
+inclusionAI/Ling-flash-base-2.0,InclusionAI,1,0.03,484,1,code generation
+inclusionAI/Ling-Coder-lite-base,InclusionAI,1,0.03,485,1,coding
+docling-project/CodeFormula,InclusionAI,1,0.03,500,1,coding
+internlm/AlchemistCoder-DS-6.7B,InternLM,7,0.23,84,3,code generation; code review; coding
+internlm/AlchemistCoder-L-7B,InternLM,4,0.13,142,2,code generation; coding
+internlm/internlm2-base-20b,InternLM,2,0.07,253,1,data analysis
+internlm/internlm2-base-7b,InternLM,2,0.07,257,1,data analysis
+internlm/internlm2-chat-7b,InternLM,1,0.03,475,1,data analysis
+internlm/AlchemistCoder-CL-7B,InternLM,1,0.03,479,1,code generation
+JetBrains/Mellum-4b-base,JetBrains,1,0.03,345,1,code completion
+meta-llama/Llama-3.1-8B,LLaMA,121,3.95,2,20,bug prediction; code completion; code generation; code review; coding; construction for security; cybersecurity; data analysis; debugging; defect detection; information security; requirements analysis; sentiment analysis; software quality; software security; static analysis; test generation; testing automation; verification; vulnerability detection
+meta-llama/Llama-2-7b,LLaMA,43,1.41,15,9,code completion; code generation; code search; code summarization; code translation; code understanding; coding; cybersecurity; system design
+meta-llama/Llama-3.2-1B,LLaMA,30,0.98,22,5,code generation; code review; coding; cybersecurity; requirements specification
+meta-llama/Llama-3.1-70B,LLaMA,25,0.82,27,5,code completion; code generation; coding; data analysis; information security
+codellama/CodeLlama-34b-Instruct-hf,LLaMA,20,0.65,35,3,code completion; code generation; coding
+codellama/CodeLlama-7b-Instruct-hf,LLaMA,20,0.65,36,7,code completion; code generation; code review; coding; data analysis; program repair; static analysis
+codellama/CodeLlama-7b-hf,LLaMA,19,0.62,37,9,code completion; code generation; code review; coding; information security; logging; test generation; type inference; verification
+meta-llama/Llama-3.2-3B-Instruct,LLaMA,16,0.52,44,6,code generation; code translation; data analysis; information security; logging; structural design
+codellama/CodeLlama-13b-Instruct-hf,LLaMA,15,0.49,47,5,code completion; code generation; coding; cybersecurity; program repair
+meta-llama/Meta-Llama-3-8B-Instruct,LLaMA,14,0.46,50,8,bug localization; code completion; code generation; code review; coding; cybersecurity; data analysis; design pattern
+meta-llama/Meta-Llama-3-8B,LLaMA,13,0.42,55,9,code completion; code generation; coding; cybersecurity; data analysis; instruction generation; logging; security testing; sentiment analysis
+meta-llama/Llama-2-13b,LLaMA,10,0.33,64,3,code generation; code review; code summarization
+codellama/CodeLlama-13b-hf,LLaMA,9,0.29,74,4,code completion; code generation; coding; data analysis
+meta-llama/CodeLlama-7b-hf,LLaMA,7,0.23,87,3,code completion; coding; data analysis
+codellama/CodeLlama-70b-Instruct-hf,LLaMA,7,0.23,88,5,code completion; code editing; code generation; code review; coding
+TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T,LLaMA,7,0.23,90,4,code generation; code review; debugging; logging
+codellama/CodeLlama-34b-Python-hf,LLaMA,6,0.2,99,4,code completion; code generation; coding; static analysis
+codellama/CodeLlama-34b-hf,LLaMA,6,0.2,100,2,code completion; coding
+codellama/CodeLlama-70b-hf,LLaMA,6,0.2,102,2,code completion; program repair
+codellama/CodeLlama-7b-Python-hf,LLaMA,6,0.2,103,4,code completion; code generation; code understanding; coding
+NousResearch/Meta-Llama-3-8B,LLaMA,5,0.16,115,3,code completion; code generation; data analysis
+rombodawg/rombos_Replete-Coder-Llama3-8B,LLaMA,5,0.16,119,1,code translation
+meta-llama/Llama-3.1-405B,LLaMA,5,0.16,120,2,code generation; coding
+meta-llama/Llama-2-7b-chat-hf,LLaMA,5,0.16,125,5,code completion; code generation; code review; code summarization; coding
+meta-llama/Llama-3.2-3B,LLaMA,5,0.16,127,7,code completion; code generation; coding; debugging; decompilation; static analysis; verification
+codellama/CodeLlama-13b-Python-hf,LLaMA,5,0.16,128,3,code completion; code generation; coding
+meta-llama/Llama-2-13b-hf,LLaMA,5,0.16,134,2,code generation; code search
+EpistemeAI/Fireball-Meta-Llama-3.1-8B-Instruct-Agent-0.003-128K,LLaMA,5,0.16,137,3,code generation; coding; data analysis
+meta-llama/CodeLlama-13b-hf,LLaMA,4,0.13,146,3,code completion; software testing; test generation
+openlm-research/open_llama_3b_v2,LLaMA,4,0.13,156,1,code generation
+DavidAU/L3.2-Rogue-Creative-Instruct-Uncensored-Abliterated-7B,LLaMA,4,0.13,158,2,code generation; coding
+NousResearch/Llama-2-7b-hf,LLaMA,4,0.13,160,2,code generation; coding
+ajibawa-2023/Code-Llama-3-8B,LLaMA,3,0.1,176,1,code generation
+codellama/CodeLlama-70b-Python-hf,LLaMA,3,0.1,192,2,code completion; code generation
+meta-llama/CodeLlama-7b-Instruct-hf,LLaMA,3,0.1,210,5,bug localization; code completion; code search; debugging; program repair
+Sao10K/L3-8B-Stheno-v3.2,LLaMA,3,0.1,223,4,code completion; code generation; verification; vulnerability detection
+togethercomputer/LLaMA-2-7B-32K,LLaMA,2,0.07,232,1,code generation
+huggyllama/llama-7b,LLaMA,2,0.07,246,2,code generation; coding
+meta-llama/CodeLlama-13b-Instruct-hf,LLaMA,2,0.07,260,2,code completion; coding
+meta-llama/CodeLlama-34b-hf,LLaMA,2,0.07,266,2,code completion; code generation
+openlm-research/open_llama_3b,LLaMA,2,0.07,273,1,code generation
+NousResearch/Llama-2-7b-chat-hf,LLaMA,2,0.07,280,2,logging; vulnerability detection
+BEE-spoke-data/smol_llama-101M-GQA,LLaMA,2,0.07,281,1,code generation
+BEE-spoke-data/smol_llama-220M-GQA,LLaMA,2,0.07,282,1,code generation
+elyn-dev/Llama-3-Soliloquy-8B-v2,LLaMA,1,0.03,372,2,code completion; code generation
+vicgalle/Configurable-Llama-3-8B-v0.2,LLaMA,1,0.03,375,2,code completion; code generation
+uygarkurt/llama-3-merged-linear,LLaMA,1,0.03,377,2,code completion; code generation
+Blackroot/Llama-3-8B-Abomination-LORA,LLaMA,1,0.03,379,2,code completion; code generation
+vicgalle/Humanish-Roleplay-Llama-3.1-8B,LLaMA,1,0.03,383,2,code completion; code generation
+vicgalle/Configurable-Llama-3-8B-v0.3,LLaMA,1,0.03,391,2,code completion; code generation
+vicgalle/Roleplay-Hermes-3-Llama-3.1-8B,LLaMA,1,0.03,392,2,code completion; code generation
+Abdo36/MentalLORALLAMA3,LLaMA,1,0.03,397,2,code completion; code generation
+victunes/TherapyLlama-8B-v1,LLaMA,1,0.03,403,2,code completion; code generation
+vihangd/DopeyTinyLlama-1.1B-v1,LLaMA,1,0.03,410,2,debugging; logging
+theo77186/Llama-3-8B-Instruct-norefusal,LLaMA,1,0.03,411,2,code completion; code generation
+DavidAU/L3-Dark-Planet-8B-V2-Eight-Orbs-Of-Power,LLaMA,1,0.03,423,2,code completion; code generation
+Hastagaras/Halu-OAS-8B-Llama3,LLaMA,1,0.03,430,2,code completion; code generation
+prince-canuma/Llama-3-6B-v0,LLaMA,1,0.03,431,1,data analysis
+princeton-nlp/Llama-3-Instruct-8B-SimPO,LLaMA,1,0.03,432,2,code completion; code generation
+sequelbox/Llama2-70B-StellarBright,LLaMA,1,0.03,436,1,architectural design
+DavidAU/L3.1-RP-Hero-BigTalker-8B,LLaMA,1,0.03,445,2,code completion; code generation
+aifeifei798/DarkIdol-Llama-3.1-8B-Instruct-1.2-Uncensored,LLaMA,1,0.03,458,2,code generation; data analysis
+huggyllama/llama-13b,LLaMA,1,0.03,468,2,code generation; coding
+Undi95/Meta-Llama-3-8B-hf,LLaMA,1,0.03,476,2,code completion; code generation
+Undi95/Meta-Llama-3.1-8B-Claude,LLaMA,1,0.03,477,2,code completion; code generation
+WhiteRabbitNeo/Llama-3-WhiteRabbitNeo-8B-v2.0,LLaMA,1,0.03,478,1,cybersecurity
+inceptionai/Llama-3.1-Sherkala-8B-Chat,LLaMA,1,0.03,487,1,code generation
+herisan/llama-3-8b_mental_health_counseling_conversations,LLaMA,1,0.03,489,2,code completion; code generation
+cgato/L3-TheSpice-8b-v0.8.3,LLaMA,1,0.03,493,2,code completion; code generation
+cloudyu/Meta-Llama-3-8B-Instruct-DPO,LLaMA,1,0.03,494,2,code completion; code generation
+edumunozsala/TinyLlama-1431k-python-coder,LLaMA,1,0.03,501,1,coding
+gradientai/Meta-Llama-3-8B-bf16,LLaMA,1,0.03,513,1,cybersecurity
+axolotl-ai-co/llama-3-8b-chatml,LLaMA,1,0.03,519,1,cybersecurity
+baffo32/decapoda-research-llama-7B-hf,LLaMA,1,0.03,521,1,code generation
+TroyDoesAI/Mermaid-Llama-6.7B-RAG-Code-Instruct,LLaMA,1,0.03,527,1,code understanding
+NousResearch/Meta-Llama-3-8B-Instruct,LLaMA,1,0.03,531,2,code completion; code generation
+migtissera/Llama-3-8B-Synthia-v3.5,LLaMA,1,0.03,541,2,code completion; code generation
+MBZUAI/Llama-3-Nanda-10B-Chat,LLaMA,1,0.03,550,1,code generation
+NeverSleep/Llama-3-Lumimaid-8B-v0.1-OAS,LLaMA,1,0.03,555,2,code completion; code generation
+meta-llama/Llama-2-70b,LLaMA,1,0.03,567,1,architectural design
+TheDrummer/Llama-3SOME-8B-v2,LLaMA,1,0.03,568,2,code completion; code generation
+meta-llama/CodeLlama-70b-Python-hf,LLaMA,1,0.03,570,1,code completion
+meta-llama/CodeLlama-70b-Instruct-hf,LLaMA,1,0.03,571,1,code completion
+TroyDoesAI/Mermaid-Llama-3-5B-Pruned,LLaMA,1,0.03,572,2,code understanding; data analysis
+meta-llama/CodeLlama-34b-Instruct-hf,LLaMA,1,0.03,573,1,code completion
+TroyDoesAI/Mermaid-Llama-3-8B,LLaMA,1,0.03,574,2,code understanding; data analysis
+TroyDoesAI/Mermaid-Llama-6.7B-RAG,LLaMA,1,0.03,575,1,code understanding
+maldv/badger-lambda-llama-3-8b,LLaMA,1,0.03,578,1,code generation
+ResplendentAI/Smarts_Llama3,LLaMA,1,0.03,590,2,code completion; code generation
+meta-llama/Meta-Llama-3-70B,LLaMA,1,0.03,597,2,code generation; data analysis
+Sao10K/L3-8B-Niitama-v1,LLaMA,1,0.03,600,2,code completion; code generation
+Sao10K/Llama-3.1-8B-Stheno-v3.4,LLaMA,1,0.03,601,2,code completion; code generation
+LiquidAI/LFM2-2.6B,LiquidAI,1,0.03,323,2,code generation; coding
+LiquidAI/LFM2.5-1.2B-Base,LiquidAI,1,0.03,329,1,code generation
+mradermacher/LFM2-Wee-Bit-Scary-4B-i1-GGUF,LiquidAI,1,0.03,561,2,code generation; coding
+mradermacher/LFM2-Deep-Horror-4B-i1-GGUF,LiquidAI,1,0.03,562,2,code generation; coding
+anas-awadalla/mpt-7b,MPT,2,0.07,289,1,code generation
+hyungtae/mpt-30b,MPT,1,0.03,466,1,code generation
+MiniMaxAI/MiniMax-M2.1,MiniMax,9,0.29,67,1,code generation
+MiniMaxAI/MiniMax-M2,MiniMax,7,0.23,89,1,code generation
+MiniMaxAI/MiniMax-M2.5,MiniMax,6,0.2,109,2,code generation; system design
+MiniMaxAI/MiniMax-Text-01,MiniMax,1,0.03,552,1,code editing
+mradermacher/MiniMax-M2.1-REAP-50-i1-GGUF,MiniMax,1,0.03,560,1,code generation
+mistralai/Mistral-7B-v0.1,Mistral,102,3.33,3,9,code completion; code generation; coding; data analysis; debugging; logging; rapid prototyping; software design; system design
+mistral-community/Mistral-7B-v0.2,Mistral,57,1.86,9,16,code completion; code generation; code review; code search; coding; cybersecurity; data analysis; debugging; information security; logging; preventive maintenance; rapid prototyping; software testing; testing automation; verification; vulnerability detection
+uukuguy/speechless-code-mistral-7b-v1.0,Mistral,9,0.29,70,3,code generation; code search; coding
+Dans-DiscountModels/Mistral-Small-24B-Base-2501-ChatML,Mistral,9,0.29,73,3,code editing; code generation; coding
+mistralai/Mixtral-8x7B-v0.1,Mistral,5,0.16,112,2,code generation; coding
+KoboldAI/Mistral-7B-Erebus-v3,Mistral,4,0.13,161,1,coding
+axolotl-ai-co/tiny-mixtral-30m,Mistral,3,0.1,174,1,coding
+mradermacher/Mistral-2x24B-MOE-Power-Magistral-Devstral-Reasoning-Ultimate-44B-i1-GGUF,Mistral,3,0.1,216,2,code generation; coding
+mradermacher/Mistral-Magistral-Devstral-Instruct-FUSED-CODER-Reasoning-36B-i1-GGUF,Mistral,3,0.1,218,2,code generation; coding
+TIGER-Lab/MAmmoTH-7B-Mistral,Mistral,3,0.1,222,3,code completion; code generation; data analysis
+mistralai/Mistral-Nemo-Base-2407,Mistral,2,0.07,229,4,code completion; code generation; code understanding; coding
+mistralai/Ministral-3-3B-Base-2512,Mistral,2,0.07,233,2,coding; information security
+mistralai/Codestral-22B-v0.1,Mistral,2,0.07,235,2,code completion; coding
+mistral-community/Mixtral-8x22B-v0.1,Mistral,2,0.07,236,2,code generation; coding
+fblgit/UNA-dolphin-2.6-mistral-7b-dpo-laser,Mistral,2,0.07,241,1,data analysis
+Locutusque/TinyMistral-248M-v2,Mistral,2,0.07,279,1,code generation
+LeroyDyer/_Spydaz_Web_AI_MistralStar_001_Project,Mistral,2,0.07,308,1,coding
+dphn/dolphin-2.0-mistral-7b,Mistral,2,0.07,309,1,code generation
+dphn/dolphin-2.6-mistral-7b-dpo-laser,Mistral,2,0.07,311,4,code completion; code generation; debugging; logging
+unsloth/Mistral-Nemo-Instruct-2407-bnb-4bit,Mistral,1,0.03,381,1,information security
+Zardos/Kant-Test-0.1-Mistral-7B,Mistral,1,0.03,455,1,code generation
+fxmeng/Mixtral-2x7B-Instruct-v0.1,Mistral,1,0.03,498,1,code generation
+mistralai/Pixtral-12B-Base-2409,Mistral,1,0.03,530,1,code generation
+mistralai/Ministral-8B-Instruct-2410,Mistral,1,0.03,534,1,vulnerability detection
+mistralai/Ministral-3-8B-Base-2512,Mistral,1,0.03,535,1,coding
+mradermacher/Mistral-2x24B-MOE-Magistral-2506-Devstral-2507-1.1-Coder-Reasoning-Ultimate-44B-i1-GGUF,Mistral,1,0.03,559,2,code generation; coding
+Severian/Nexus-IKM-Mistral-Instruct-v0.2-7B,Mistral,1,0.03,586,1,coding
+moonshotai/Kimi-K2-Instruct-0905,MoonshotAI,2,0.07,224,2,code generation; coding
+moonshotai/Kimi-Linear-48B-A3B-Instruct,MoonshotAI,1,0.03,529,1,code generation
+ServiceNow-AI/Apriel-Nemotron-15b-Thinker,NVIDIA,3,0.1,209,1,code generation
+nvidia/Nemotron-4-340B-Base,NVIDIA,2,0.07,271,1,program synthesis
+nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,NVIDIA,1,0.03,373,1,code generation
+nvidia/NVIDIA-Nemotron-Nano-12B-v2-Base,NVIDIA,1,0.03,393,2,code generation; data analysis
+Nanbeige/Nanbeige4-3B-Base,Nanbeige,7,0.23,85,2,code generation; coding
+infly/OpenCoder-1.5B-Base,OpenCoder,30,0.98,23,2,code completion; code generation
+openai/whisper-large-v2,Other,21,0.69,33,2,code generation; coding
+microsoft/MiniLM-L12-H384-uncased,Other,10,0.33,61,3,code generation; code search; data analysis
+prashrex/codegen2,Other,8,0.26,80,1,program synthesis
+EssentialAI/rnj-1,Other,7,0.23,92,3,code generation; data analysis; logging
+uukuguy/speechless-zephyr-code-functionary-7b,Other,5,0.16,118,2,code completion; code generation
+Kwaipilot/KAT-Dev,Other,5,0.16,130,2,code generation; coding
+LeroyDyer/SpydazWeb_AI_CyberTron_Ultra_7b,Other,5,0.16,135,1,coding
+fblgit/UNA-TheBeagle-7b-v1,Other,4,0.13,150,5,code completion; code generation; data analysis; debugging; logging
+LeroyDyer/SpydazWeb_AI_Swahili_Project,Other,4,0.13,153,1,coding
+openchat/openchat_3.5,Other,4,0.13,155,3,code completion; code generation; data analysis
+LeroyDyer/SpyazWeb_AI_DeepMind_Project,Other,4,0.13,157,1,coding
+BSC-LT/salamandra-2b,Other,4,0.13,163,1,data analysis
+OpenLemur/lemur-70b-chat-v1,Other,4,0.13,164,1,code generation
+LeroyDyer/LCARS_AI_StarTrek_Computer,Other,4,0.13,169,1,coding
+arcee-ai/Patent-Instruct-7b,Other,3,0.1,175,1,coding
+IQuestLab/IQuest-Coder-V1-40B-Base,Other,3,0.1,177,1,code representation
+andrijdavid/Marcoroni-7B-v3-GGUF,Other,3,0.1,178,3,code completion; code generation; data analysis
+Xwin-LM/XwinCoder-34B,Other,3,0.1,179,1,code generation
+Xwin-LM/XwinCoder-13B,Other,3,0.1,184,1,code generation
+pipizhao/Pandalyst-7B-V1.1,Other,3,0.1,186,1,data analysis
+pipizhao/Pandalyst_13B_V1.0,Other,3,0.1,187,1,data analysis
+BSC-LT/salamandra-7b,Other,3,0.1,194,1,data analysis
+uukuguy/speechless-tora-code-7b-v1.0,Other,3,0.1,195,1,coding
+fblgit/una-cybertron-7b-v2-bf16,Other,3,0.1,200,3,code completion; code generation; data analysis
+TheBloke/CodeUp-Alpha-13B-HF-GGUF,Other,3,0.1,203,1,code generation
+TroyDoesAI/Abliterated-Merge-WIP-3,Other,3,0.1,204,1,coding
+TroyDoesAI/Abliterated-Merge-WIP-2,Other,3,0.1,205,1,coding
+TroyDoesAI/Abliterated-Merge-WIP,Other,3,0.1,206,1,coding
+mixedbread-ai/mxbai-rerank-base-v1,Other,3,0.1,208,1,code search
+jhu-clsp/ettin-encoder-17m,Other,3,0.1,211,1,code search
+microsoft/mpnet-base,Other,3,0.1,220,4,code search; debugging; logging; sentiment analysis
+WhiteRabbitNeo/WhiteRabbitNeo-13B-v1,Other,3,0.1,221,2,code generation; cybersecurity
+refactai/Refact-1_6B-fim,Other,2,0.07,226,2,code completion; coding
+stepfun-ai/Step-3.5-Flash,Other,2,0.07,230,1,code generation
+microsoft/wavecoder-ultra-6.7b,Other,2,0.07,238,4,code generation; code summarization; code translation; coding
+prem-research/prem-1B-SQL,Other,2,0.07,262,1,data analysis
+nextai-team/Moe-2x7b-QA-Code,Other,2,0.07,270,3,code generation; code review; coding
+ibm-research/PowerLM-3b,Other,2,0.07,275,1,code generation
+facebook/opt-350m,Other,2,0.07,277,1,code generation
+HelpingAI/Cipher-20B,Other,2,0.07,303,1,code generation
+LeroyDyer/QuietStar_Project,Other,2,0.07,310,1,coding
+mradermacher/Viet-Sailor-4B-Instruct-GGUF,Other,1,0.03,331,1,sentiment analysis
+mradermacher/oh-dcft-v3.1-claude-3-5-sonnet-20241022-GGUF,Other,1,0.03,332,1,type inference
+mradermacher/zen4-coder-pro-i1-GGUF,Other,1,0.03,333,1,coding
+nativemind/shridhar_8k,Other,1,0.03,336,1,code review
+HelloKKMe/GTA1-7B,Other,1,0.03,337,1,gui testing
+LH-Tech-AI/Apex-1-Instruct-350M,Other,1,0.03,355,1,coding
+LLM360/Crystal,Other,1,0.03,361,1,coding
+LLM4Binary/llm4decompile-6.7b-v1.5,Other,1,0.03,367,1,debugging
+Hastagaras/Jamet-8B-L3-MK.V-Blackroot,Other,1,0.03,371,2,code completion; code generation
+ultralyticsplus/yolov8s,Other,1,0.03,374,1,defect detection
+vanillaOVO/supermario_v2,Other,1,0.03,376,2,code completion; code generation
+BarryFutureman/WildMarcoroni-Variant1-7B,Other,1,0.03,378,2,code completion; code generation
+trillionlabs/Tri-21B,Other,1,0.03,385,1,code generation
+ClueAI/ChatYuan-large-v1,Other,1,0.03,389,1,code generation
+yulan-team/YuLan-Mini,Other,1,0.03,404,2,code generation; logging
+yam-peleg/Experiment24-7B,Other,1,0.03,406,2,code completion; code generation
+vngrs-ai/Kumru-2B-Base,Other,1,0.03,409,1,code generation
+DIvest1ng/LogBert,Other,1,0.03,413,1,logging
+Endevor/InfinityRP-v1-7B,Other,1,0.03,418,1,code generation
+pdelobelle/robbert-v2-dutch-ner,Other,1,0.03,419,1,software requirement
+EuroBERT/EuroBERT-210m,Other,1,0.03,421,1,code generation
+FelixChao/Sectumsempra-7B-DPO,Other,1,0.03,422,2,code completion; code generation
+GSAI-ML/LLaDA-8B-Base,Other,1,0.03,424,1,code generation
+openai/clip-vit-large-patch14,Other,1,0.03,426,3,code completion; code generation; code understanding
+openai/clip-vit-base-patch32,Other,1,0.03,427,1,code generation
+prithivMLmods/Triangulum-10B-it,Other,1,0.03,433,1,code generation
+refactai/Refact-1_6-base,Other,1,0.03,434,1,code completion
+soka0000/vclm-korean-7b,Other,1,0.03,435,1,code generation
+senseable/WestLake-7B-v2,Other,1,0.03,440,2,code completion; code generation
+senseable/33x-coder,Other,1,0.03,441,1,code generation
+semcoder/semcoder_1030,Other,1,0.03,442,3,code completion; code generation; coding
+sapienzanlp/Minerva-7B-base-v1.0,Other,1,0.03,443,1,data analysis
+rohitnagareddy/AdbhutMOE,Other,1,0.03,446,1,code generation
+Dream-org/Dream-Coder-v0-Instruct-7B,Other,1,0.03,448,2,code generation; coding
+GSAI-ML/LLaDA-8B-Instruct,Other,1,0.03,450,1,code generation
+WisdomShell/CodeShell-7B,Other,1,0.03,453,2,code generation; defect detection
+a-m-team/AM-Thinking-v1,Other,1,0.03,456,1,code generation
+aiXcoder/aixcoder-7b-base,Other,1,0.03,457,2,code completion; code generation
+amaye15/autoencoder,Other,1,0.03,462,1,defect detection
+arcee-ai/AFM-4.5B-Base,Other,1,0.03,467,1,code generation
+WhiteRabbitNeo/WhiteRabbitNeo-33B-v1.5,Other,1,0.03,470,1,cybersecurity
+huawei-noah/TinyBERT_General_4L_312D,Other,1,0.03,471,1,quality assurance
+ibm-research/PowerMoE-3b,Other,1,0.03,472,1,code generation
+intfloat/multilingual-e5-base,Other,1,0.03,473,2,security testing; verification
+intfloat/e5-large-v2,Other,1,0.03,474,1,static analysis
+WhiteRabbitNeo/WhiteRabbitNeo-33B-v1,Other,1,0.03,480,1,cybersecurity
+indobenchmark/indobert-lite-base-p2,Other,1,0.03,481,1,sentiment analysis
+inceptionai/jais-30b-v1,Other,1,0.03,486,1,code generation
+athirdpath/NSFW_DPO_Noromaid-7b,Other,1,0.03,488,1,code generation
+Ultralytics/YOLO11,Other,1,0.03,490,1,defect detection
+black-forest-labs/FLUX.1-dev,Other,1,0.03,491,1,code generation
+budecosystem/code-millenials-34b,Other,1,0.03,492,1,code generation
+codefuse-ai/CodeFuse-13B,Other,1,0.03,496,1,code generation
+codeparrot/codeparrot-small-multi,Other,1,0.03,497,1,code generation
+facebook/opt-2.7b,Other,1,0.03,502,1,cybersecurity
+facebook/opt-1.3b,Other,1,0.03,503,1,instruction generation
+facebook/cwm,Other,1,0.03,504,2,code generation; coding
+budecosystem/code-millenials-13b,Other,1,0.03,507,1,code generation
+google/efficientnet-b0,Other,1,0.03,508,1,defect detection
+h2oai/h2o-danube-1.8b-base,Other,1,0.03,511,1,coding
+google/siglip-so400m-patch14-384,Other,1,0.03,516,1,code generation
+autogluon/mitra-regressor,Other,1,0.03,518,1,code generation
+Pinkstack/Fijik1.5-2.6b-a380m-base,Other,1,0.03,533,2,code generation; coding
+QuixiAI/TinyDolphin-2.8.1-1.1b,Other,1,0.03,536,2,debugging; logging
+QuixiAI/WestLake-7B-v2-laser,Other,1,0.03,537,2,code completion; code generation
+NoesisLab/Kai-3B-Instruct,Other,1,0.03,545,1,code generation
+mradermacher/Almost-Human-X3-32bit-1460-6B-GGUF,Other,1,0.03,546,2,code generation; coding
+NoesisLab/Kai-0.35B-Instruct,Other,1,0.03,548,1,code generation
+Maincode/Maincoder-1B,Other,1,0.03,551,3,code completion; code generation; coding
+Nitral-AI/Hathor_Sofit-L3-8B-v1,Other,1,0.03,557,2,code completion; code generation
+Nitral-AI/Poppy_Porpoise-0.72-L3-8B,Other,1,0.03,558,2,code completion; code generation
+microsoft/codereviewer,Other,1,0.03,565,1,code review
+md-nishat-008/TigerLLM-9B-it,Other,1,0.03,576,2,code generation; coding
+md-nishat-008/TigerLLM-1B-it,Other,1,0.03,577,2,code generation; coding
+lodrick-the-lafted/Olethros-8B,Other,1,0.03,579,2,code completion; code generation
+llm-agents/tora-code-7b-v1.0,Other,1,0.03,580,1,coding
+lightonai/ColBERT-Zero,Other,1,0.03,581,1,code search
+kuleshov-group/mdlm-owt,Other,1,0.03,582,1,code generation
+StentorLabs/Stentor-30M,Other,1,0.03,583,1,code generation
+RthItalia/PINDARO-AI-CODE,Other,1,0.03,591,2,code generation; coding
+microsoft/DialoGPT-small,Other,1,0.03,592,1,coding
+microsoft/CodeGPT-small-py,Other,1,0.03,593,1,code generation
+michaelnath/dummy_code_to_code_model,Other,1,0.03,595,1,code translation
+zjunlp/knowlm-13b-base-v1.0,Other,1,0.03,602,1,coding
+microsoft/phi-4,Phi,18,0.59,38,3,code generation; coding; quality assurance
+microsoft/phi-1_5,Phi,17,0.56,42,5,code completion; code generation; coding; cybersecurity; vulnerability detection
+microsoft/Phi-3.5-vision-instruct,Phi,13,0.42,54,4,code generation; code understanding; coding; cybersecurity
+microsoft/Phi-3.5-mini-instruct,Phi,13,0.42,56,3,code generation; code understanding; coding
+microsoft/Phi-3-mini-4k-instruct,Phi,9,0.29,65,9,code completion; code generation; code review; coding; data analysis; design pattern; information security; software design; testing automation
+microsoft/phi-1,Phi,5,0.16,114,3,code generation; coding; data analysis
+microsoft/Phi-3-medium-128k-instruct,Phi,5,0.16,116,2,code generation; coding
+milandean/Phi-3.5-mini,Phi,5,0.16,132,3,code generation; code understanding; coding
+microsoft/Phi-3-medium-4k-instruct,Phi,2,0.07,255,2,code generation; coding
+tuong-nguyen-prd/Phi-3.5-mini-128k-instruct,Phi,1,0.03,384,2,code generation; code understanding
+susnato/phi-1_5_dev,Phi,1,0.03,412,1,code completion
+gretelai/Phi-3-mini-128k-instruct,Phi,1,0.03,512,2,code generation; code understanding
+NyxKrage/Microsoft_Phi-4,Phi,1,0.03,532,1,code generation
+kaitchup/Phi-3-mini-4k-instruct-gptq-4bit,Phi,1,0.03,566,1,coding
+microsoft/Phi-4-multimodal-instruct,Phi,1,0.03,585,1,coding
+microsoft/Phi-4-mini-reasoning,Phi,1,0.03,587,1,coding
+microsoft/Phi-3-small-8k-instruct,Phi,1,0.03,589,1,code generation
+Qwen/Qwen2.5-7B,Qwen,131,4.28,1,21,code completion; code editing; code generation; code review; code search; code translation; code understanding; coding; construction for security; corrective maintenance; cybersecurity; data analysis; debugging; design pattern; information security; quality management; rapid prototyping; static analysis; system design; verification; vulnerability detection
+Qwen/Qwen3-0.6B-Base,Qwen,85,2.78,4,8,code generation; code translation; coding; design pattern; information security; logging; program synthesis; system design
+Qwen/Qwen2.5-14B,Qwen,70,2.29,5,13,code completion; code generation; code review; code search; code translation; coding; data analysis; design pattern; static analysis; system design; system requirement; test generation; verification
+Qwen/Qwen2.5-1.5B,Qwen,69,2.25,6,12,code completion; code editing; code generation; coding; data analysis; design pattern; program repair; sentiment analysis; software architecture; system design; type inference; verification
+Qwen/Qwen2.5-32B,Qwen,66,2.16,7,17,code completion; code editing; code generation; code representation; code review; code understanding; coding; data analysis; design pattern; log parsing; logging; quality assurance; software architecture; software maintenance; software security; test generation; verification
+Qwen/Qwen2.5-3B,Qwen,63,2.06,8,17,code completion; code editing; code generation; code review; code search; code understanding; coding; construction for security; data analysis; design pattern; information security; log parsing; logging; security testing; sentiment analysis; static analysis; verification
+Qwen/Qwen3-1.7B-Base,Qwen,54,1.76,10,5,code completion; code generation; code understanding; coding; construction for security
+Qwen/Qwen3-4B-Base,Qwen,53,1.73,11,12,architectural design; code completion; code generation; code review; code translation; code understanding; coding; data analysis; debugging; design pattern; rapid prototyping; vulnerability detection
+Qwen/Qwen3-8B-Base,Qwen,50,1.63,12,10,code generation; code review; coding; construction for security; data analysis; design pattern; logging; rapid prototyping; system design; verification
+Qwen/Qwen3-4B-Instruct-2507,Qwen,45,1.47,13,5,code completion; code generation; coding; data analysis; debugging
+Qwen/Qwen3-4B-Thinking-2507,Qwen,44,1.44,14,5,code completion; code generation; coding; data analysis; debugging
+Qwen/Qwen2.5-0.5B,Qwen,40,1.31,16,12,code completion; code generation; code review; code search; code translation; coding; data analysis; debugging; information security; logging; static analysis; vulnerability detection
+Qwen/Qwen3-Coder-30B-A3B-Instruct,Qwen,39,1.27,17,5,code completion; code generation; code understanding; coding; system design
+Qwen/Qwen3-30B-A3B-Thinking-2507,Qwen,28,0.92,24,2,code generation; coding
+Qwen/Qwen3-14B-Base,Qwen,24,0.78,28,3,code generation; coding; software architecture
+Qwen/Qwen3-30B-A3B-Instruct-2507,Qwen,24,0.78,30,2,code generation; coding
+Qwen/Qwen3-32B,Qwen,21,0.69,34,4,code completion; code generation; code review; coding
+Qwen/Qwen1.5-1.8B-Chat,Qwen,17,0.56,41,3,code completion; code generation; coding
+Qwen/Qwen3-VL-8B-Instruct,Qwen,14,0.46,52,2,code generation; coding
+Qwen/Qwen2.5-72B,Qwen,11,0.36,59,3,code generation; coding; data analysis
+Qwen/Qwen3-30B-A3B-Base,Qwen,10,0.33,60,5,code editing; code generation; code review; logging; software quality
+Qwen/Qwen3-VL-32B-Instruct,Qwen,10,0.33,63,1,code generation
+Qwen/Qwen3-VL-8B-Thinking,Qwen,9,0.29,66,2,code generation; coding
+Qwen/Qwen3-VL-4B-Instruct,Qwen,9,0.29,68,1,code generation
+Qwen/Qwen3-VL-30B-A3B-Instruct,Qwen,9,0.29,71,3,code completion; code generation; coding
+Qwen/Qwen2-72B,Qwen,9,0.29,72,2,code generation; data analysis
+Qwen/Qwen3-VL-30B-A3B-Thinking,Qwen,8,0.26,76,2,code generation; coding
+Qwen/Qwen1.5-0.5B,Qwen,8,0.26,77,1,code understanding
+Qwen/Qwen3-VL-32B-Thinking,Qwen,7,0.23,82,1,code generation
+Qwen/Qwen3-235B-A22B-Instruct-2507,Qwen,7,0.23,83,1,code generation
+Qwen/Qwen3-Coder-480B-A35B-Instruct,Qwen,6,0.2,98,4,code generation; code understanding; coding; logging
+Qwen/Qwen3-VL-4B-Thinking,Qwen,6,0.2,104,2,code generation; coding
+Qwen/Qwen3.5-27B,Qwen,6,0.2,105,3,code generation; code review; information security
+deepseek-ai/DeepSeek-R1-0528-Qwen3-8B,Qwen,5,0.16,111,1,code generation
+Qwen/Qwen3.5-0.8B-Base,Qwen,5,0.16,123,4,code generation; code review; data analysis; verification
+Qwen/Qwen3.5-35B-A3B-Base,Qwen,5,0.16,136,2,code generation; debugging
+deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,Qwen,4,0.13,144,3,code completion; code review; coding
+Qwen/Qwen3.5-397B-A17B,Qwen,4,0.13,147,2,code generation; verification
+cortexso/qwen2.5-coder,Qwen,4,0.13,151,1,code editing
+Qwen/Qwen1.5-1.8B,Qwen,4,0.13,154,3,code generation; code understanding; coding
+nightmedia/Qwen3-DND-LoveCraft-Master-of-Horror-Jan-v1-256k-ctx-8B-qx86-mlx,Qwen,4,0.13,165,2,code generation; coding
+mradermacher/Qwen3-8B-DND-Almost-Human-B-e32-i1-GGUF,Qwen,4,0.13,166,2,code generation; coding
+Qwen/Qwen3-VL-2B-Thinking,Qwen,4,0.13,167,1,code generation
+Qwen/Qwen3-VL-2B-Instruct,Qwen,4,0.13,168,2,code generation; coding
+Qwen/Qwen2-1.5B,Qwen,4,0.13,171,1,code translation
+mradermacher/Qwen3-ST-The-Next-Generation-II-FreakStorm2-E32-v1-256k-ctx-6B-i1-GGUF,Qwen,3,0.1,173,2,code generation; coding
+mradermacher/Qwen3-Esper3-Reasoning-CODER-Instruct-6B-Brainstorm20x-i1-GGUF,Qwen,3,0.1,180,2,code generation; coding
+mradermacher/Qwen3-Almost-Human-Y1-LIN-7B-i1-GGUF,Qwen,3,0.1,182,2,code generation; coding
+mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-III-160-OMEGA-GGUF,Qwen,3,0.1,183,2,code generation; coding
+mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-III-Final-OMEGA-i1-GGUF,Qwen,3,0.1,202,2,code generation; coding
+mradermacher/Qwen2.5-4x7B-Quad-Coder-Instruct-30B-128k-ctx-i1-GGUF,Qwen,3,0.1,207,2,code generation; coding
+Qwen/Qwen2-7B,Qwen,3,0.1,213,1,code generation
+Qwen/Qwen2.5-VL-3B-Instruct,Qwen,3,0.1,214,2,code search; code understanding
+mradermacher/Qwen3-2x6B-TNG-Deckard-Alpha-II-12B-GGUF,Qwen,3,0.1,217,2,code generation; coding
+Qwen/Qwen3-235B-A22B-Thinking-2507,Qwen,3,0.1,219,1,code generation
+mradermacher/Qwen3-6B-Almost-Human-XMEN-X4-X2-X1-Dare-e32-GGUF,Qwen,2,0.07,244,2,code generation; coding
+mradermacher/Qwen3-6B-Almost-Human-XMEN-X3-X4-X2-X1-Dare-Complex-i1-GGUF,Qwen,2,0.07,247,2,code generation; coding
+mradermacher/Qwen3-42B-A3B-Spock-Brutal-Recall-Instruct-GGUF,Qwen,2,0.07,248,2,code generation; coding
+mradermacher/Qwen3-DND-Darkest-BIG-Jan-Horror-v1-256k-ctx-8B-i1-GGUF,Qwen,2,0.07,249,2,code generation; coding
+mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-III-180-OMEGA-i1-GGUF,Qwen,2,0.07,254,2,code generation; coding
+mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-i1-GGUF,Qwen,2,0.07,256,2,code generation; coding
+introvoyz041/Qwen3-MOE-2x8B-TNG-Deckard-Beta-16B-qx64-hi-mlx-mlx-6Bit,Qwen,2,0.07,258,2,code generation; coding
+mradermacher/Qwen3-Esper3-Reasoning-Instruct-6B-Brainstorm20x-Enhanced-E32-128k-ctx-i1-GGUF,Qwen,2,0.07,259,2,code generation; coding
+mradermacher/Qwen2.5-Wolverine-CODER-11B-V2-i1-GGUF,Qwen,2,0.07,261,2,code generation; coding
+mradermacher/Qwen3-MOE-4x4B-16B-Jan-Polaris-Instruct-Power-House-i1-GGUF,Qwen,2,0.07,263,2,code generation; coding
+mradermacher/Qwen3-ST-Deep-Space-Nine-v3-256k-ctx-6B-GGUF,Qwen,2,0.07,264,2,code generation; coding
+mradermacher/Qwen3-ST-TNG-DS9-Voyager-Unhinged-6B-i1-GGUF,Qwen,2,0.07,265,2,code generation; coding
+mradermacher/Qwen3-Stargate-SG1-Uncensored-Abliterated-8B-i1-GGUF,Qwen,2,0.07,268,2,code generation; coding
+mrfakename/qwen3-0.6b-writing,Qwen,2,0.07,269,2,code generation; coding
+mradermacher/Qwen2.5-Wolverine-CODER-11B-V2-128k-ctx-GGUF,Qwen,2,0.07,272,2,code generation; coding
+mradermacher/Qwen2.5-Microsoft-NextCoder-Olympic-Instruct-FUSED-CODER-Fast-11B-i1-GGUF,Qwen,2,0.07,274,1,code generation
+Qwen/Qwen2.5-VL-7B-Instruct,Qwen,2,0.07,283,2,code generation; defect detection
+Qwen/Qwen3-Coder-Next,Qwen,2,0.07,284,2,code editing; coding
+Qwen/Qwen3.5-122B-A10B,Qwen,2,0.07,291,1,code generation
+Qwen/Qwen3.5-4B-Base,Qwen,2,0.07,292,2,code editing; code generation
+XuezhaOrg/Qwen3Novel-0.6B,Qwen,2,0.07,293,2,code generation; coding
+Qwen/Qwen3.5-9B-Base,Qwen,2,0.07,294,1,coding
+Slaxikov/Qwen3-17B-QiMing-V1.0-Total-Recall-Medium-GGUF,Qwen,2,0.07,301,2,code generation; coding
+mradermacher/Qwen3-ST-The-Next-Generation-II-FreakStorm3-Unhinged-6B-i1-GGUF,Qwen,1,0.03,312,2,code generation; coding
+mradermacher/Qwen3-Shining-Lucy-CODER-3.4B-Brainstorm20x-e32-i1-GGUF,Qwen,1,0.03,313,2,code generation; coding
+mradermacher/Qwen3-Shining-Lucy-CODER-2.4B-e32-mix2-i1-GGUF,Qwen,1,0.03,314,2,code generation; coding
+mradermacher/Qwen3-Shining-Lucy-CODER-2.4B-e32-i1-GGUF,Qwen,1,0.03,315,2,code generation; coding
+mradermacher/Qwen3-Silent-Scream-6B-i1-GGUF,Qwen,1,0.03,317,1,code generation
+mradermacher/Qwen3-ST-The-Next-Generation-32B-GGUF,Qwen,1,0.03,318,2,code generation; coding
+mradermacher/Qwen3-ST-TNG-DS9-Voyager-Unhinged2-6B-i1-GGUF,Qwen,1,0.03,319,2,code generation; coding
+mradermacher/Qwen3-8B-DND-Almost-Human-C-GGUF,Qwen,1,0.03,320,2,code generation; coding
+mradermacher/Qwen3-Almost-Human-6B-III-240-OMEGA2-i1-GGUF,Qwen,1,0.03,321,1,coding
+mradermacher/Qwen3-ST-The-Next-Generation-42B-i1-GGUF,Qwen,1,0.03,322,2,code generation; coding
+mradermacher/Qwen3-TND-Double-Deckard-A-C-11B-220-i1-GGUF,Qwen,1,0.03,325,2,code generation; coding
+mradermacher/Qwen3-53B-A3B-TOTAL-RECALL-MASTER-CODER-v1.4-i1-GGUF,Qwen,1,0.03,326,1,code generation
+mradermacher/Qwen3-Yoyo-V4-42B-A3B-Thinking-TOTAL-RECALL-PKDick-V-i1-GGUF,Qwen,1,0.03,327,2,code generation; coding
+mradermacher/Qwen3-Yoyo-V4-42B-A3B-Thinking-TOTAL-RECALL-ST-TNG-IV-GGUF,Qwen,1,0.03,328,2,code generation; coding
+mradermacher/Qwen3-Yoyo-V4-42B-A3B-Thinking-TOTAL-RECALL-TNG-IV-PKDick-V-i1-GGUF,Qwen,1,0.03,330,1,code generation
+mradermacher/Qwen3-32B-VL-Instruct-Polaris-HI16-Heretic-Uncensored-i1-GGUF,Qwen,1,0.03,334,1,design pattern
+mradermacher/Qwen3-Almost-Human-6B-III-Final-OMEGA2-i1-GGUF,Qwen,1,0.03,338,2,code generation; coding
+mradermacher/Qwen3-ST-Deep-Space-Nine-v1-256k-ctx-6B-i1-GGUF,Qwen,1,0.03,339,2,code generation; coding
+mradermacher/Qwen3-SG1-256k-ctx-6B-i1-GGUF,Qwen,1,0.03,341,2,code generation; coding
+mradermacher/Qwen3-Deckard-Large-Heavy-6B-GGUF,Qwen,1,0.03,342,2,code generation; coding
+mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-III-75-GGUF,Qwen,1,0.03,343,2,code generation; coding
+mradermacher/Qwen3-Esper3-Reasoning-Instruct-6B-Brainstorm20x-Enhanced-E32-192k-ctx-i1-GGUF,Qwen,1,0.03,346,2,code generation; coding
+mradermacher/Qwen3-Esper3-Reasoning-Instruct-6B-Brainstorm20x-Enhanced-E32-i1-GGUF,Qwen,1,0.03,347,2,code generation; coding
+mradermacher/Qwen3-Instruct-F16-6B-Brainstorm20x-128k-ctx-i1-GGUF,Qwen,1,0.03,348,2,code generation; coding
+mradermacher/Qwen3-Instruct-F16-6B-Brainstorm20x-i1-GGUF,Qwen,1,0.03,349,2,code generation; coding
+mradermacher/Qwen3-Jan-DEMA-20x-6B-i1-GGUF,Qwen,1,0.03,350,2,code generation; coding
+mradermacher/Qwen3-MOE-2x4B-8B-Jan-Nano-Instruct-II-i1-GGUF,Qwen,1,0.03,351,2,code generation; coding
+mradermacher/Qwen3-MOE-2x6B-ST-The-Next-Generation-II-FreakStorm-12B-i1-GGUF,Qwen,1,0.03,352,2,code generation; coding
+mradermacher/Qwen3-MOE-2x8B-TNG-Deckard-Beta-16B-i1-GGUF,Qwen,1,0.03,353,1,coding
+mradermacher/Qwen3-MOE-4x0.6B-2.4B-Writing-Thunder-V1.1-i1-GGUF,Qwen,1,0.03,356,2,code generation; coding
+mradermacher/Qwen3-MOE-4x4B-16B-Jan-Polaris-Instruct-Power-House-V1.1-i1-GGUF,Qwen,1,0.03,357,2,code generation; coding
+nightmedia/Qwen3-ST-Deep-Space-Nine-v2-256k-ctx-6B-qx86-hi-mlx,Qwen,1,0.03,358,2,code generation; coding
+mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-III-150-i1-GGUF,Qwen,1,0.03,359,2,code generation; coding
+mradermacher/Qwen3-DND-Jan-v1-256k-ctx-Brainstorm40x-8B-i1-GGUF,Qwen,1,0.03,360,2,code generation; coding
+mradermacher/Qwen3-Coder-42B-A3B-Instruct-TOTAL-RECALL-MASTER-CODER-M-768k-ctx-i1-GGUF,Qwen,1,0.03,362,1,code generation
+mradermacher/Qwen3-Coder-42B-A3B-Instruct-TOTAL-RECALL-MASTER-CODER-M-512k-ctx-i1-GGUF,Qwen,1,0.03,363,1,code generation
+mradermacher/Qwen3-Neo-Experimental-6B-GGUF,Qwen,1,0.03,364,1,code generation
+mradermacher/Qwen3-Polaris-Preview-128k-6B-Brainstorm20x-i1-GGUF,Qwen,1,0.03,365,2,code generation; coding
+mradermacher/Qwen3-RA-TNG-1220-6B-i1-GGUF,Qwen,1,0.03,366,2,code generation; coding
+mradermacher/Qwen3-RA-TNG-1500-6B-i1-GGUF,Qwen,1,0.03,368,2,code generation; coding
+mradermacher/Qwen3-SG1-10S-III-INSTRUCT-Float32-256k-ctx-6B-i1-GGUF,Qwen,1,0.03,369,1,coding
+mradermacher/Qwen3-Almost-Human-X4-1640-6B-GGUF,Qwen,1,0.03,370,2,code generation; coding
+tokyotech-llm/Qwen3-Swallow-8B-CPT-v0.2,Qwen,1,0.03,386,1,code generation
+Alibaba-NLP/gte-Qwen2-1.5B-instruct,Qwen,1,0.03,398,1,code search
+Alibaba-NLP/gte-Qwen2-7B-instruct,Qwen,1,0.03,401,1,code search
+mradermacher/Qwen3-32B-VL-GLM-4.7-Flash-HI16-Heretic-Uncensored-Thinking-GGUF,Qwen,1,0.03,425,1,design pattern
+mradermacher/Qwen2.5-3X7B-CoderInstruct-OlympicCoder-MS-Next-Coder-25B-v1-128k-ctx-i1-GGUF,Qwen,1,0.03,451,2,code generation; coding
+mradermacher/Qwen3-2x6B-TNG-Deckard-Alpha-III-12B-i1-GGUF,Qwen,1,0.03,452,2,code generation; coding
+eggbiscuit/DeepSeek-R1-Distill-Qwen2.5-3B-Instruct-BS17K,Qwen,1,0.03,505,1,coding
+happzy2633/qwen2.5-7b-ins-v3,Qwen,1,0.03,509,1,code generation
+introvoyz041/Qwen3-Esper3-Reasoning-CODER-Instruct-21B-Brainstorm20x-128k-ctx-q6-mlx-mlx-8Bit,Qwen,1,0.03,526,2,code generation; coding
+mradermacher/Qwen3-2x6B-TNG-Deckard-Alpha-12B-LH-i1-GGUF,Qwen,1,0.03,528,1,code generation
+Qwen/Qwen1.5-7B-Chat,Qwen,1,0.03,538,1,code generation
+Qwen/Qwen2-0.5B,Qwen,1,0.03,539,1,code generation
+Qwen/Qwen2-1.5B-Instruct,Qwen,1,0.03,540,1,code translation
+Qwen/Qwen3-Next-80B-A3B-Thinking,Qwen,1,0.03,542,1,coding
+Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice,Qwen,1,0.03,543,2,code generation; coding
+Qwen/Qwen3-VL-235B-A22B-Instruct,Qwen,1,0.03,544,1,code generation
+mradermacher/Qwen3-16B-QiMing-V1.0-Total-Recall-Light-i1-GGUF,Qwen,1,0.03,549,2,code generation; coding
+mradermacher/Qwen2.5-8x7B-Vee-Eight-Coder-Instruct-53B-128k-ctx-i1-GGUF,Qwen,1,0.03,553,2,code generation; coding
+mradermacher/Qwen2.5-6x7B-Six-Pack-Coder-Instruct-42B-i1-GGUF,Qwen,1,0.03,554,2,code generation; coding
+Qwen/Qwen3-VL-235B-A22B-Thinking,Qwen,1,0.03,564,1,verification
+Qwen/Qwen3.5-2B-Base,Qwen,1,0.03,588,1,code generation
+replit/replit-code-v1-3b,Replit,3,0.1,201,2,code completion; code generation
+replit/replit-code-v1_5-3b,Replit,1,0.03,447,1,code completion
+FacebookAI/roberta-base,RoBERTa,31,1.01,20,21,api recommendation; code completion; code generation; code representation; code review; code search; code summarization; code understanding; cybersecurity; defect detection; design pattern; information security; logging; rapid prototyping; requirements specification; sentiment analysis; software design; software maintenance; static analysis; vulnerability detection; vulnerability management
+FacebookAI/roberta-large,RoBERTa,1,0.03,414,1,sentiment analysis
+sentence-transformers/all-distilroberta-v1,RoBERTa,1,0.03,439,1,data analysis
+flax-community/indonesian-roberta-base,RoBERTa,1,0.03,499,1,sentiment analysis
+sentence-transformers/distiluse-base-multilingual-cased-v1,Sentence-Transformers,1,0.03,437,1,requirements analysis
+ServiceNow-AI/Apriel-1.5-15b-Thinker,ServiceNow,4,0.13,139,2,coding; design pattern
+Snowflake/snowflake-arctic-embed-m-long,Snowflake,2,0.07,302,4,code completion; code generation; coding; software maintenance
+Snowflake/snowflake-arctic-embed-l,Snowflake,1,0.03,584,1,code generation
+stabilityai/stable-code-3b,StabilityAI,4,0.13,159,2,code generation; coding
+stabilityai/stablecode-completion-alpha-3b-4k,StabilityAI,3,0.1,191,1,code completion
+stabilityai/stablecode-completion-alpha-3b,StabilityAI,2,0.07,225,2,code completion; coding
+stabilityai/stablecode-instruct-alpha-3b,StabilityAI,2,0.07,227,1,code completion
+rtlabs/StableCode-3B,StabilityAI,1,0.03,444,1,code completion
+bigcode/starcoder,StarCoder,18,0.59,39,5,code completion; code generation; code translation; coding; program repair
+bigcode/starcoder2-15b,StarCoder,18,0.59,40,3,code completion; code generation; coding
+bigcode/starcoder2-3b,StarCoder,16,0.52,43,5,code completion; code generation; coding; data analysis; system design
+bigcode/starcoderbase,StarCoder,14,0.46,51,5,code completion; code generation; code translation; coding; defect detection
+bigcode/starcoder2-7b,StarCoder,6,0.2,96,3,code generation; code search; coding
+bigcode/starcoderbase-1b,StarCoder,5,0.16,129,3,code completion; code generation; coding
+bigcode/octocoder,StarCoder,2,0.07,304,1,coding
+optimum-intel-internal-testing/tiny-random-GPTBigCodeModel,StarCoder,1,0.03,420,2,code generation; test generation
+bigcode/starencoder,StarCoder,1,0.03,524,1,code generation
+Salesforce/codet5-base,T5,16,0.52,45,12,code clone detection; code comment generation; code completion; code generation; code summarization; code translation; code understanding; coding; defect detection; software design; software requirement; system design
+google-t5/t5-base,T5,14,0.46,53,5,api recommendation; code comment generation; code generation; code summarization; program synthesis
+Salesforce/codet5p-110m-embedding,T5,9,0.29,69,9,code completion; code generation; code review; code summarization; code understanding; program repair; security design; test generation; vulnerability detection
+Salesforce/codet5-large,T5,4,0.13,143,3,code generation; code understanding; software testing
+google-t5/t5-small,T5,3,0.1,188,3,code summarization; logging; program synthesis
+Salesforce/codet5-small,T5,3,0.1,212,4,code completion; code generation; code review; program repair
+google-t5/t5-large,T5,2,0.07,243,3,api recommendation; code generation; verification
+Salesforce/codet5p-220m-bimodal,T5,2,0.07,299,2,code generation; code translation
+VietAI/vit5-base,T5,2,0.07,300,1,sentiment analysis
+google/t5-v1_1-large,T5,1,0.03,514,2,code generation; rapid prototyping
+google/t5-v1_1-base,T5,1,0.03,515,1,code generation
+google/mt5-base,T5,1,0.03,517,1,code search
+Salesforce/codet5p-220m-py,T5,1,0.03,599,3,code completion; code generation; code understanding
+upstage/SOLAR-10.7B-v1.0,Upstage,2,0.07,234,1,code generation
+Xenova/WizardCoder-1B-V1.0,WizardLM,1,0.03,454,1,code summarization
+WizardLMTeam/WizardMath-70B-V1.0,WizardLM,1,0.03,469,1,architectural design
+xlnet/xlnet-base-cased,XLNet,2,0.07,237,2,sentiment analysis; software maintenance
+01-ai/Yi-Coder-1.5B,Yi,5,0.16,124,2,code completion; code editing
+01-ai/Yi-34B,Yi,4,0.13,152,1,code generation
+01-ai/Yi-Coder-9B,Yi,3,0.1,199,7,code generation; coding; data analysis; design pattern; logging; sentiment analysis; system design
+01-ai/Yi-9B-200K,Yi,1,0.03,395,1,code completion
+01-ai/Yi-9B,Yi,1,0.03,510,1,coding
+Tongyi-MAI/Z-Image,Yi,1,0.03,569,1,logging

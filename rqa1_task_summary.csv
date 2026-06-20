@@ -1,0 +1,40 @@
+seTask,totalDatasets,mostUsedDataset,mostUsedCount,mostUsedLikes,mostLikedDataset,mostLikedLikes,mostLikedUsageCount,match
+architectural design,4,open-r1/codeforces-cots,1,221,open-r1/codeforces-cots,221,1,True
+bug prediction,1,google/code_x_glue_cc_defect_detection,1,29,google/code_x_glue_cc_defect_detection,29,1,True
+code completion,82,bigcode/starcoderdata,11,518,Open-Orca/OpenOrca,1551,7,False
+code coverage prediction,2,xavierwoon/cestereval,1,0,xavierwoon/cestereval,0,1,True
+code editing,9,zed-industries/zeta,2,162,bigcode/the-stack,1017,1,False
+code generation,402,garage-bAInd/Open-Platypus,29,420,HuggingFaceFW/fineweb,2868,3,False
+code representation,1,bigcode/the-stack-dedup,1,396,bigcode/the-stack-dedup,396,1,True
+code review,32,Fortytwo-Network/Strandset-Rust-v1,3,33,bigcode/the-stack,1017,1,False
+code search,8,embedding-data/sentence-compression,8,21,embedding-data/sentence-compression,21,8,True
+code summarization,5,microsoft/rStar-Coder,2,243,code-search-net/code_search_net,330,1,False
+code translation,37,bigcode/starcoderdata,10,518,lmsys/lmsys-chat-1m,912,6,False
+code understanding,17,Locutusque/UltraTextbooks-2.0,3,51,bigcode/the-stack,1017,1,False
+coding,257,garage-bAInd/Open-Platypus,38,420,HuggingFaceFW/fineweb,2868,4,False
+construction for security,17,AYI-NEDJIMI/iso27001,2,1,HuggingFaceH4/no_robots,549,1,False
+corrective maintenance,6,nomic-ai/cornstack-python-v1,1,27,nomic-ai/cornstack-python-v1,27,1,True
+cybersecurity,13,Canstralian/CyberExploitDB,2,6,togethercomputer/RedPajama-Data-1T,1167,1,False
+data analysis,53,HuggingFaceFW/fineweb,2,2868,HuggingFaceFW/fineweb,2868,2,True
+debugging,6,nohurry/Opus-4.6-Reasoning-3000x-filtered,1,615,nohurry/Opus-4.6-Reasoning-3000x-filtered,615,1,True
+defect detection,4,google/code_x_glue_cc_defect_detection,1,29,google/code_x_glue_cc_defect_detection,29,1,True
+design pattern,8,Tesslate/UIGEN-T1.5-Dataset,3,6,open-r1/codeforces-cots,221,1,False
+information security,20,AYI-NEDJIMI/iso27001,2,1,HuggingFaceH4/no_robots,549,1,False
+instruction generation,6,lcw99/wikipedia-korean-20240501-1million-qna,1,40,lcw99/wikipedia-korean-20240501-1million-qna,40,1,True
+log parsing,1,ahmedgongi/Devops_LLM,1,11,ahmedgongi/Devops_LLM,11,1,True
+logging,18,honicky/log-analysis-hdfs-preprocessed,2,1,yahma/alpaca-cleaned,838,1,False
+program repair,1,JoaoJunior/python_java_dataset_APR,1,0,JoaoJunior/python_java_dataset_APR,0,1,True
+program synthesis,13,bigcode/starcoderdata,6,518,bigcode/the-stack,1017,2,False
+rapid prototyping,3,HuggingFaceH4/CodeAlpaca_20K,1,108,HuggingFaceH4/CodeAlpaca_20K,108,1,True
+requirements analysis,1,nhatkarit000/my-triplet-data-for-capstoneproject,1,0,nhatkarit000/my-triplet-data-for-capstoneproject,0,1,True
+security testing,11,AYI-NEDJIMI/iso27001,2,1,zefang-liu/cve-and-cwe-mapping-dataset,8,1,False
+sentiment analysis,17,disham993/ElectricalDeviceFeedbackBalanced,3,0,code-search-net/code_search_net,330,1,False
+software architecture,2,ammarnasr/the-stack-java-clean,1,12,ammarnasr/the-stack-java-clean,12,1,True
+software security,1,google/code_x_glue_cc_defect_detection,1,29,google/code_x_glue_cc_defect_detection,29,1,True
+static analysis,13,DetectVul/devign,2,10,CyberNative/Code_Vulnerability_Security_DPO,159,1,False
+structural design,1,lamm-mit/Bioinspired3D,1,0,lamm-mit/Bioinspired3D,0,1,True
+system design,6,codeparrot/apps,1,202,codeparrot/apps,202,1,True
+test generation,2,KAKA22/CodeRM-UnitTest,1,8,KAKA22/CodeRM-UnitTest,8,1,True
+type inference,1,kevinjesse/ManyTypes4TypeScript,1,3,kevinjesse/ManyTypes4TypeScript,3,1,True
+verification,18,scthornton/securecode,2,7,allenai/wildjailbreak,131,1,False
+vulnerability detection,18,bigcode/starcoderdata,9,518,bigcode/starcoderdata,518,9,True

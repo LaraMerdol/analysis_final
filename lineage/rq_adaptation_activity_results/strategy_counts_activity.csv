@@ -1,0 +1,6 @@
+activity_name,Original,Fine-tuned,Quantized,Adapter,Merge,Mixed,total
+requirements engineering,10,15,6,0,0,0,31
+software design,21,25,17,4,4,0,71
+software implementation,920,1491,1108,137,86,0,3742
+software maintenance,74,97,21,29,4,0,225
+software quality assurance,93,107,40,27,0,0,267

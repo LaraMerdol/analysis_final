@@ -1,0 +1,6 @@
+se_activity,n_derived_models,n_base_models,HHI,HHI_classification,top_1_model,top_1_pct,top_1_coverage_pct,top_3_coverage_pct,top_5_coverage_pct,top_10_coverage_pct
+requirements engineering,21,17,0.0658,Unconcentrated,DeepPavlov/rubert-base-cased,9.5,9.52,28.57,42.86,66.67
+software design,49,36,0.0372,Unconcentrated,Qwen/Qwen3-4B-Base,8.2,7.02,19.3,29.82,50.88
+software quality assurance,170,91,0.0288,Unconcentrated,meta-llama/Llama-3.1-8B,10.0,9.88,22.67,29.65,39.53
+software maintenance,143,88,0.0199,Unconcentrated,Qwen/Qwen2.5-7B,7.7,7.24,15.79,21.05,32.89
+software implementation,2677,692,0.0096,Unconcentrated,Qwen/Qwen2.5-7B,4.0,3.59,9.49,14.44,23.92

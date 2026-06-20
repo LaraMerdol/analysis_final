@@ -1,0 +1,2 @@
+H_statistic,p_value,k_groups,n_total,eta_squared,eta_magnitude,significant
+223.9626240303213,5.275325264252758e-29,37,5578,0.0339221483541457,small,True

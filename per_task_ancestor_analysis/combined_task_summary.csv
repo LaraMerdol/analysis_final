@@ -1,0 +1,68 @@
+se_task,n_models,mean_depth,median_depth,std_depth,min_depth,max_depth,pct_original,pct_depth1,pct_depth2plus,top1_immediate_ancestor,top1_imm_count,top1_imm_pct,top1_root_ancestor,top1_root_count,top1_root_pct,same_top1
+design pattern,30,2.50,3.00,0.94,0,4,6.67,6.67,86.67,BenevolenceMessiah/Yi-Coder-9B-Chat-Instruct-TIES,2,11.10,01-ai/Yi-Coder-9B,2,11.10,False
+design pattern,30,2.50,3.00,0.94,0,4,6.67,6.67,86.67,BenevolenceMessiah/Yi-Coder-9B-Chat-Instruct-TIES,2,11.10,Qwen/Qwen2.5-14B,2,11.10,False
+design pattern,30,2.50,3.00,0.94,0,4,6.67,6.67,86.67,BenevolenceMessiah/Yi-Coder-9B-Chat-Instruct-TIES,2,11.10,Qwen/Qwen2.5-32B,2,11.10,False
+design pattern,30,2.50,3.00,0.94,0,4,6.67,6.67,86.67,BenevolenceMessiah/Yi-Coder-9B-Chat-Instruct-TIES,2,11.10,Qwen/Qwen3-4B-Base,2,11.10,False
+design pattern,30,2.50,3.00,0.94,0,4,6.67,6.67,86.67,Qwen/Qwen2.5-Coder-14B-Instruct,2,11.10,01-ai/Yi-Coder-9B,2,11.10,False
+design pattern,30,2.50,3.00,0.94,0,4,6.67,6.67,86.67,Qwen/Qwen2.5-Coder-14B-Instruct,2,11.10,Qwen/Qwen2.5-14B,2,11.10,False
+design pattern,30,2.50,3.00,0.94,0,4,6.67,6.67,86.67,Qwen/Qwen2.5-Coder-14B-Instruct,2,11.10,Qwen/Qwen2.5-32B,2,11.10,False
+design pattern,30,2.50,3.00,0.94,0,4,6.67,6.67,86.67,Qwen/Qwen2.5-Coder-14B-Instruct,2,11.10,Qwen/Qwen3-4B-Base,2,11.10,False
+design pattern,30,2.50,3.00,0.94,0,4,6.67,6.67,86.67,Qwen/Qwen2.5-Coder-32B-Instruct,2,11.10,01-ai/Yi-Coder-9B,2,11.10,False
+design pattern,30,2.50,3.00,0.94,0,4,6.67,6.67,86.67,Qwen/Qwen2.5-Coder-32B-Instruct,2,11.10,Qwen/Qwen2.5-14B,2,11.10,False
+design pattern,30,2.50,3.00,0.94,0,4,6.67,6.67,86.67,Qwen/Qwen2.5-Coder-32B-Instruct,2,11.10,Qwen/Qwen2.5-32B,2,11.10,False
+design pattern,30,2.50,3.00,0.94,0,4,6.67,6.67,86.67,Qwen/Qwen2.5-Coder-32B-Instruct,2,11.10,Qwen/Qwen3-4B-Base,2,11.10,False
+rapid prototyping,27,2.48,2.00,1.09,1,5,0.00,14.81,85.19,Qwen/Qwen3-8B,2,14.30,openai/gpt-oss-120b,3,21.40,False
+rapid prototyping,27,2.48,2.00,1.09,1,5,0.00,14.81,85.19,Tesslate/UIGEN-X-4B-0729,2,14.30,openai/gpt-oss-120b,3,21.40,False
+code editing,45,2.13,2.00,1.70,0,9,13.33,28.89,57.78,unsloth/Qwen2.5-Coder-1.5B-Instruct-bnb-4bit,4,11.10,Qwen/Qwen2.5-1.5B,7,19.40,False
+data analysis,152,2.01,2.00,2.14,0,10,21.71,25.00,53.29,Qwen/Qwen2.5-14B-Instruct,6,5.30,Qwen/Qwen2.5-14B,20,17.70,False
+static analysis,40,1.82,2.00,1.15,0,4,15.00,20.00,65.00,Qwen/Qwen2.5-3B-Instruct,3,13.60,Qwen/Qwen2.5-7B,5,22.70,False
+debugging,43,1.79,2.00,1.60,0,6,27.91,16.28,55.81,TinyLlama/TinyLlama-1.1B-Chat-v1.0,2,10.50,Qwen/Qwen2.5-7B,2,10.50,False
+debugging,43,1.79,2.00,1.60,0,6,27.91,16.28,55.81,TinyLlama/TinyLlama-1.1B-Chat-v1.0,2,10.50,TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T,2,10.50,False
+debugging,43,1.79,2.00,1.60,0,6,27.91,16.28,55.81,TinyLlama/TinyLlama-1.1B-Chat-v1.0,2,10.50,deepseek-ai/deepseek-llm-7b-base,2,10.50,False
+debugging,43,1.79,2.00,1.60,0,6,27.91,16.28,55.81,TinyLlama/TinyLlama-1.1B-Chat-v1.0,2,10.50,meta-llama/Llama-3.2-3B,2,10.50,False
+debugging,43,1.79,2.00,1.60,0,6,27.91,16.28,55.81,TinyLlama/TinyLlama-1.1B-Chat-v1.0,2,10.50,mistral-community/Mistral-7B-v0.2,2,10.50,False
+debugging,43,1.79,2.00,1.60,0,6,27.91,16.28,55.81,deepseek-ai/deepseek-coder-7b-instruct-v1.5,2,10.50,Qwen/Qwen2.5-7B,2,10.50,False
+debugging,43,1.79,2.00,1.60,0,6,27.91,16.28,55.81,deepseek-ai/deepseek-coder-7b-instruct-v1.5,2,10.50,TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T,2,10.50,False
+debugging,43,1.79,2.00,1.60,0,6,27.91,16.28,55.81,deepseek-ai/deepseek-coder-7b-instruct-v1.5,2,10.50,deepseek-ai/deepseek-llm-7b-base,2,10.50,False
+debugging,43,1.79,2.00,1.60,0,6,27.91,16.28,55.81,deepseek-ai/deepseek-coder-7b-instruct-v1.5,2,10.50,meta-llama/Llama-3.2-3B,2,10.50,False
+debugging,43,1.79,2.00,1.60,0,6,27.91,16.28,55.81,deepseek-ai/deepseek-coder-7b-instruct-v1.5,2,10.50,mistral-community/Mistral-7B-v0.2,2,10.50,False
+debugging,43,1.79,2.00,1.60,0,6,27.91,16.28,55.81,meta-llama/Llama-3.2-3B,2,10.50,Qwen/Qwen2.5-7B,2,10.50,False
+debugging,43,1.79,2.00,1.60,0,6,27.91,16.28,55.81,meta-llama/Llama-3.2-3B,2,10.50,TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T,2,10.50,False
+debugging,43,1.79,2.00,1.60,0,6,27.91,16.28,55.81,meta-llama/Llama-3.2-3B,2,10.50,deepseek-ai/deepseek-llm-7b-base,2,10.50,False
+debugging,43,1.79,2.00,1.60,0,6,27.91,16.28,55.81,meta-llama/Llama-3.2-3B,2,10.50,meta-llama/Llama-3.2-3B,2,10.50,True
+debugging,43,1.79,2.00,1.60,0,6,27.91,16.28,55.81,meta-llama/Llama-3.2-3B,2,10.50,mistral-community/Mistral-7B-v0.2,2,10.50,False
+information security,43,1.67,2.00,1.06,0,5,13.95,25.58,60.47,Qwen/Qwen3-0.6B,3,9.10,Qwen/Qwen2.5-3B,5,15.20,False
+information security,43,1.67,2.00,1.06,0,5,13.95,25.58,60.47,Qwen/Qwen3-0.6B,3,9.10,meta-llama/Llama-3.1-8B,5,15.20,False
+construction for security,22,1.64,2.00,1.00,0,4,18.18,13.64,68.18,Qwen/Qwen2.5-3B-Instruct,3,20.00,Qwen/Qwen2.5-3B,6,40.00,False
+code generation,2691,1.46,1.00,1.49,0,26,22.97,37.87,39.17,Qwen/Qwen3-0.6B-Base,50,2.50,meta-llama/Llama-3.1-8B,90,4.60,False
+coding,1158,1.45,1.00,1.30,0,13,21.93,38.69,39.38,Qwen/Qwen2.5-Coder-7B-Instruct,14,1.60,Qwen/Qwen2.5-7B,52,6.00,False
+cybersecurity,50,1.44,1.00,1.33,0,5,28.00,30.00,42.00,WhiteRabbitNeo/WhiteRabbitNeo-13B-v1,3,10.00,Qwen/Qwen2.5-7B,4,13.30,False
+cybersecurity,50,1.44,1.00,1.33,0,5,28.00,30.00,42.00,WhiteRabbitNeo/WhiteRabbitNeo-13B-v1,3,10.00,meta-llama/Llama-3.1-8B,4,13.30,False
+cybersecurity,50,1.44,1.00,1.33,0,5,28.00,30.00,42.00,meta-llama/Llama-3.1-8B-Instruct,3,10.00,Qwen/Qwen2.5-7B,4,13.30,False
+cybersecurity,50,1.44,1.00,1.33,0,5,28.00,30.00,42.00,meta-llama/Llama-3.1-8B-Instruct,3,10.00,meta-llama/Llama-3.1-8B,4,13.30,False
+code search,81,1.42,1.00,1.13,0,4,25.93,27.16,46.91,nreimers/MiniLM-L6-H384-uncased,7,11.90,FacebookAI/roberta-base,10,16.90,False
+code review,143,1.42,1.00,1.08,0,4,24.48,26.57,48.95,Qwen/Qwen3-8B,3,5.10,Qwen/Qwen2.5-7B,7,11.90,False
+code review,143,1.42,1.00,1.08,0,4,24.48,26.57,48.95,unsloth/Qwen2.5-Coder-7B-Instruct-bnb-4bit,3,5.10,Qwen/Qwen2.5-7B,7,11.90,False
+code completion,544,1.37,1.00,1.72,0,26,19.85,46.51,33.64,infly/OpenCoder-1.5B-Base,29,6.90,infly/OpenCoder-1.5B-Base,29,6.90,True
+verification,77,1.25,1.00,1.02,0,4,29.87,25.97,44.16,Qwen/Qwen2.5-3B-Instruct,3,8.80,meta-llama/Llama-3.1-8B,6,17.60,False
+vulnerability detection,86,1.24,1.00,0.98,0,3,29.07,26.74,44.19,microsoft/codebert-base,4,9.80,FacebookAI/roberta-base,7,17.10,False
+logging,78,1.24,1.00,1.08,0,5,29.49,32.05,38.46,distilbert/distilbert-base-uncased,3,7.10,google-bert/bert-base-uncased,4,9.50,False
+program synthesis,84,1.23,1.00,1.03,0,3,32.14,25.00,42.86,Salesforce/codegen-350M-multi,5,8.90,Salesforce/codegen-350M-nl,10,17.90,False
+sentiment analysis,55,1.15,1.00,1.24,0,5,38.18,30.91,30.91,google-bert/bert-base-uncased,4,14.30,google-bert/bert-base-uncased,6,21.40,True
+code understanding,121,1.12,1.00,1.10,0,4,37.19,29.75,33.06,M4-ai/tau-0.5B,5,7.10,Qwen/Qwen1.5-0.5B,8,11.40,False
+test generation,24,1.04,1.00,1.04,0,3,41.67,20.83,37.50,Salesforce/codet5p-220m,2,20.00,Salesforce/codet5p-110m-embedding,2,20.00,False
+test generation,24,1.04,1.00,1.04,0,3,41.67,20.83,37.50,Salesforce/codet5p-220m,2,20.00,meta-llama/CodeLlama-13b-hf,2,20.00,False
+test generation,24,1.04,1.00,1.04,0,3,41.67,20.83,37.50,meta-llama/CodeLlama-13b-hf,2,20.00,Salesforce/codet5p-110m-embedding,2,20.00,False
+test generation,24,1.04,1.00,1.04,0,3,41.67,20.83,37.50,meta-llama/CodeLlama-13b-hf,2,20.00,meta-llama/CodeLlama-13b-hf,2,20.00,True
+code representation,20,1.00,0.00,1.21,0,3,55.00,5.00,40.00,FacebookAI/xlm-roberta-base,3,37.50,FacebookAI/roberta-base,4,50.00,False
+system design,67,0.99,1.00,1.09,0,3,47.76,17.91,34.33,BenevolenceMessiah/Yi-Coder-9B-Chat-Instruct-TIES,2,10.50,deepseek-ai/deepseek-coder-6.7b-base,3,15.80,False
+system design,67,0.99,1.00,1.09,0,3,47.76,17.91,34.33,deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B,2,10.50,deepseek-ai/deepseek-coder-6.7b-base,3,15.80,False
+system design,67,0.99,1.00,1.09,0,3,47.76,17.91,34.33,m-a-p/OpenCodeInterpreter-DS-6.7B,2,10.50,deepseek-ai/deepseek-coder-6.7b-base,3,15.80,False
+system design,67,0.99,1.00,1.09,0,3,47.76,17.91,34.33,mistralai/Mistral-7B-v0.1,2,10.50,deepseek-ai/deepseek-coder-6.7b-base,3,15.80,False
+program repair,25,0.92,1.00,0.70,0,3,24.00,64.00,12.00,bigcode/starcoder,2,16.70,bigcode/starcoder,2,16.70,True
+program repair,25,0.92,1.00,0.70,0,3,24.00,64.00,12.00,bigcode/starcoder,2,16.70,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,2,16.70,False
+program repair,25,0.92,1.00,0.70,0,3,24.00,64.00,12.00,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,2,16.70,bigcode/starcoder,2,16.70,False
+program repair,25,0.92,1.00,0.70,0,3,24.00,64.00,12.00,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,2,16.70,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,2,16.70,True
+code summarization,61,0.85,1.00,0.85,0,3,39.34,40.98,19.67,Salesforce/codet5-base,8,25.00,Salesforce/codet5-base,8,25.00,True
+code translation,112,0.84,1.00,0.92,0,3,42.86,38.39,18.75,rombodawg/rombos_Replete-Coder-Llama3-8B,4,8.50,rombodawg/rombos_Replete-Coder-Llama3-8B,5,10.60,True
+defect detection,39,0.82,1.00,0.91,0,3,46.15,30.77,23.08,microsoft/codebert-base,3,21.40,FacebookAI/roberta-base,3,21.40,False

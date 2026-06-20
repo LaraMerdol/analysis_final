@@ -1,0 +1,193 @@
+activity_name,task_name,strategy,count
+requirements engineering,coreference detection,Quantized,1
+requirements engineering,functional requirement,Fine-tuned,2
+requirements engineering,functional requirement,Original,1
+requirements engineering,requirements analysis,Fine-tuned,3
+requirements engineering,requirements analysis,Original,1
+requirements engineering,requirements classification,Fine-tuned,4
+requirements engineering,requirements classification,Original,2
+requirements engineering,requirements engineering,Fine-tuned,1
+requirements engineering,requirements engineering,Original,3
+requirements engineering,requirements specification,Fine-tuned,3
+requirements engineering,requirements specification,Original,1
+requirements engineering,requirements validation,Original,2
+requirements engineering,software requirement,Fine-tuned,6
+requirements engineering,software requirement,Original,4
+requirements engineering,specification generation,Quantized,2
+requirements engineering,system requirement,Fine-tuned,1
+requirements engineering,system requirement,Quantized,2
+requirements engineering,use cases generation,Fine-tuned,1
+requirements engineering,use cases generation,Original,1
+requirements engineering,use cases generation,Quantized,1
+software design,architectural design,Fine-tuned,1
+software design,architectural design,Merge,1
+software design,architectural design,Original,1
+software design,architecture pattern,Original,3
+software design,design pattern,Fine-tuned,13
+software design,design pattern,Merge,2
+software design,design pattern,Original,1
+software design,design pattern,Quantized,3
+software design,rapid prototyping,Adapter,3
+software design,rapid prototyping,Fine-tuned,3
+software design,rapid prototyping,Merge,1
+software design,rapid prototyping,Quantized,7
+software design,software architecture,Fine-tuned,3
+software design,software design,Fine-tuned,3
+software design,software design,Quantized,1
+software design,structural design,Fine-tuned,1
+software design,system design,Adapter,2
+software design,system design,Fine-tuned,9
+software design,system design,Merge,1
+software design,system design,Original,20
+software design,system design,Quantized,7
+software implementation,api recommendation,Fine-tuned,5
+software implementation,api recommendation,Original,1
+software implementation,code comment generation,Fine-tuned,4
+software implementation,code comment generation,Original,2
+software implementation,code completion,Adapter,19
+software implementation,code completion,Fine-tuned,195
+software implementation,code completion,Merge,6
+software implementation,code completion,Original,141
+software implementation,code completion,Quantized,173
+software implementation,code editing,Adapter,3
+software implementation,code editing,Fine-tuned,16
+software implementation,code editing,Original,7
+software implementation,code editing,Quantized,16
+software implementation,code generation,Adapter,95
+software implementation,code generation,Fine-tuned,1060
+software implementation,code generation,Merge,70
+software implementation,code generation,Original,635
+software implementation,code generation,Quantized,775
+software implementation,code recommendation,Original,2
+software implementation,code representation,Fine-tuned,8
+software implementation,code representation,Original,8
+software implementation,code representation,Quantized,2
+software implementation,code search,Adapter,17
+software implementation,code search,Fine-tuned,28
+software implementation,code search,Merge,1
+software implementation,code search,Original,25
+software implementation,code search,Quantized,8
+software implementation,code summarization,Adapter,1
+software implementation,code summarization,Fine-tuned,23
+software implementation,code summarization,Original,21
+software implementation,code summarization,Quantized,2
+software implementation,code translation,Adapter,2
+software implementation,code translation,Fine-tuned,28
+software implementation,code translation,Original,42
+software implementation,code translation,Quantized,8
+software implementation,code understanding,Adapter,4
+software implementation,code understanding,Fine-tuned,39
+software implementation,code understanding,Merge,1
+software implementation,code understanding,Original,43
+software implementation,code understanding,Quantized,22
+software implementation,coding,Adapter,25
+software implementation,coding,Fine-tuned,467
+software implementation,coding,Merge,21
+software implementation,coding,Original,193
+software implementation,coding,Quantized,441
+software implementation,data analysis,Adapter,4
+software implementation,data analysis,Fine-tuned,66
+software implementation,data analysis,Merge,8
+software implementation,data analysis,Original,35
+software implementation,data analysis,Quantized,33
+software implementation,instruction generation,Adapter,2
+software implementation,instruction generation,Fine-tuned,3
+software implementation,instruction generation,Original,7
+software implementation,program synthesis,Adapter,1
+software implementation,program synthesis,Fine-tuned,19
+software implementation,program synthesis,Original,40
+software implementation,program synthesis,Quantized,21
+software implementation,software implementation,Original,1
+software implementation,type inference,Fine-tuned,2
+software implementation,type inference,Original,1
+software implementation,type inference,Quantized,1
+software maintenance,bug prediction,Fine-tuned,1
+software maintenance,code clone detection,Fine-tuned,1
+software maintenance,code clone detection,Original,3
+software maintenance,code clone detection,Quantized,1
+software maintenance,code coverage prediction,Fine-tuned,1
+software maintenance,code review,Adapter,18
+software maintenance,code review,Fine-tuned,30
+software maintenance,code review,Original,25
+software maintenance,code review,Quantized,9
+software maintenance,corrective maintenance,Fine-tuned,1
+software maintenance,debugging,Adapter,5
+software maintenance,debugging,Fine-tuned,8
+software maintenance,debugging,Merge,3
+software maintenance,debugging,Original,11
+software maintenance,debugging,Quantized,3
+software maintenance,duplicate bug report detection,Original,1
+software maintenance,log parsing,Fine-tuned,1
+software maintenance,logging,Adapter,7
+software maintenance,logging,Fine-tuned,26
+software maintenance,logging,Merge,1
+software maintenance,logging,Original,18
+software maintenance,logging,Quantized,5
+software maintenance,preventive maintenance,Fine-tuned,1
+software maintenance,program repair,Fine-tuned,9
+software maintenance,program repair,Original,5
+software maintenance,sentiment analysis,Fine-tuned,21
+software maintenance,sentiment analysis,Merge,1
+software maintenance,sentiment analysis,Original,19
+software maintenance,sentiment analysis,Quantized,4
+software maintenance,software maintenance,Fine-tuned,6
+software maintenance,software maintenance,Original,3
+software quality assurance,bug localization,Adapter,1
+software quality assurance,bug localization,Fine-tuned,1
+software quality assurance,construction for security,Adapter,7
+software quality assurance,construction for security,Fine-tuned,4
+software quality assurance,construction for security,Original,3
+software quality assurance,construction for security,Quantized,4
+software quality assurance,cybersecurity,Adapter,2
+software quality assurance,cybersecurity,Fine-tuned,13
+software quality assurance,cybersecurity,Original,15
+software quality assurance,cybersecurity,Quantized,13
+software quality assurance,decompilation,Adapter,1
+software quality assurance,decompilation,Original,7
+software quality assurance,decompilation,Quantized,1
+software quality assurance,defect detection,Fine-tuned,13
+software quality assurance,defect detection,Original,8
+software quality assurance,defect detection,Quantized,2
+software quality assurance,exploratory testing,Original,1
+software quality assurance,gui testing,Fine-tuned,1
+software quality assurance,gui testing,Original,1
+software quality assurance,gui testing,Quantized,1
+software quality assurance,information security,Adapter,9
+software quality assurance,information security,Fine-tuned,15
+software quality assurance,information security,Original,8
+software quality assurance,information security,Quantized,9
+software quality assurance,quality assurance,Fine-tuned,10
+software quality assurance,quality assurance,Original,1
+software quality assurance,quality management,Quantized,1
+software quality assurance,security design,Fine-tuned,1
+software quality assurance,security testing,Adapter,3
+software quality assurance,security testing,Fine-tuned,4
+software quality assurance,software quality,Fine-tuned,3
+software quality assurance,software quality,Original,1
+software quality assurance,software quality,Quantized,1
+software quality assurance,software security,Adapter,1
+software quality assurance,software security,Fine-tuned,1
+software quality assurance,software security,Original,1
+software quality assurance,software testing,Fine-tuned,3
+software quality assurance,software testing,Original,1
+software quality assurance,software testing,Quantized,2
+software quality assurance,static analysis,Adapter,6
+software quality assurance,static analysis,Fine-tuned,13
+software quality assurance,static analysis,Original,4
+software quality assurance,static analysis,Quantized,3
+software quality assurance,test generation,Adapter,1
+software quality assurance,test generation,Fine-tuned,5
+software quality assurance,test generation,Original,7
+software quality assurance,test generation,Quantized,2
+software quality assurance,testing automation,Fine-tuned,2
+software quality assurance,testing automation,Original,2
+software quality assurance,testing automation,Quantized,1
+software quality assurance,verification,Adapter,11
+software quality assurance,verification,Fine-tuned,17
+software quality assurance,verification,Original,19
+software quality assurance,verification,Quantized,8
+software quality assurance,vulnerability detection,Adapter,3
+software quality assurance,vulnerability detection,Fine-tuned,29
+software quality assurance,vulnerability detection,Original,22
+software quality assurance,vulnerability detection,Quantized,3
+software quality assurance,vulnerability management,Original,1

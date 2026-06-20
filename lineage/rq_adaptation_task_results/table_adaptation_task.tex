@@ -1,0 +1,84 @@
+\begin{table}[t]
+\centering
+\caption{Adaptation strategy distribution by SE task.}
+\label{tab:adaptation_task}
+\footnotesize
+\begin{tabular}{lrrrrrrr}
+\toprule
+Task & Orig & FT & Quant & Adpt & Mrg & Mix & Total \\
+\midrule
+  api recommendation & 1 & 5 & 0 & 0 & 0 & 0 & 6 \\
+  architectural design & 1 & 1 & 0 & 0 & 1 & 0 & 3 \\
+  architecture pattern & 3 & 0 & 0 & 0 & 0 & 0 & 3 \\
+  bug localization & 0 & 1 & 0 & 1 & 0 & 0 & 2 \\
+  bug prediction & 0 & 1 & 0 & 0 & 0 & 0 & 1 \\
+  code clone detection & 3 & 1 & 1 & 0 & 0 & 0 & 5 \\
+  code comment generation & 2 & 4 & 0 & 0 & 0 & 0 & 6 \\
+  code completion & 141 & 195 & 173 & 19 & 6 & 0 & 534 \\
+  code coverage prediction & 0 & 1 & 0 & 0 & 0 & 0 & 1 \\
+  code editing & 7 & 16 & 16 & 3 & 0 & 0 & 42 \\
+  code generation & 635 & 1060 & 775 & 95 & 70 & 0 & 2635 \\
+  code recommendation & 2 & 0 & 0 & 0 & 0 & 0 & 2 \\
+  code representation & 8 & 8 & 2 & 0 & 0 & 0 & 18 \\
+  code review & 25 & 30 & 9 & 18 & 0 & 0 & 82 \\
+  code search & 25 & 28 & 8 & 17 & 1 & 0 & 79 \\
+  code summarization & 21 & 23 & 2 & 1 & 0 & 0 & 47 \\
+  code translation & 42 & 28 & 8 & 2 & 0 & 0 & 80 \\
+  code understanding & 43 & 39 & 22 & 4 & 1 & 0 & 109 \\
+  coding & 193 & 467 & 441 & 25 & 21 & 0 & 1147 \\
+  construction for security & 3 & 4 & 4 & 7 & 0 & 0 & 18 \\
+  coreference detection & 0 & 0 & 1 & 0 & 0 & 0 & 1 \\
+  corrective maintenance & 0 & 1 & 0 & 0 & 0 & 0 & 1 \\
+  cybersecurity & 15 & 13 & 13 & 2 & 0 & 0 & 43 \\
+  data analysis & 35 & 66 & 33 & 4 & 8 & 0 & 146 \\
+  debugging & 11 & 8 & 3 & 5 & 3 & 0 & 30 \\
+  decompilation & 7 & 0 & 1 & 1 & 0 & 0 & 9 \\
+  defect detection & 8 & 13 & 2 & 0 & 0 & 0 & 23 \\
+  design pattern & 1 & 13 & 3 & 0 & 2 & 0 & 19 \\
+  duplicate bug report d... & 1 & 0 & 0 & 0 & 0 & 0 & 1 \\
+  exploratory testing & 1 & 0 & 0 & 0 & 0 & 0 & 1 \\
+  functional requirement & 1 & 2 & 0 & 0 & 0 & 0 & 3 \\
+  gui testing & 1 & 1 & 1 & 0 & 0 & 0 & 3 \\
+  information security & 8 & 15 & 9 & 9 & 0 & 0 & 41 \\
+  instruction generation & 7 & 3 & 0 & 2 & 0 & 0 & 12 \\
+  log parsing & 0 & 1 & 0 & 0 & 0 & 0 & 1 \\
+  logging & 18 & 26 & 5 & 7 & 1 & 0 & 57 \\
+  preventive maintenance & 0 & 1 & 0 & 0 & 0 & 0 & 1 \\
+  program repair & 5 & 9 & 0 & 0 & 0 & 0 & 14 \\
+  program synthesis & 40 & 19 & 21 & 1 & 0 & 0 & 81 \\
+  quality assurance & 1 & 10 & 0 & 0 & 0 & 0 & 11 \\
+  quality management & 0 & 0 & 1 & 0 & 0 & 0 & 1 \\
+  rapid prototyping & 0 & 3 & 7 & 3 & 1 & 0 & 14 \\
+  requirements analysis & 1 & 3 & 0 & 0 & 0 & 0 & 4 \\
+  requirements classific... & 2 & 4 & 0 & 0 & 0 & 0 & 6 \\
+  requirements engineering & 3 & 1 & 0 & 0 & 0 & 0 & 4 \\
+  requirements specifica... & 1 & 3 & 0 & 0 & 0 & 0 & 4 \\
+  requirements validation & 2 & 0 & 0 & 0 & 0 & 0 & 2 \\
+  security design & 0 & 1 & 0 & 0 & 0 & 0 & 1 \\
+  security testing & 0 & 4 & 0 & 3 & 0 & 0 & 7 \\
+  sentiment analysis & 19 & 21 & 4 & 0 & 1 & 0 & 45 \\
+  software architecture & 0 & 3 & 0 & 0 & 0 & 0 & 3 \\
+  software design & 0 & 3 & 1 & 0 & 0 & 0 & 4 \\
+  software implementation & 1 & 0 & 0 & 0 & 0 & 0 & 1 \\
+  software maintenance & 3 & 6 & 0 & 0 & 0 & 0 & 9 \\
+  software quality & 1 & 3 & 1 & 0 & 0 & 0 & 5 \\
+  software requirement & 4 & 6 & 0 & 0 & 0 & 0 & 10 \\
+  software security & 1 & 1 & 0 & 1 & 0 & 0 & 3 \\
+  software testing & 1 & 3 & 2 & 0 & 0 & 0 & 6 \\
+  specification generation & 0 & 0 & 2 & 0 & 0 & 0 & 2 \\
+  static analysis & 4 & 13 & 3 & 6 & 0 & 0 & 26 \\
+  structural design & 0 & 1 & 0 & 0 & 0 & 0 & 1 \\
+  system design & 20 & 9 & 7 & 2 & 1 & 0 & 39 \\
+  system requirement & 0 & 1 & 2 & 0 & 0 & 0 & 3 \\
+  test generation & 7 & 5 & 2 & 1 & 0 & 0 & 15 \\
+  testing automation & 2 & 2 & 1 & 0 & 0 & 0 & 5 \\
+  type inference & 1 & 2 & 1 & 0 & 0 & 0 & 4 \\
+  use cases generation & 1 & 1 & 1 & 0 & 0 & 0 & 3 \\
+  verification & 19 & 17 & 8 & 11 & 0 & 0 & 55 \\
+  vulnerability detection & 22 & 29 & 3 & 3 & 0 & 0 & 57 \\
+  vulnerability management & 1 & 0 & 0 & 0 & 0 & 0 & 1 \\
+\midrule
+  \multicolumn{8}{l}{$\chi^2=847.42$, $p=2.31e-59$, Cram\'er's $V=0.194$ (small)} \\
+\bottomrule
+\end{tabular}
+\end{table}

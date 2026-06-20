@@ -1,0 +1,11 @@
+activity_1,activity_2,n_1,n_2,median_1,median_2,U_statistic,mw_p_value,dunn_p_bonferroni,significant_dunn,cliffs_delta,effect_magnitude
+requirements engineering,software design,31,71,1.0000,1.0000,822.0000,0.0350,0.2381,False,-0.2531,small
+requirements engineering,software implementation,31,3742,1.0000,1.0000,47536.5000,0.0684,0.7213,False,-0.1804,small
+requirements engineering,software maintenance,31,225,1.0000,1.0000,3166.5000,0.3810,1.0000,False,-0.0920,negligible
+requirements engineering,software quality assurance,31,267,1.0000,1.0000,3617.0000,0.2290,1.0000,False,-0.1260,negligible
+software design,software implementation,71,3742,1.0000,1.0000,144862.0000,0.1693,1.0000,False,0.0905,negligible
+software design,software maintenance,71,225,1.0000,1.0000,9201.5000,0.0437,0.3036,False,0.1520,small
+software design,software quality assurance,71,267,1.0000,1.0000,10612.5000,0.1067,0.8256,False,0.1196,negligible
+software implementation,software maintenance,3742,225,1.0000,1.0000,451781.5000,0.0523,0.5351,False,0.0732,negligible
+software implementation,software quality assurance,3742,267,1.0000,1.0000,518592.5000,0.2738,1.0000,False,0.0381,negligible
+software maintenance,software quality assurance,225,267,1.0000,1.0000,29091.0000,0.5279,1.0000,False,-0.0315,negligible

@@ -1,0 +1,32 @@
+task_id,Original,Fine-tuned,Quantized,Adapter,Merge,total
+code generation,635,1216,621,95,68,2635
+coding,193,578,330,25,21,1147
+code completion,141,223,145,19,6,534
+data analysis,35,76,23,4,8,146
+Other Tasks,44,62,16,6,1,129
+code understanding,43,43,18,4,1,109
+code review,25,31,8,18,0,82
+program synthesis,40,20,20,1,0,81
+code translation,42,29,7,2,0,80
+code search,25,29,7,17,1,79
+logging,18,26,5,7,1,57
+vulnerability detection,22,29,3,3,0,57
+verification,19,18,7,11,0,55
+code summarization,21,23,2,1,0,47
+sentiment analysis,19,21,4,0,1,45
+cybersecurity,15,14,12,2,0,43
+code editing,7,18,14,3,0,42
+information security,8,16,8,9,0,41
+system design,20,9,7,2,1,39
+debugging,11,9,2,5,3,30
+static analysis,4,14,2,6,0,26
+defect detection,8,13,2,0,0,23
+design pattern,1,13,3,0,2,19
+code representation,8,8,2,0,0,18
+construction for security,3,5,3,7,0,18
+test generation,7,5,2,1,0,15
+program repair,5,9,0,0,0,14
+rapid prototyping,0,3,7,3,1,14
+instruction generation,7,3,0,2,0,12
+quality assurance,1,10,0,0,0,11
+software requirement,4,6,0,0,0,10

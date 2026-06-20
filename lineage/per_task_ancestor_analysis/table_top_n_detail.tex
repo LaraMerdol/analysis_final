@@ -1,0 +1,229 @@
+\begin{table}[t]
+\centering
+\caption{Top-3 immediate and root ancestors per SE task.}
+\label{tab:top_n_ancestors_detail}
+\scriptsize
+\begin{tabular}{llrlr}
+\toprule
+SE Task & Immediate Ancestor & \# & Root Ancestor & \# \\
+\midrule
+  code completion & \texttt{infly/OpenCoder-1.5B-Base} & 29 & \texttt{infly/OpenCoder-1.5B-Base} & 29 \\
+   & \texttt{deepseek-ai/deepseek-c...} & 11 & \texttt{codellama/CodeLlama-7b-hf} & 28 \\
+   & \texttt{codellama/CodeLlama-7b-hf} & 8 & \texttt{mrm8488/bloom-560m-fin...} & 21 \\
+\addlinespace
+  code editing & \texttt{unsloth/qwen2.5-coder-...} & 3 & \texttt{Qwen/Qwen2.5-1.5B} & 6 \\
+   & \texttt{01-ai/Yi-Coder-1.5B} & 2 & \texttt{Qwen/Qwen2.5-7B} & 4 \\
+   & \texttt{MiniMaxAI/MiniMax-Text-01} & 2 & \texttt{cortexso/qwen2.5-coder} & 4 \\
+   & \texttt{Qwen/Qwen2.5-Coder-1.5B} & 2 & &  \\
+   & \texttt{cortexso/qwen2.5-coder} & 2 & &  \\
+   & \texttt{deepseek-ai/deepseek-c...} & 2 & &  \\
+   & \texttt{deepseek-ai/deepseek-c...} & 2 & &  \\
+   & \texttt{unsloth/qwen2.5-coder-...} & 2 & &  \\
+\addlinespace
+  code generation & \texttt{Qwen/Qwen3-0.6B-Base} & 50 & \texttt{Qwen/Qwen2.5-7B} & 80 \\
+   & \texttt{mistralai/Mistral-7B-v0.1} & 41 & \texttt{Qwen/Qwen3-0.6B-Base} & 73 \\
+   & \texttt{Qwen/Qwen3-1.7B-Base} & 37 & \texttt{mistralai/Mistral-7B-v0.1} & 73 \\
+\addlinespace
+  code representation & \texttt{FacebookAI/roberta-base} & 2 & \texttt{FacebookAI/roberta-base} & 3 \\
+   & \texttt{rednote-hilab/dots.ocr} & 2 & \texttt{rednote-hilab/dots.ocr} & 3 \\
+   & \texttt{IQuestLab/IQuest-Coder...} & 1 & \texttt{IQuestLab/IQuest-Coder...} & 1 \\
+   & \texttt{IQuestLab/IQuest-Coder...} & 1 & \texttt{IQuestLab/IQuest-Coder...} & 1 \\
+   & \texttt{Qwen/Qwen2.5-Coder-32B...} & 1 & \texttt{Qwen/Qwen2.5-32B} & 1 \\
+   & \texttt{kristaller486/dots.ocr...} & 1 & \texttt{microsoft/unixcoder-ba...} & 1 \\
+   & \texttt{microsoft/unixcoder-base} & 1 & &  \\
+   & \texttt{microsoft/unixcoder-ba...} & 1 & &  \\
+\addlinespace
+  code review & \texttt{Qwen/Qwen3-8B} & 3 & \texttt{Qwen/Qwen2.5-7B} & 6 \\
+   & \texttt{Qwen/Qwen2.5-Coder-32B...} & 2 & \texttt{deepseek-ai/deepseek-c...} & 4 \\
+   & \texttt{Qwen/Qwen2.5-Coder-7B-...} & 2 & \texttt{Qwen/Qwen3-4B-Base} & 3 \\
+   & \texttt{Qwen/Qwen3-4B} & 2 & \texttt{Qwen/Qwen3-8B-Base} & 3 \\
+   & \texttt{codellama/CodeLlama-7b...} & 2 & \texttt{codellama/CodeLlama-7b-hf} & 3 \\
+   & \texttt{deepseek-ai/deepseek-c...} & 2 & &  \\
+   & \texttt{ibm-granite/granite-20...} & 2 & &  \\
+   & \texttt{unsloth/qwen2.5-coder-...} & 2 & &  \\
+\addlinespace
+  code search & \texttt{nreimers/MiniLM-L6-H38...} & 7 & \texttt{nreimers/MiniLM-L6-H38...} & 7 \\
+   & \texttt{FacebookAI/roberta-base} & 3 & \texttt{FacebookAI/roberta-base} & 5 \\
+   & \texttt{Qwen/Qwen2.5-VL-3B-Ins...} & 3 & \texttt{Qwen/Qwen2.5-0.5B} & 4 \\
+   & \texttt{lightonai/LateOn-Code-...} & 3 & &  \\
+   & \texttt{microsoft/codebert-base} & 3 & &  \\
+\addlinespace
+  code summarization & \texttt{Salesforce/codet5-base} & 6 & \texttt{Salesforce/codet5-base} & 6 \\
+   & \texttt{google-t5/t5-base} & 5 & \texttt{google-t5/t5-base} & 5 \\
+   & \texttt{FacebookAI/roberta-base} & 2 & \texttt{FacebookAI/roberta-base} & 2 \\
+   & \texttt{unsloth/gpt-oss-20b-un...} & 2 & \texttt{openai/gpt-oss-20b} & 2 \\
+\addlinespace
+  code translation & \texttt{ibm-granite/granite-20...} & 3 & \texttt{Qwen/Qwen2-1.5B} & 4 \\
+   & \texttt{mradermacher/rombos_Re...} & 3 & \texttt{ibm-granite/granite-20...} & 4 \\
+   & \texttt{CohereLabs/c4ai-comman...} & 2 & \texttt{mrm8488/bloom-560m-fin...} & 4 \\
+   & \texttt{CohereLabs/c4ai-comman...} & 2 & &  \\
+   & \texttt{Qwen/Qwen2.5-14B} & 2 & &  \\
+   & \texttt{meta-llama/Llama-2-7b-hf} & 2 & &  \\
+   & \texttt{rombodawg/rombos_Reple...} & 2 & &  \\
+\addlinespace
+  code understanding & \texttt{M4-ai/tau-0.5B} & 5 & \texttt{Qwen/Qwen1.5-0.5B} & 8 \\
+   & \texttt{microsoft/Phi-3.5-mini...} & 5 & \texttt{microsoft/Phi-3.5-visi...} & 6 \\
+   & \texttt{google/gemma-2b} & 4 & \texttt{google/gemma-2b} & 5 \\
+   & &  & \texttt{microsoft/Phi-3.5-mini...} & 5 \\
+\addlinespace
+  coding & \texttt{Qwen/Qwen2.5-Coder-7B-...} & 14 & \texttt{Qwen/Qwen2.5-7B} & 47 \\
+   & \texttt{Qwen/Qwen3-1.7B-Base} & 13 & \texttt{Qwen/Qwen2.5-32B} & 32 \\
+   & \texttt{meta-llama/Llama-3.1-8...} & 13 & \texttt{Qwen/Qwen2.5-1.5B} & 31 \\
+\addlinespace
+  construction for ... & \texttt{Qwen/Qwen2.5-3B-Instruct} & 3 & \texttt{Qwen/Qwen2.5-3B} & 6 \\
+   & \texttt{Qwen/Qwen2.5-3B} & 2 & \texttt{Qwen/Qwen2.5-7B} & 3 \\
+   & \texttt{Qwen/Qwen2.5-7B-Instruct} & 1 & \texttt{Qwen/Qwen3-1.7B-Base} & 1 \\
+   & \texttt{Qwen/Qwen2.5-Coder-3B} & 1 & \texttt{deepseek-ai/deepseek-c...} & 1 \\
+   & \texttt{Qwen/Qwen2.5-Coder-7B-...} & 1 & \texttt{distilbert/distilbert-...} & 1 \\
+   & \texttt{Qwen/Qwen3-1.7B-Base} & 1 & \texttt{distilbert/distilgpt2} & 1 \\
+   & \texttt{deepseek-ai/deepseek-c...} & 1 & \texttt{meta-llama/Llama-3.1-8B} & 1 \\
+   & \texttt{distilbert/distilbert-...} & 1 & \texttt{nvidia/Nemotron-Cascad...} & 1 \\
+   & \texttt{distilbert/distilgpt2} & 1 & &  \\
+   & \texttt{meta-llama/Llama-3.1-8...} & 1 & &  \\
+   & \texttt{microsoft/NextCoder-7B} & 1 & &  \\
+   & \texttt{nvidia/Nemotron-Cascad...} & 1 & &  \\
+\addlinespace
+  cybersecurity & \texttt{WhiteRabbitNeo/WhiteRa...} & 3 & \texttt{Qwen/Qwen2.5-7B} & 4 \\
+   & \texttt{meta-llama/Llama-3.1-8...} & 3 & \texttt{meta-llama/Llama-3.1-8B} & 4 \\
+   & \texttt{cognitivecomputations/...} & 2 & \texttt{WhiteRabbitNeo/WhiteRa...} & 3 \\
+   & \texttt{microsoft/Phi-3-mini-1...} & 2 & &  \\
+   & \texttt{unsloth/qwen2.5-coder-...} & 2 & &  \\
+\addlinespace
+  data analysis & \texttt{Qwen/Qwen2.5-14B-Instruct} & 6 & \texttt{Qwen/Qwen2.5-14B} & 20 \\
+   & \texttt{EssentialAI/rnj-1-inst...} & 4 & \texttt{Qwen/Qwen2.5-7B} & 7 \\
+   & \texttt{Qwen/Qwen2.5-7B-Instruct} & 4 & \texttt{meta-llama/Llama-3.1-8B} & 7 \\
+\addlinespace
+  debugging & \texttt{deepseek-ai/deepseek-c...} & 2 & \texttt{Qwen/Qwen2.5-7B} & 2 \\
+   & \texttt{meta-llama/Llama-3.2-3B} & 2 & \texttt{deepseek-ai/deepseek-c...} & 2 \\
+   & \texttt{stepfun-ai/Step-3.5-Flash} & 2 & \texttt{meta-llama/Llama-3.2-3B} & 2 \\
+\addlinespace
+  defect detection & \texttt{microsoft/codebert-base} & 3 & \texttt{microsoft/codebert-base} & 3 \\
+   & \texttt{Qwen/Qwen2.5-VL-7B-Ins...} & 1 & \texttt{Qwen/Qwen2.5-VL-7B-Ins...} & 1 \\
+   & \texttt{Salesforce/codet5-base} & 1 & \texttt{Salesforce/codet5-base} & 1 \\
+   & \texttt{ZZZZCCCC/Codet5} & 1 & \texttt{Ultralytics/YOLO11} & 1 \\
+   & \texttt{amaye15/autoencoder} & 1 & \texttt{Ultralytics/YOLOv8} & 1 \\
+   & \texttt{bigcode/starcoderbase} & 1 & \texttt{amaye15/autoencoder} & 1 \\
+   & \texttt{google/efficientnet-b0} & 1 & \texttt{google/efficientnet-b0} & 1 \\
+   & \texttt{google/paligemma-3b-mi...} & 1 & \texttt{google/paligemma-3b-mi...} & 1 \\
+   & \texttt{meta-llama/Llama-3.1-8...} & 1 & \texttt{meta-llama/Llama-3.1-8B} & 1 \\
+   & \texttt{mobilint/YOLO11l} & 1 & \texttt{mrm8488/bloom-560m-fin...} & 1 \\
+   & \texttt{mobilint/YOLOv8s-cls} & 1 & \texttt{mrm8488/codebert2codeb...} & 1 \\
+   & \texttt{mrm8488/codebert2codeb...} & 1 & \texttt{xunge/VulBERTa} & 1 \\
+   & \texttt{xunge/VulBERTa} & 1 & &  \\
+\addlinespace
+  design pattern & \texttt{BenevolenceMessiah/Yi-...} & 2 & \texttt{01-ai/Yi-Coder-9B} & 2 \\
+   & \texttt{Qwen/Qwen2.5-Coder-14B...} & 2 & \texttt{Qwen/Qwen2.5-14B} & 2 \\
+   & \texttt{Qwen/Qwen2.5-Coder-32B...} & 2 & \texttt{Qwen/Qwen2.5-32B} & 2 \\
+   & &  & \texttt{Qwen/Qwen3-4B-Base} & 2 \\
+\addlinespace
+  information security & \texttt{Qwen/Qwen3-0.6B} & 3 & \texttt{meta-llama/Llama-3.1-8B} & 7 \\
+   & \texttt{Qwen/Qwen2.5-3B-Instruct} & 2 & \texttt{Qwen/Qwen2.5-3B} & 4 \\
+   & \texttt{Qwen/Qwen2.5-7B-Instruct} & 2 & \texttt{Qwen/Qwen2.5-7B} & 4 \\
+   & \texttt{meta-llama/Llama-3.1-8...} & 2 & &  \\
+   & \texttt{meta-llama/Llama-3.2-3...} & 2 & &  \\
+\addlinespace
+  logging & \texttt{distilbert/distilbert-...} & 3 & \texttt{distilbert/distilbert-...} & 3 \\
+   & \texttt{BenevolenceMessiah/Yi-...} & 1 & \texttt{Qwen/Qwen2.5-3B} & 2 \\
+   & \texttt{DIvest1ng/LogBert} & 1 & \texttt{Qwen/Qwen3-0.6B-Base} & 2 \\
+   & \texttt{DesilDev/t5-small-summery} & 1 & \texttt{answerdotai/ModernBERT...} & 2 \\
+   & \texttt{EleutherAI/pythia-14m} & 1 & &  \\
+   & \texttt{EleutherAI/pythia-70m} & 1 & &  \\
+   & \texttt{EssentialAI/rnj-1} & 1 & &  \\
+   & \texttt{FacebookAI/roberta-base} & 1 & &  \\
+   & \texttt{HuggingFaceTB/SmolLM2-...} & 1 & &  \\
+   & \texttt{HuggingFaceTB/SmolLM3-3B} & 1 & &  \\
+   & \texttt{NousResearch/Llama-2-7...} & 1 & &  \\
+   & \texttt{Qwen/Qwen2.5-0.5B} & 1 & &  \\
+   & \texttt{Qwen/Qwen2.5-3B-Instruct} & 1 & &  \\
+   & \texttt{Qwen/Qwen2.5-Coder-3B-...} & 1 & &  \\
+   & \texttt{Qwen/Qwen3-0.6B} & 1 & &  \\
+   & \texttt{Qwen/Qwen3-0.6B-Base} & 1 & &  \\
+   & \texttt{Qwen/Qwen3-30B-A3B} & 1 & &  \\
+   & \texttt{Qwen/Qwen3-8B} & 1 & &  \\
+   & \texttt{Qwen/Qwen3-Coder-480B-...} & 1 & &  \\
+   & \texttt{TinyLlama/TinyLlama-1....} & 1 & &  \\
+   & \texttt{Tongyi-MAI/Z-Image-Turbo} & 1 & &  \\
+   & \texttt{albert/albert-base-v2} & 1 & &  \\
+   & \texttt{allenai/longformer-bas...} & 1 & &  \\
+   & \texttt{answerdotai/ModernBERT...} & 1 & &  \\
+   & \texttt{codellama/CodeLlama-7b-hf} & 1 & &  \\
+   & \texttt{deepseek-ai/DeepSeek-R...} & 1 & &  \\
+   & \texttt{facebook/bart-base} & 1 & &  \\
+   & \texttt{google-bert/bert-base-...} & 1 & &  \\
+   & \texttt{google/gemma-2b-it} & 1 & &  \\
+   & \texttt{gpt2} & 1 & &  \\
+   & \texttt{meta-llama/Llama-3.2-3...} & 1 & &  \\
+   & \texttt{meta-llama/Meta-Llama-...} & 1 & &  \\
+   & \texttt{mistralai/Mistral-7B-I...} & 1 & &  \\
+   & \texttt{mistralai/Mistral-7B-I...} & 1 & &  \\
+   & \texttt{nomic-ai/modernbert-em...} & 1 & &  \\
+   & \texttt{sentence-transformers/...} & 1 & &  \\
+   & \texttt{yulan-team/YuLan-Mini} & 1 & &  \\
+\addlinespace
+  program repair & \texttt{Qwen/Qwen2.5-Coder-1.5...} & 1 & \texttt{Qwen/Qwen2.5-1.5B} & 1 \\
+   & \texttt{Salesforce/codet5-small} & 1 & \texttt{codellama/CodeLlama-13...} & 1 \\
+   & \texttt{ZZZZCCCC/Codet5} & 1 & \texttt{codellama/CodeLlama-70...} & 1 \\
+   & \texttt{bigcode/starcoder} & 1 & \texttt{codellama/CodeLlama-7b-hf} & 1 \\
+   & \texttt{codellama/CodeLlama-13...} & 1 & \texttt{mrm8488/bloom-560m-fin...} & 1 \\
+   & \texttt{codellama/CodeLlama-70...} & 1 & &  \\
+   & \texttt{codellama/CodeLlama-7b...} & 1 & &  \\
+   & \texttt{meta-llama/CodeLlama-7...} & 1 & &  \\
+   & \texttt{tiiuae/Falcon3-3B-Inst...} & 1 & &  \\
+\addlinespace
+  program synthesis & \texttt{Salesforce/codegen-350...} & 6 & \texttt{Salesforce/codegen-350...} & 10 \\
+   & \texttt{Salesforce/codegen-350...} & 4 & \texttt{Salesforce/codegen-16B...} & 4 \\
+   & \texttt{google-t5/t5-base} & 3 & \texttt{Salesforce/codegen-2B-...} & 3 \\
+   & &  & \texttt{google-t5/t5-base} & 3 \\
+\addlinespace
+  rapid prototyping & \texttt{Qwen/Qwen3-8B} & 2 & \texttt{Qwen/Qwen2.5-7B} & 2 \\
+   & \texttt{Tesslate/UIGEN-X-4B-0729} & 2 & \texttt{Qwen/Qwen3-4B-Base} & 2 \\
+   & \texttt{EpistemeAI/VibeCoder-2...} & 1 & \texttt{Qwen/Qwen3-8B-Base} & 2 \\
+   & \texttt{Or4cl3-1/SAM-Gemini-BL...} & 1 & \texttt{openai/gpt-oss-20b} & 2 \\
+   & \texttt{Or4cl3-1/code-slerp} & 1 & &  \\
+   & \texttt{Qwen/Qwen2.5-Coder-7B} & 1 & &  \\
+   & \texttt{Qwen/Qwen2.5-Coder-7B-...} & 1 & &  \\
+   & \texttt{Salesforce/codegen-350...} & 1 & &  \\
+   & \texttt{google/gemma-7b-it} & 1 & &  \\
+   & \texttt{mistralai/Mistral-7B-v0.1} & 1 & &  \\
+   & \texttt{openai-community/gpt2} & 1 & &  \\
+   & \texttt{openai/gpt-oss-20b} & 1 & &  \\
+   & \texttt{unsloth/gpt-oss-120b-u...} & 1 & &  \\
+\addlinespace
+  sentiment analysis & \texttt{google-bert/bert-base-...} & 4 & \texttt{google-bert/bert-base-...} & 4 \\
+   & \texttt{VietAI/vit5-base} & 2 & \texttt{Qwen/Qwen2.5-7B} & 2 \\
+   & \texttt{distilbert/distilbert-...} & 2 & \texttt{VietAI/vit5-base} & 2 \\
+   & &  & \texttt{distilbert/distilbert-...} & 2 \\
+\addlinespace
+  static analysis & \texttt{Qwen/Qwen2.5-3B-Instruct} & 3 & \texttt{Qwen/Qwen2.5-7B} & 5 \\
+   & \texttt{Qwen/Qwen2.5-7B-Instruct} & 2 & \texttt{Qwen/Qwen2.5-3B} & 4 \\
+   & \texttt{microsoft/codebert-base} & 2 & \texttt{microsoft/codebert-base} & 2 \\
+   & \texttt{unsloth/qwen2.5-coder-...} & 2 & &  \\
+\addlinespace
+  system design & \texttt{BenevolenceMessiah/Yi-...} & 2 & \texttt{deepseek-ai/deepseek-c...} & 3 \\
+   & \texttt{MiniMaxAI/MiniMax-M2.5} & 2 & \texttt{01-ai/Yi-Coder-9B} & 2 \\
+   & \texttt{deepseek-ai/DeepSeek-R...} & 2 & \texttt{MiniMaxAI/MiniMax-M2.5} & 2 \\
+   & \texttt{m-a-p/OpenCodeInterpre...} & 2 & \texttt{deepseek-ai/DeepSeek-R...} & 2 \\
+   & \texttt{mistralai/Mistral-7B-v0.1} & 2 & \texttt{mistralai/Mistral-7B-v0.1} & 2 \\
+\addlinespace
+  test generation & \texttt{Salesforce/codet5p-220m} & 2 & \texttt{Salesforce/codet5p-220m} & 2 \\
+   & \texttt{meta-llama/CodeLlama-1...} & 2 & \texttt{meta-llama/CodeLlama-3...} & 2 \\
+   & \texttt{Qwen/Qwen2.5-Coder-14B} & 1 & \texttt{meta-llama/CodeLlama-7...} & 2 \\
+   & \texttt{codellama/CodeLlama-7b...} & 1 & &  \\
+   & \texttt{meta-llama/Llama-3.1-8...} & 1 & &  \\
+   & \texttt{unsloth/gpt-oss-120b-u...} & 1 & &  \\
+\addlinespace
+  verification & \texttt{khazarai/Qwen3.5-2B-Qw...} & 3 & \texttt{meta-llama/Llama-3.1-8B} & 5 \\
+   & \texttt{Lewdiculous/L3-8B-Sthe...} & 2 & \texttt{Qwen/Qwen2.5-3B} & 3 \\
+   & \texttt{Qwen/Qwen2.5-3B-Instruct} & 2 & \texttt{Qwen/Qwen3.5-2B-Base} & 3 \\
+   & \texttt{meta-llama/Llama-3.1-8B} & 2 & &  \\
+   & \texttt{meta-llama/Llama-3.1-8...} & 2 & &  \\
+\addlinespace
+  vulnerability det... & \texttt{microsoft/codebert-base} & 4 & \texttt{Qwen/Qwen2.5-7B} & 4 \\
+   & \texttt{Qwen/Qwen2.5-7B-Instruct} & 3 & \texttt{microsoft/codebert-base} & 4 \\
+   & \texttt{microsoft/unixcoder-base} & 3 & \texttt{FacebookAI/roberta-base} & 3 \\
+   & &  & \texttt{ibm-granite/granite-20...} & 3 \\
+   & &  & \texttt{meta-llama/Llama-3.1-8B} & 3 \\
+\addlinespace
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,6 @@
+activity_name,Adapter,Fine-tuned,Merge,Original,Quantized
+requirements engineering,-1.219,0.955,-0.832,0.827,-1.018
+software design,0.445,-0.833,2.022,0.737,-0.675
+software implementation,-7.001,-0.570,1.479,-4.528,7.844
+software maintenance,6.173,0.974,-0.413,2.502,-6.265
+software quality assurance,4.511,0.021,-2.511,3.489,-4.726

@@ -1,0 +1,224 @@
+se_task,rank,base_model,n_derived_models,share_pct
+api recommendation,1,FacebookAI/roberta-base,2,40.0
+api recommendation,2,SEBIS/code_trans_t5_base_code_documentation_generation_java,2,40.0
+api recommendation,3,google-t5/t5-large,1,20.0
+architectural design,1,Qwen/Qwen3-4B-Base,1,50.0
+architectural design,2,WizardLMTeam/WizardMath-70B-V1.0,1,50.0
+architectural design,3,cognitivecomputations/dolphin-2.2-70b,1,50.0
+architectural design,4,dphn/dolphin-2.2-70b,1,50.0
+architectural design,5,meta-llama/Llama-2-70b,1,50.0
+bug localization,1,meta-llama/Meta-Llama-3-8B-Instruct,1,100.0
+bug prediction,1,meta-llama/Llama-3.1-8B,1,100.0
+code clone detection,1,Salesforce/codet5-base,1,100.0
+code comment generation,1,google-t5/t5-base,2,50.0
+code comment generation,2,SEBIS/code_trans_t5_base_code_documentation_generation_java,1,25.0
+code comment generation,3,Salesforce/codet5-base,1,25.0
+code completion,1,infly/OpenCoder-1.5B-Base,29,7.7
+code completion,2,codellama/CodeLlama-7b-hf,28,7.4
+code completion,3,mrm8488/bloom-560m-finetuned-the-stack-rust,21,5.6
+code completion,4,meta-llama/Llama-3.1-8B,15,4.0
+code completion,5,deepseek-ai/deepseek-coder-1.3b-base,15,4.0
+code coverage prediction,1,google-bert/bert-base-uncased,1,100.0
+code editing,1,Qwen/Qwen2.5-1.5B,6,17.1
+code editing,2,Qwen/Qwen2.5-7B,4,11.4
+code editing,3,cortexso/qwen2.5-coder,4,11.4
+code editing,4,deepseek-ai/deepseek-coder-1.3b-base,3,8.6
+code editing,5,01-ai/Yi-Coder-1.5B,2,5.7
+code generation,1,Qwen/Qwen2.5-7B,80,4.2
+code generation,2,mistralai/Mistral-7B-v0.1,73,3.9
+code generation,3,Qwen/Qwen3-0.6B-Base,73,3.9
+code generation,4,meta-llama/Llama-3.1-8B,63,3.3
+code generation,5,Qwen/Qwen2.5-14B,60,3.2
+code representation,1,FacebookAI/roberta-base,3,30.0
+code representation,2,rednote-hilab/dots.ocr,3,30.0
+code representation,3,IQuestLab/IQuest-Coder-V1-40B-Instruct,1,10.0
+code representation,4,IQuestLab/IQuest-Coder-V1-40B-Loop-Instruct,1,10.0
+code representation,5,Qwen/Qwen2.5-32B,1,10.0
+code review,1,Qwen/Qwen2.5-7B,6,10.9
+code review,2,deepseek-ai/deepseek-coder-6.7b-base,4,7.3
+code review,3,codellama/CodeLlama-7b-hf,3,5.5
+code review,4,Qwen/Qwen3-4B-Base,3,5.5
+code review,5,Qwen/Qwen3-8B-Base,3,5.5
+code search,1,nreimers/MiniLM-L6-H384-uncased,7,13.7
+code search,2,FacebookAI/roberta-base,5,9.8
+code search,3,Qwen/Qwen2.5-0.5B,4,7.8
+code search,4,microsoft/codebert-base,3,5.9
+code search,5,lightonai/LateOn-Code-edge,3,5.9
+code summarization,1,Salesforce/codet5-base,6,25.0
+code summarization,2,google-t5/t5-base,5,20.8
+code summarization,3,FacebookAI/roberta-base,2,8.3
+code summarization,4,openai/gpt-oss-20b,2,8.3
+code summarization,5,SEBIS/code_trans_t5_base_code_documentation_generation_java,1,4.2
+code translation,1,ibm-granite/granite-20b-code-base-8k,4,11.4
+code translation,2,Qwen/Qwen2-1.5B,4,11.4
+code translation,3,mrm8488/bloom-560m-finetuned-the-stack-rust,4,11.4
+code translation,4,CohereLabs/c4ai-command-r7b-12-2024,2,5.7
+code translation,5,rombodawg/rombos_Replete-Coder-Llama3-8B,2,5.7
+code understanding,1,Qwen/Qwen1.5-0.5B,8,13.3
+code understanding,2,microsoft/Phi-3.5-vision-instruct,6,10.0
+code understanding,3,microsoft/Phi-3.5-mini-instruct,5,8.3
+code understanding,4,google/gemma-2b,5,8.3
+code understanding,5,Salesforce/codet5-base,3,5.0
+coding,1,Qwen/Qwen2.5-7B,47,5.3
+coding,2,Qwen/Qwen2.5-32B,32,3.6
+coding,3,Qwen/Qwen2.5-1.5B,31,3.5
+coding,4,Qwen/Qwen3-Coder-30B-A3B-Instruct,23,2.6
+coding,5,Qwen/Qwen3-30B-A3B-Thinking-2507,21,2.4
+construction for security,1,Qwen/Qwen2.5-3B,6,40.0
+construction for security,2,Qwen/Qwen2.5-7B,3,20.0
+construction for security,3,Qwen/Qwen3-1.7B-Base,1,6.7
+construction for security,4,deepseek-ai/deepseek-coder-1.3b-base,1,6.7
+construction for security,5,distilbert/distilbert-base-uncased,1,6.7
+coreference detection,1,distilbert/distilbert-base-cased,1,100.0
+corrective maintenance,1,Qwen/Qwen2.5-7B,1,100.0
+cybersecurity,1,meta-llama/Llama-3.1-8B,4,14.3
+cybersecurity,2,Qwen/Qwen2.5-7B,4,14.3
+cybersecurity,3,WhiteRabbitNeo/WhiteRabbitNeo-13B-v1,3,10.7
+cybersecurity,4,microsoft/Phi-3.5-vision-instruct,2,7.1
+cybersecurity,5,meta-llama/Meta-Llama-3-8B,2,7.1
+data analysis,1,Qwen/Qwen2.5-14B,20,18.2
+data analysis,2,meta-llama/Llama-3.1-8B,7,6.4
+data analysis,3,Qwen/Qwen2.5-7B,7,6.4
+data analysis,4,EssentialAI/rnj-1,5,4.5
+data analysis,5,pipizhao/Pandalyst-7B-V1.1,3,2.7
+debugging,1,deepseek-ai/deepseek-coder-7b-instruct-v1.5,2,12.5
+debugging,2,Qwen/Qwen2.5-7B,2,12.5
+debugging,3,meta-llama/Llama-3.2-3B,2,12.5
+debugging,4,Alibaba-Apsara/DASD-4B-Thinking,1,6.2
+debugging,5,nightmedia/Qwen3-4B-Thinking2-Claude,1,6.2
+decompilation,1,LLM4Binary/llm4decompile-22b-v2,1,50.0
+decompilation,2,meta-llama/Llama-3.2-3B,1,50.0
+defect detection,1,microsoft/codebert-base,3,21.4
+defect detection,2,Qwen/Qwen2.5-VL-7B-Instruct,1,7.1
+defect detection,3,Salesforce/codet5-base,1,7.1
+defect detection,4,Ultralytics/YOLO11,1,7.1
+defect detection,5,Ultralytics/YOLOv8,1,7.1
+design pattern,1,01-ai/Yi-Coder-9B,2,11.1
+design pattern,2,Qwen/Qwen2.5-14B,2,11.1
+design pattern,3,Qwen/Qwen2.5-32B,2,11.1
+design pattern,4,Qwen/Qwen3-4B-Base,2,11.1
+design pattern,5,DavidAU/Qwen3-32B-VL-Instruct-Polaris-HI16-Heretic-Uncensored,1,5.6
+functional requirement,1,DeepPavlov/rubert-base-cased,2,100.0
+gui testing,1,HelloKKMe/GTA1-7B,1,50.0
+gui testing,2,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,50.0
+information security,1,meta-llama/Llama-3.1-8B,7,21.2
+information security,2,Qwen/Qwen2.5-3B,4,12.1
+information security,3,Qwen/Qwen2.5-7B,4,12.1
+information security,4,Qwen/Qwen3-0.6B-Base,3,9.1
+information security,5,FacebookAI/roberta-base,1,3.0
+instruction generation,1,ibm-granite/granite-20b-code-base-8k,2,40.0
+instruction generation,2,facebook/bart-large,1,20.0
+instruction generation,3,meta-llama/Meta-Llama-3-8B,1,20.0
+instruction generation,4,tiiuae/falcon-7b-instruct,1,20.0
+log parsing,1,deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,1,100.0
+logging,1,distilbert/distilbert-base-uncased,3,7.7
+logging,2,answerdotai/ModernBERT-base,2,5.1
+logging,3,Qwen/Qwen3-0.6B-Base,2,5.1
+logging,4,Qwen/Qwen2.5-3B,2,5.1
+logging,5,allenai/longformer-base-4096,1,2.6
+preventive maintenance,1,mistralai/Mistral-7B-v0.3,1,100.0
+program repair,1,Qwen/Qwen2.5-1.5B,1,20.0
+program repair,2,codellama/CodeLlama-13b-hf,1,20.0
+program repair,3,codellama/CodeLlama-70b-hf,1,20.0
+program repair,4,codellama/CodeLlama-7b-hf,1,20.0
+program repair,5,mrm8488/bloom-560m-finetuned-the-stack-rust,1,20.0
+program synthesis,1,Salesforce/codegen-350M-multi,10,24.4
+program synthesis,2,Salesforce/codegen-16B-multi,4,9.8
+program synthesis,3,google-t5/t5-base,3,7.3
+program synthesis,4,Salesforce/codegen-2B-multi,3,7.3
+program synthesis,5,Salesforce/codegen25-7b-multi_P,2,4.9
+quality assurance,1,google-bert/bert-base-uncased,5,50.0
+quality assurance,2,Qwen/Qwen2.5-32B,1,10.0
+quality assurance,3,google/gemma-3-27b-pt,1,10.0
+quality assurance,4,huawei-noah/TinyBERT_General_4L_312D,1,10.0
+quality assurance,5,microsoft/phi-4,1,10.0
+quality management,1,Qwen/Qwen2.5-7B,1,100.0
+rapid prototyping,1,Qwen/Qwen2.5-7B,2,14.3
+rapid prototyping,2,Qwen/Qwen3-4B-Base,2,14.3
+rapid prototyping,3,Qwen/Qwen3-8B-Base,2,14.3
+rapid prototyping,4,openai/gpt-oss-20b,2,14.3
+rapid prototyping,5,Salesforce/codegen-350M-multi,1,7.1
+requirements analysis,1,meta-llama/Llama-3.1-8B,2,66.7
+requirements analysis,2,sentence-transformers/distiluse-base-multilingual-cased-v1,1,33.3
+requirements classification,1,DeepPavlov/rubert-base-cased,2,50.0
+requirements classification,2,google-bert/bert-base-uncased,2,50.0
+requirements engineering,1,google-bert/bert-base-uncased,1,100.0
+requirements specification,1,FacebookAI/roberta-base,1,33.3
+requirements specification,2,answerdotai/ModernBERT-large,1,33.3
+requirements specification,3,meta-llama/Llama-3.2-1B,1,33.3
+security design,1,Salesforce/codet5p-220m,1,100.0
+security testing,1,Qwen/Qwen2.5-3B,2,28.6
+security testing,2,meta-llama/Meta-Llama-3-8B,2,28.6
+security testing,3,distilbert/distilbert-base-uncased,1,14.3
+security testing,4,google/gemma-2b-it,1,14.3
+security testing,5,intfloat/multilingual-e5-base,1,14.3
+sentiment analysis,1,google-bert/bert-base-uncased,4,15.4
+sentiment analysis,2,Qwen/Qwen2.5-7B,2,7.7
+sentiment analysis,3,VietAI/vit5-base,2,7.7
+sentiment analysis,4,distilbert/distilbert-base-uncased,2,7.7
+sentiment analysis,5,indobenchmark/indobert-lite-base-p2,1,3.8
+software architecture,1,Qwen/Qwen2.5-32B,1,33.3
+software architecture,2,Qwen/Qwen3-14B-Base,1,33.3
+software architecture,3,deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B,1,33.3
+software design,1,Salesforce/codet5-base,1,25.0
+software design,2,microsoft/Phi-3-mini-4k-instruct,1,25.0
+software design,3,microsoft/codebert-base,1,25.0
+software design,4,mistralai/Mistral-7B-v0.1,1,25.0
+software maintenance,1,FacebookAI/roberta-base,2,33.3
+software maintenance,2,Qwen/Qwen2.5-32B,1,16.7
+software maintenance,3,Snowflake/snowflake-arctic-embed-m-long,1,16.7
+software maintenance,4,google-bert/bert-base-uncased,1,16.7
+software maintenance,5,xlnet/xlnet-base-cased,1,16.7
+software quality,1,BAAI/bge-base-en-v1.5,1,33.3
+software quality,2,Qwen/Qwen3-30B-A3B-Base,1,33.3
+software quality,3,unsloth/llama-3-8b-Instruct-bnb-4bit,1,33.3
+software requirement,1,DeepPavlov/rubert-base-cased,2,33.3
+software requirement,2,GroNLP/bert-base-dutch-cased,1,16.7
+software requirement,3,Salesforce/codet5-base,1,16.7
+software requirement,4,google-bert/bert-base-uncased,1,16.7
+software requirement,5,pdelobelle/robbert-v2-dutch-ner,1,16.7
+software security,1,Qwen/Qwen2.5-32B,1,50.0
+software security,2,meta-llama/Llama-3.1-8B,1,50.0
+software testing,1,meta-llama/CodeLlama-34b-hf,2,40.0
+software testing,2,meta-llama/CodeLlama-70b-hf,2,40.0
+software testing,3,JackFram/llama-68m,1,20.0
+software testing,4,Salesforce/codet5-large,1,20.0
+software testing,5,mistralai/Mistral-7B-v0.3,1,20.0
+specification generation,1,openai/gpt-oss-20b,2,100.0
+static analysis,1,Qwen/Qwen2.5-7B,5,23.8
+static analysis,2,Qwen/Qwen2.5-3B,4,19.0
+static analysis,3,microsoft/codebert-base,2,9.5
+static analysis,4,FacebookAI/roberta-base,1,4.8
+static analysis,5,Qwen/Qwen2.5-0.5B,1,4.8
+structural design,1,meta-llama/Llama-3.1-8B,1,100.0
+system design,1,deepseek-ai/deepseek-coder-6.7b-base,3,16.7
+system design,2,01-ai/Yi-Coder-9B,2,11.1
+system design,3,MiniMaxAI/MiniMax-M2.5,2,11.1
+system design,4,deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B,2,11.1
+system design,5,mistralai/Mistral-7B-v0.1,2,11.1
+system requirement,1,Qwen/Qwen2.5-14B,1,33.3
+system requirement,2,Qwen/Qwen3-4B-Base,1,33.3
+system requirement,3,google/gemma-2-9b,1,33.3
+test generation,1,Salesforce/codet5p-220m,2,25.0
+test generation,2,meta-llama/CodeLlama-34b-hf,2,25.0
+test generation,3,meta-llama/CodeLlama-70b-hf,2,25.0
+test generation,4,Qwen/Qwen2.5-14B,1,12.5
+test generation,5,codellama/CodeLlama-7b-hf,1,12.5
+testing automation,1,microsoft/Phi-3-mini-4k-instruct,1,33.3
+testing automation,2,mistralai/Mistral-7B-v0.3,1,33.3
+testing automation,3,unsloth/llama-3-8b-Instruct-bnb-4bit,1,33.3
+type inference,1,Qwen/Qwen2.5-1.5B,1,33.3
+type inference,2,codellama/CodeLlama-7b-hf,1,33.3
+type inference,3,meta-llama/Llama-3.1-8B,1,33.3
+use cases generation,1,google/gemma-2b,1,50.0
+use cases generation,2,google/gemma-7b,1,50.0
+verification,1,meta-llama/Llama-3.1-8B,5,13.9
+verification,2,Qwen/Qwen2.5-3B,3,8.3
+verification,3,Qwen/Qwen3.5-2B-Base,3,8.3
+verification,4,Sao10K/L3-8B-Stheno-v3.2,2,5.6
+verification,5,BAAI/bge-base-en-v1.5,1,2.8
+vulnerability detection,1,Qwen/Qwen2.5-7B,4,11.4
+vulnerability detection,2,microsoft/codebert-base,4,11.4
+vulnerability detection,3,FacebookAI/roberta-base,3,8.6
+vulnerability detection,4,meta-llama/Llama-3.1-8B,3,8.6
+vulnerability detection,5,ibm-granite/granite-20b-code-base-8k,3,8.6

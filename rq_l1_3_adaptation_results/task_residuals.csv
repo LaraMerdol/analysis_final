@@ -1,0 +1,36 @@
+task_id,Original,Fine-tuned,Quantized,Adapter,Merge
+code generation,-1.875,1.095,1.450,-3.247,2.285
+coding,-2.042,0.830,3.102,-4.261,-0.267
+code completion,-2.212,-2.625,5.957,-1.362,-1.440
+data analysis,-0.516,1.121,-0.818,-1.175,2.256
+code understanding,2.785,-1.693,-0.769,0.360,-0.646
+program synthesis,1.487,-0.835,0.566,-1.518,-1.203
+code review,0.503,-0.748,-3.319,8.487,-1.195
+code translation,3.673,-1.896,-0.596,-0.976,-1.195
+code search,0.303,-0.890,-3.765,9.623,-0.318
+vulnerability detection,0.747,1.090,-1.661,0.156,-1.007
+logging,0.199,1.210,-2.771,2.696,0.033
+verification,1.826,-1.695,-2.209,5.524,-0.961
+code summarization,1.299,2.702,-3.784,-0.182,-0.913
+sentiment analysis,2.197,1.787,-3.345,-1.516,0.255
+Other Tasks (software quality assurance),2.307,-0.537,-2.620,2.740,-0.883
+code editing,-1.760,-2.087,4.136,0.017,-0.852
+cybersecurity,0.446,-0.489,0.346,0.017,-0.852
+information security,-1.248,-0.237,-0.851,5.341,-0.831
+system design,3.547,-2.326,-1.024,0.166,0.456
+Other Tasks (requirements engineering),1.521,0.184,-0.819,-1.257,-0.741
+debugging,1.029,-2.429,-0.913,3.228,3.658
+static analysis,-1.018,1.009,-1.991,4.355,-0.678
+defect detection,1.720,0.735,-1.713,-1.082,-0.637
+Other Tasks (software maintenance),1.695,1.341,-2.389,-1.008,-0.594
+design pattern,-1.906,2.970,-1.293,-0.983,1.184
+Other Tasks (software implementation),1.328,1.564,-2.303,-0.983,-0.579
+code representation,3.158,-0.605,-1.695,-0.956,-0.564
+construction for security,-0.718,-1.568,-0.657,6.758,-0.564
+test generation,0.861,0.502,-1.358,0.334,-0.514
+rapid prototyping,-2.098,-1.443,1.708,2.904,1.556
+program repair,-0.842,3.467,-2.409,-0.843,-0.497
+Other Tasks (software design),0.413,1.285,-1.821,-0.843,1.556
+instruction generation,2.125,-1.083,-1.595,1.917,-0.460
+quality assurance,-0.443,2.809,-2.135,-0.747,-0.440
+software requirement,1.940,0.625,-2.036,-0.712,-0.420

@@ -1,0 +1,68 @@
+task_id,task_name,activity_name,n_models,median_lineage,category
+api recommendation,api recommendation,software implementation,6,1.0,short
+architectural design,architectural design,software design,3,2.0,long
+bug localization,bug localization,software quality assurance,2,0.5,short
+bug prediction,bug prediction,software maintenance,1,4.0,long
+code clone detection,code clone detection,software maintenance,5,0.0,short
+code comment generation,code comment generation,software implementation,6,1.0,short
+code completion,code completion,software implementation,532,1.0,short
+code coverage prediction,code coverage prediction,software maintenance,1,1.0,short
+code editing,code editing,software implementation,39,2.0,long
+code generation,code generation,software implementation,2498,1.0,short
+code recommendation,code recommendation,software implementation,2,0.0,short
+code representation,code representation,software implementation,10,1.0,short
+code review,code review,software maintenance,81,1.0,short
+code search,code search,software implementation,58,1.0,short
+code summarization,code summarization,software implementation,25,1.0,short
+code translation,code translation,software implementation,38,1.0,short
+code understanding,code understanding,software implementation,30,1.0,short
+coding,coding,software implementation,372,1.0,short
+construction for security,construction for security,software quality assurance,8,1.0,short
+coreference detection,coreference detection,requirements engineering,1,2.0,long
+corrective maintenance,corrective maintenance,software maintenance,1,3.0,long
+cybersecurity,cybersecurity,software quality assurance,43,1.0,short
+data analysis,data analysis,software implementation,69,1.0,short
+debugging,debugging,software maintenance,27,1.0,short
+decompilation,decompilation,software quality assurance,9,0.0,short
+defect detection,defect detection,software quality assurance,23,1.0,short
+design pattern,design pattern,software design,18,3.0,long
+duplicate bug report detection,duplicate bug report detection,software maintenance,1,0.0,short
+exploratory testing,exploratory testing,software quality assurance,1,0.0,short
+functional requirement,functional requirement,requirements engineering,3,1.0,short
+gui testing,gui testing,software quality assurance,2,0.5,short
+information security,information security,software quality assurance,35,2.0,long
+instruction generation,instruction generation,software implementation,8,1.0,short
+log parsing,log parsing,software maintenance,1,1.0,short
+logging,logging,software maintenance,47,1.0,short
+preventive maintenance,preventive maintenance,software maintenance,1,2.0,long
+program repair,program repair,software maintenance,9,0.0,short
+program synthesis,program synthesis,software implementation,46,1.0,short
+quality assurance,quality assurance,software quality assurance,11,1.0,short
+quality management,quality management,software quality assurance,1,3.0,long
+rapid prototyping,rapid prototyping,software design,14,2.0,long
+requirements analysis,requirements analysis,requirements engineering,4,1.0,short
+requirements classification,requirements classification,requirements engineering,4,0.5,short
+requirements engineering,requirements engineering,requirements engineering,3,0.0,short
+requirements specification,requirements specification,requirements engineering,4,1.0,short
+requirements validation,requirements validation,requirements engineering,1,0.0,short
+security testing,security testing,software quality assurance,5,1.0,short
+sentiment analysis,sentiment analysis,software maintenance,42,1.0,short
+software architecture,software architecture,software design,2,1.5,short
+software design,software design,software design,2,1.0,short
+software implementation,software implementation,software implementation,1,0.0,short
+software maintenance,software maintenance,software maintenance,8,1.0,short
+software quality,software quality,software quality assurance,3,0.0,short
+software requirement,software requirement,requirements engineering,3,1.0,short
+software security,software security,software quality assurance,2,1.0,short
+software testing,software testing,software quality assurance,5,2.0,long
+specification generation,specification generation,requirements engineering,2,1.0,short
+static analysis,static analysis,software quality assurance,21,2.0,long
+structural design,structural design,software design,1,5.0,long
+system design,system design,software design,31,0.0,short
+system requirement,system requirement,requirements engineering,3,1.0,short
+test generation,test generation,software quality assurance,11,0.0,short
+testing automation,testing automation,software quality assurance,4,0.5,short
+type inference,type inference,software implementation,2,1.5,short
+use cases generation,use cases generation,requirements engineering,3,1.0,short
+verification,verification,software quality assurance,43,1.0,short
+vulnerability detection,vulnerability detection,software quality assurance,38,0.5,short

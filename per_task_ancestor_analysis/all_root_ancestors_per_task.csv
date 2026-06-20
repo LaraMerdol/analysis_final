@@ -1,0 +1,1318 @@
+se_task,root_ancestor,n_root_descendants,total_derived,share_pct,rank
+code completion,infly/OpenCoder-1.5B-Base,29,420,6.9,1
+code completion,codellama/CodeLlama-34b-Instruct-hf,17,420,4.0,2
+code completion,meta-llama/Llama-3.1-8B,17,420,4.0,2
+code completion,deepseek-ai/deepseek-coder-1.3b-base,15,420,3.6,4
+code completion,deepseek-ai/deepseek-coder-6.7b-base,12,420,2.9,5
+code completion,bigcode/starcoderbase,11,420,2.6,6
+code completion,bigcode/starcoder,10,420,2.4,7
+code completion,deepseek-ai/deepseek-coder-33b-base,10,420,2.4,7
+code completion,google/gemma-4-26B-A4B,8,420,1.9,9
+code completion,FacebookAI/roberta-base,7,420,1.7,10
+code completion,Qwen/Qwen2.5-1.5B,7,420,1.7,10
+code completion,codellama/CodeLlama-13b-Instruct-hf,7,420,1.7,10
+code completion,codellama/CodeLlama-7b-Instruct-hf,7,420,1.7,10
+code completion,codellama/CodeLlama-7b-hf,7,420,1.7,10
+code completion,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,7,420,1.7,10
+code completion,deepseek-ai/DeepSeek-V2,7,420,1.7,10
+code completion,Qwen/Qwen2.5-7B,6,420,1.4,17
+code completion,bigcode/starcoder2-3b,6,420,1.4,17
+code completion,codellama/CodeLlama-13b-hf,6,420,1.4,17
+code completion,codellama/CodeLlama-34b-hf,6,420,1.4,17
+code completion,google/gemma-7b,6,420,1.4,17
+code completion,ibm-granite/granite-3.0-2b-base,6,420,1.4,17
+code completion,ibm-granite/granite-3.1-8b-base,6,420,1.4,17
+code completion,ibm-granite/granite-4.0-h-small-base,6,420,1.4,17
+code completion,mistralai/Mistral-7B-v0.1,6,420,1.4,17
+code completion,openai-community/gpt2,6,420,1.4,17
+code completion,CohereLabs/c4ai-command-r-plus,5,420,1.2,27
+code completion,Qwen/Qwen2.5-0.5B,5,420,1.2,27
+code completion,Qwen/Qwen2.5-32B,5,420,1.2,27
+code completion,Salesforce/codet5-base,5,420,1.2,27
+code completion,codellama/CodeLlama-70b-hf,5,420,1.2,27
+code completion,ibm-granite/granite-4.0-h-micro-base,5,420,1.2,27
+code completion,ibm-granite/granite-4.0-h-tiny-base,5,420,1.2,27
+code completion,bigcode/starcoder2-15b,4,420,1.0,34
+code completion,codellama/CodeLlama-13b-Python-hf,4,420,1.0,34
+code completion,codellama/CodeLlama-70b-Instruct-hf,4,420,1.0,34
+code completion,google/codegemma-7b-it,4,420,1.0,34
+code completion,ibm-granite/granite-4.0-1b-base,4,420,1.0,34
+code completion,ibm-granite/granite-4.0-micro-base,4,420,1.0,34
+code completion,meta-llama/CodeLlama-7b-hf,4,420,1.0,34
+code completion,meta-llama/Llama-3.1-70B,4,420,1.0,34
+code completion,zai-org/glm-4-9b,4,420,1.0,34
+code completion,CohereLabs/c4ai-command-r-08-2024,3,420,0.7,43
+code completion,Qwen/Qwen2.5-14B,3,420,0.7,43
+code completion,Qwen/Qwen2.5-3B,3,420,0.7,43
+code completion,Qwen/Qwen3-4B-Base,3,420,0.7,43
+code completion,Salesforce/codegen-350M-nl,3,420,0.7,43
+code completion,Salesforce/codet5p-110m-embedding,3,420,0.7,43
+code completion,codellama/CodeLlama-34b-Python-hf,3,420,0.7,43
+code completion,codellama/CodeLlama-7b-Python-hf,3,420,0.7,43
+code completion,deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,3,420,0.7,43
+code completion,huggingface/CodeBERTa-small-v1,3,420,0.7,43
+code completion,ibm-granite/granite-8b-code-base-128k,3,420,0.7,43
+code completion,stabilityai/stablecode-completion-alpha-3b-4k,3,420,0.7,43
+code completion,ByteDance-Seed/Seed-Coder-8B-Base,2,420,0.5,55
+code completion,CohereLabs/c4ai-command-r-plus-08-2024,2,420,0.5,55
+code completion,CohereLabs/c4ai-command-r-v01,2,420,0.5,55
+code completion,allenai/OLMo-7B,2,420,0.5,55
+code completion,codellama/CodeLlama-70b-Python-hf,2,420,0.5,55
+code completion,deepseek-ai/deepseek-coder-5.7bmqa-base,2,420,0.5,55
+code completion,ibm-granite/granite-4.0-350m-base,2,420,0.5,55
+code completion,ibm-granite/granite-4.0-h-1b-base,2,420,0.5,55
+code completion,ibm-granite/granite-4.0-h-350m-base,2,420,0.5,55
+code completion,meta-llama/CodeLlama-13b-hf,2,420,0.5,55
+code completion,meta-llama/CodeLlama-34b-hf,2,420,0.5,55
+code completion,meta-llama/Llama-2-7b,2,420,0.5,55
+code completion,meta-llama/Llama-2-7b-chat-hf,2,420,0.5,55
+code completion,meta-llama/Meta-Llama-3-8B,2,420,0.5,55
+code completion,mistral-community/Mistral-7B-v0.2,2,420,0.5,55
+code completion,openai/gpt-oss-120b,2,420,0.5,55
+code completion,refactai/Refact-1_6B-fim,2,420,0.5,55
+code completion,stabilityai/stablecode-completion-alpha-3b,2,420,0.5,55
+code completion,stabilityai/stablecode-instruct-alpha-3b,2,420,0.5,55
+code completion,uukuguy/speechless-zephyr-code-functionary-7b,2,420,0.5,55
+code completion,01-ai/Yi-9B-200K,1,420,0.2,75
+code completion,01-ai/Yi-Coder-1.5B,1,420,0.2,75
+code completion,Abdo36/MentalLORALLAMA3,1,420,0.2,75
+code completion,BarryFutureman/WildMarcoroni-Variant1-7B,1,420,0.2,75
+code completion,Blackroot/Llama-3-8B-Abomination-LORA,1,420,0.2,75
+code completion,DavidAU/L3-Dark-Planet-8B-V2-Eight-Orbs-Of-Power,1,420,0.2,75
+code completion,DavidAU/L3.1-RP-Hero-BigTalker-8B,1,420,0.2,75
+code completion,EleutherAI/gpt-neo-125m,1,420,0.2,75
+code completion,FelixChao/Sectumsempra-7B-DPO,1,420,0.2,75
+code completion,Hastagaras/Halu-OAS-8B-Llama3,1,420,0.2,75
+code completion,Hastagaras/Jamet-8B-L3-MK.V-Blackroot,1,420,0.2,75
+code completion,HuggingFaceTB/SmolLM-1.7B,1,420,0.2,75
+code completion,JetBrains/Mellum-4b-base,1,420,0.2,75
+code completion,Maincode/Maincoder-1B,1,420,0.2,75
+code completion,NeverSleep/Llama-3-Lumimaid-8B-v0.1-OAS,1,420,0.2,75
+code completion,Nitral-AI/Hathor_Sofit-L3-8B-v1,1,420,0.2,75
+code completion,Nitral-AI/Poppy_Porpoise-0.72-L3-8B,1,420,0.2,75
+code completion,NousResearch/Meta-Llama-3-8B,1,420,0.2,75
+code completion,NousResearch/Meta-Llama-3-8B-Instruct,1,420,0.2,75
+code completion,QuixiAI/WestLake-7B-v2-laser,1,420,0.2,75
+code completion,Qwen/Qwen1.5-1.8B-Chat,1,420,0.2,75
+code completion,Qwen/Qwen3-1.7B-Base,1,420,0.2,75
+code completion,Qwen/Qwen3-32B,1,420,0.2,75
+code completion,Qwen/Qwen3-4B-Instruct-2507,1,420,0.2,75
+code completion,Qwen/Qwen3-4B-Thinking-2507,1,420,0.2,75
+code completion,Qwen/Qwen3-Coder-30B-A3B-Instruct,1,420,0.2,75
+code completion,Qwen/Qwen3-VL-30B-A3B-Instruct,1,420,0.2,75
+code completion,ResplendentAI/Smarts_Llama3,1,420,0.2,75
+code completion,Salesforce/codegen-16B-nl,1,420,0.2,75
+code completion,Salesforce/codegen-6B-nl,1,420,0.2,75
+code completion,Salesforce/codet5-small,1,420,0.2,75
+code completion,Salesforce/codet5p-220m-py,1,420,0.2,75
+code completion,Sao10K/L3-8B-Niitama-v1,1,420,0.2,75
+code completion,Sao10K/L3-8B-Stheno-v3.2,1,420,0.2,75
+code completion,Sao10K/Llama-3.1-8B-Stheno-v3.4,1,420,0.2,75
+code completion,Snowflake/snowflake-arctic-embed-m-long,1,420,0.2,75
+code completion,TIGER-Lab/MAmmoTH-7B-Mistral,1,420,0.2,75
+code completion,TheDrummer/Llama-3SOME-8B-v2,1,420,0.2,75
+code completion,Undi95/Meta-Llama-3-8B-hf,1,420,0.2,75
+code completion,Undi95/Meta-Llama-3.1-8B-Claude,1,420,0.2,75
+code completion,aiXcoder/aixcoder-7b-base,1,420,0.2,75
+code completion,andrijdavid/Marcoroni-7B-v3-GGUF,1,420,0.2,75
+code completion,bigcode/starcoderbase-1b,1,420,0.2,75
+code completion,cgato/L3-TheSpice-8b-v0.8.3,1,420,0.2,75
+code completion,cloudyu/Meta-Llama-3-8B-Instruct-DPO,1,420,0.2,75
+code completion,deepseek-ai/DeepSeek-V3-Base,1,420,0.2,75
+code completion,dphn/dolphin-2.6-mistral-7b-dpo-laser,1,420,0.2,75
+code completion,elyn-dev/Llama-3-Soliloquy-8B-v2,1,420,0.2,75
+code completion,eunyounglee/GPT-NeoX-1.3B-viet-final,1,420,0.2,75
+code completion,fblgit/UNA-TheBeagle-7b-v1,1,420,0.2,75
+code completion,fblgit/una-cybertron-7b-v2-bf16,1,420,0.2,75
+code completion,google/codegemma-1.1-7b-it,1,420,0.2,75
+code completion,google/gemma-3-270m,1,420,0.2,75
+code completion,herisan/llama-3-8b_mental_health_counseling_conversations,1,420,0.2,75
+code completion,lodrick-the-lafted/Olethros-8B,1,420,0.2,75
+code completion,meta-llama/CodeLlama-13b-Instruct-hf,1,420,0.2,75
+code completion,meta-llama/CodeLlama-34b-Instruct-hf,1,420,0.2,75
+code completion,meta-llama/CodeLlama-70b-Instruct-hf,1,420,0.2,75
+code completion,meta-llama/CodeLlama-70b-Python-hf,1,420,0.2,75
+code completion,meta-llama/CodeLlama-7b-Instruct-hf,1,420,0.2,75
+code completion,meta-llama/Llama-3.2-3B,1,420,0.2,75
+code completion,meta-llama/Meta-Llama-3-8B-Instruct,1,420,0.2,75
+code completion,microsoft/Phi-3-mini-4k-instruct,1,420,0.2,75
+code completion,microsoft/graphcodebert-base,1,420,0.2,75
+code completion,microsoft/phi-1_5,1,420,0.2,75
+code completion,migtissera/Llama-3-8B-Synthia-v3.5,1,420,0.2,75
+code completion,mistralai/Codestral-22B-v0.1,1,420,0.2,75
+code completion,mistralai/Mistral-Nemo-Base-2407,1,420,0.2,75
+code completion,openai/clip-vit-large-patch14,1,420,0.2,75
+code completion,openchat/openchat_3.5,1,420,0.2,75
+code completion,princeton-nlp/Llama-3-Instruct-8B-SimPO,1,420,0.2,75
+code completion,refactai/Refact-1_6-base,1,420,0.2,75
+code completion,replit/replit-code-v1-3b,1,420,0.2,75
+code completion,replit/replit-code-v1_5-3b,1,420,0.2,75
+code completion,rtlabs/StableCode-3B,1,420,0.2,75
+code completion,semcoder/semcoder_1030,1,420,0.2,75
+code completion,senseable/WestLake-7B-v2,1,420,0.2,75
+code completion,susnato/phi-1_5_dev,1,420,0.2,75
+code completion,theo77186/Llama-3-8B-Instruct-norefusal,1,420,0.2,75
+code completion,unsloth/codegemma-2b-bnb-4bit,1,420,0.2,75
+code completion,uygarkurt/llama-3-merged-linear,1,420,0.2,75
+code completion,vanillaOVO/supermario_v2,1,420,0.2,75
+code completion,vicgalle/Configurable-Llama-3-8B-v0.2,1,420,0.2,75
+code completion,vicgalle/Configurable-Llama-3-8B-v0.3,1,420,0.2,75
+code completion,vicgalle/Humanish-Roleplay-Llama-3.1-8B,1,420,0.2,75
+code completion,vicgalle/Roleplay-Hermes-3-Llama-3.1-8B,1,420,0.2,75
+code completion,victunes/TherapyLlama-8B-v1,1,420,0.2,75
+code completion,yam-peleg/Experiment24-7B,1,420,0.2,75
+code editing,Qwen/Qwen2.5-1.5B,7,36,19.4,1
+code editing,01-ai/Yi-Coder-1.5B,4,36,11.1,2
+code editing,cortexso/qwen2.5-coder,4,36,11.1,2
+code editing,Qwen/Qwen2.5-32B,3,36,8.3,4
+code editing,Qwen/Qwen2.5-7B,3,36,8.3,4
+code editing,deepseek-ai/deepseek-coder-1.3b-base,3,36,8.3,4
+code editing,ByteDance-Seed/Seed-Coder-8B-Base,2,36,5.6,7
+code editing,deepseek-ai/deepseek-coder-6.7b-base,2,36,5.6,7
+code editing,ByteDance-Seed/Stable-DiffCoder-8B-Base,1,36,2.8,9
+code editing,Dans-DiscountModels/Mistral-Small-24B-Base-2501-ChatML,1,36,2.8,9
+code editing,MiniMaxAI/MiniMax-Text-01,1,36,2.8,9
+code editing,Qwen/Qwen2.5-3B,1,36,2.8,9
+code editing,Qwen/Qwen3-30B-A3B-Base,1,36,2.8,9
+code editing,Qwen/Qwen3-Coder-Next,1,36,2.8,9
+code editing,Qwen/Qwen3.5-4B-Base,1,36,2.8,9
+code editing,codellama/CodeLlama-70b-Instruct-hf,1,36,2.8,9
+code generation,meta-llama/Llama-3.1-8B,90,1966,4.6,1
+code generation,Qwen/Qwen2.5-7B,83,1966,4.2,2
+code generation,mistralai/Mistral-7B-v0.1,80,1966,4.1,3
+code generation,Qwen/Qwen3-0.6B-Base,74,1966,3.8,4
+code generation,Qwen/Qwen2.5-14B,59,1966,3.0,5
+code generation,Qwen/Qwen3-1.7B-Base,51,1966,2.6,6
+code generation,Qwen/Qwen2.5-32B,49,1966,2.5,7
+code generation,Qwen/Qwen2.5-1.5B,47,1966,2.4,8
+code generation,Qwen/Qwen3-4B-Base,46,1966,2.3,9
+code generation,Qwen/Qwen3-8B-Base,46,1966,2.3,9
+code generation,Qwen/Qwen2.5-3B,41,1966,2.1,11
+code generation,Qwen/Qwen3-4B-Thinking-2507,40,1966,2.0,12
+code generation,Qwen/Qwen3-4B-Instruct-2507,36,1966,1.8,13
+code generation,mistral-community/Mistral-7B-v0.2,36,1966,1.8,13
+code generation,Qwen/Qwen3-Coder-30B-A3B-Instruct,32,1966,1.6,15
+code generation,Qwen/Qwen3-30B-A3B-Thinking-2507,28,1966,1.4,16
+code generation,meta-llama/Llama-2-7b,27,1966,1.4,17
+code generation,Qwen/Qwen2.5-0.5B,26,1966,1.3,18
+code generation,openai/gpt-oss-120b,25,1966,1.3,19
+code generation,Qwen/Qwen3-30B-A3B-Instruct-2507,23,1966,1.2,20
+code generation,deepseek-ai/deepseek-coder-6.7b-base,22,1966,1.1,21
+code generation,meta-llama/Llama-3.2-1B,22,1966,1.1,21
+code generation,Qwen/Qwen3-14B-Base,21,1966,1.1,23
+code generation,openai-community/gpt2,20,1966,1.0,24
+code generation,microsoft/phi-4,18,1966,0.9,25
+code generation,Qwen/Qwen1.5-1.8B-Chat,17,1966,0.9,26
+code generation,Qwen/Qwen3-32B,17,1966,0.9,26
+code generation,Salesforce/codegen-350M-nl,17,1966,0.9,26
+code generation,openai/whisper-large-v2,17,1966,0.9,26
+code generation,zai-org/GLM-4.5,17,1966,0.9,26
+code generation,meta-llama/Llama-3.1-70B,15,1966,0.8,31
+code generation,Qwen/Qwen3-VL-8B-Instruct,14,1966,0.7,32
+code generation,bigcode/starcoder2-15b,14,1966,0.7,32
+code generation,deepseek-ai/deepseek-coder-1.3b-base,14,1966,0.7,32
+code generation,google/gemma-4-26B-A4B,14,1966,0.7,32
+code generation,ibm-granite/granite-20b-code-base-8k,13,1966,0.7,36
+code generation,ibm-granite/granite-8b-code-base-4k,13,1966,0.7,36
+code generation,microsoft/Phi-3.5-mini-instruct,13,1966,0.7,36
+code generation,meta-llama/Llama-3.2-3B-Instruct,12,1966,0.6,39
+code generation,microsoft/phi-1_5,12,1966,0.6,39
+code generation,Qwen/Qwen3-VL-32B-Instruct,10,1966,0.5,41
+code generation,bigcode/starcoder2-3b,10,1966,0.5,41
+code generation,meta-llama/Meta-Llama-3-8B-Instruct,10,1966,0.5,41
+code generation,MiniMaxAI/MiniMax-M2.1,9,1966,0.5,44
+code generation,Qwen/Qwen2-72B,9,1966,0.5,44
+code generation,Qwen/Qwen3-VL-4B-Instruct,9,1966,0.5,44
+code generation,codellama/CodeLlama-7b-Instruct-hf,9,1966,0.5,44
+code generation,codellama/CodeLlama-7b-hf,9,1966,0.5,44
+code generation,meta-llama/Llama-2-13b,9,1966,0.5,44
+code generation,MiniMaxAI/MiniMax-M2,7,1966,0.4,50
+code generation,Nanbeige/Nanbeige4-3B-Base,7,1966,0.4,50
+code generation,Qwen/Qwen3-235B-A22B-Instruct-2507,7,1966,0.4,50
+code generation,Qwen/Qwen3-30B-A3B-Base,7,1966,0.4,50
+code generation,Qwen/Qwen3-VL-32B-Thinking,7,1966,0.4,50
+code generation,Salesforce/codegen-16B-nl,7,1966,0.4,50
+code generation,deepseek-ai/deepseek-coder-33b-base,7,1966,0.4,50
+code generation,google/gemma-7b,7,1966,0.4,50
+code generation,ibm-granite/granite-3b-code-base-2k,7,1966,0.4,50
+code generation,internlm/AlchemistCoder-DS-6.7B,7,1966,0.4,50
+code generation,meta-llama/Meta-Llama-3-8B,7,1966,0.4,50
+code generation,Dans-DiscountModels/Mistral-Small-24B-Base-2501-ChatML,6,1966,0.3,61
+code generation,EleutherAI/gpt-neo-125m,6,1966,0.3,61
+code generation,EssentialAI/rnj-1,6,1966,0.3,61
+code generation,Qwen/Qwen2.5-72B,6,1966,0.3,61
+code generation,Qwen/Qwen3-VL-8B-Thinking,6,1966,0.3,61
+code generation,Salesforce/codegen-2B-nl,6,1966,0.3,61
+code generation,Salesforce/codegen-6B-nl,6,1966,0.3,61
+code generation,Salesforce/codet5-base,6,1966,0.3,61
+code generation,google/codegemma-7b-it,6,1966,0.3,61
+code generation,MiniMaxAI/MiniMax-M2.5,5,1966,0.3,70
+code generation,Qwen/Qwen3-Coder-480B-A35B-Instruct,5,1966,0.3,70
+code generation,Qwen/Qwen3-VL-30B-A3B-Instruct,5,1966,0.3,70
+code generation,Qwen/Qwen3-VL-30B-A3B-Thinking,5,1966,0.3,70
+code generation,Qwen/Qwen3-VL-4B-Thinking,5,1966,0.3,70
+code generation,Qwen/Qwen3.5-35B-A3B-Base,5,1966,0.3,70
+code generation,Yhhhhhhhhh/deepseeker-coder-6.7b-base-yh,5,1966,0.3,70
+code generation,bigcode/starcoder,5,1966,0.3,70
+code generation,codellama/CodeLlama-13b-Instruct-hf,5,1966,0.3,70
+code generation,deepseek-ai/DeepSeek-R1-0528-Qwen3-8B,5,1966,0.3,70
+code generation,google/gemma-3-4b-pt,5,1966,0.3,70
+code generation,meta-llama/Llama-3.2-3B,5,1966,0.3,70
+code generation,microsoft/Phi-3-medium-128k-instruct,5,1966,0.3,70
+code generation,microsoft/Phi-3.5-vision-instruct,5,1966,0.3,70
+code generation,mistralai/Mixtral-8x7B-v0.1,5,1966,0.3,70
+code generation,uukuguy/speechless-zephyr-code-functionary-7b,5,1966,0.3,70
+code generation,zai-org/GLM-4.7-Flash,5,1966,0.3,70
+code generation,01-ai/Yi-34B,4,1966,0.2,87
+code generation,ByteDance-Seed/Seed-Coder-8B-Base,4,1966,0.2,87
+code generation,DavidAU/L3.2-Rogue-Creative-Instruct-Uncensored-Abliterated-7B,4,1966,0.2,87
+code generation,FacebookAI/roberta-base,4,1966,0.2,87
+code generation,NousResearch/Meta-Llama-3-8B,4,1966,0.2,87
+code generation,OpenLemur/lemur-70b-chat-v1,4,1966,0.2,87
+code generation,Qwen/Qwen3-VL-2B-Instruct,4,1966,0.2,87
+code generation,Qwen/Qwen3-VL-2B-Thinking,4,1966,0.2,87
+code generation,Qwen/Qwen3.5-27B,4,1966,0.2,87
+code generation,Salesforce/codet5p-110m-embedding,4,1966,0.2,87
+code generation,TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T,4,1966,0.2,87
+code generation,bigcode/starcoderbase-1b,4,1966,0.2,87
+code generation,codellama/CodeLlama-70b-Instruct-hf,4,1966,0.2,87
+code generation,codellama/CodeLlama-7b-Python-hf,4,1966,0.2,87
+code generation,deepseek-ai/deepseek-llm-7b-base,4,1966,0.2,87
+code generation,google/gemma-2-2b,4,1966,0.2,87
+code generation,google/gemma-2b-it,4,1966,0.2,87
+code generation,ibm-granite/granite-3b-code-base-128k,4,1966,0.2,87
+code generation,ibm-granite/granite-8b-code-base-128k,4,1966,0.2,87
+code generation,internlm/AlchemistCoder-L-7B,4,1966,0.2,87
+code generation,microsoft/Phi-3-mini-4k-instruct,4,1966,0.2,87
+code generation,mradermacher/Qwen3-8B-DND-Almost-Human-B-e32-i1-GGUF,4,1966,0.2,87
+code generation,openlm-research/open_llama_3b_v2,4,1966,0.2,87
+code generation,zai-org/glm-4-9b,4,1966,0.2,87
+code generation,EleutherAI/gpt-neo-1.3B,3,1966,0.2,111
+code generation,Kwaipilot/KAT-Dev,3,1966,0.2,111
+code generation,Qwen/Qwen1.5-1.8B,3,1966,0.2,111
+code generation,Qwen/Qwen2-7B,3,1966,0.2,111
+code generation,Qwen/Qwen3-235B-A22B-Thinking-2507,3,1966,0.2,111
+code generation,Qwen/Qwen3.5-397B-A17B,3,1966,0.2,111
+code generation,Salesforce/codet5-small,3,1966,0.2,111
+code generation,ServiceNow-AI/Apriel-Nemotron-15b-Thinker,3,1966,0.2,111
+code generation,TheBloke/CodeUp-Alpha-13B-HF-GGUF,3,1966,0.2,111
+code generation,Xwin-LM/XwinCoder-13B,3,1966,0.2,111
+code generation,Xwin-LM/XwinCoder-34B,3,1966,0.2,111
+code generation,ajibawa-2023/Code-Llama-3-8B,3,1966,0.2,111
+code generation,baidu/ERNIE-4.5-21B-A3B-Thinking,3,1966,0.2,111
+code generation,bigscience/bloom,3,1966,0.2,111
+code generation,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,3,1966,0.2,111
+code generation,deepseek-ai/DeepSeek-V3-Base,3,1966,0.2,111
+code generation,deepseek-ai/DeepSeek-V3.2-Exp-Base,3,1966,0.2,111
+code generation,google/gemma-3-1b-pt,3,1966,0.2,111
+code generation,google/gemma-3-270m,3,1966,0.2,111
+code generation,meta-llama/Llama-2-13b-hf,3,1966,0.2,111
+code generation,mradermacher/Gemma-3-Darkest-Horror-4B-it-i1-GGUF,3,1966,0.2,111
+code generation,mradermacher/Mistral-2x24B-MOE-Power-Magistral-Devstral-Reasoning-Ultimate-44B-i1-GGUF,3,1966,0.2,111
+code generation,mradermacher/Qwen2.5-4x7B-Quad-Coder-Instruct-30B-128k-ctx-i1-GGUF,3,1966,0.2,111
+code generation,mradermacher/Qwen3-Almost-Human-Y1-LIN-7B-i1-GGUF,3,1966,0.2,111
+code generation,mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-III-Final-OMEGA-i1-GGUF,3,1966,0.2,111
+code generation,mradermacher/Qwen3-Esper3-Reasoning-CODER-Instruct-6B-Brainstorm20x-i1-GGUF,3,1966,0.2,111
+code generation,mradermacher/Qwen3-ST-The-Next-Generation-II-FreakStorm2-E32-v1-256k-ctx-6B-i1-GGUF,3,1966,0.2,111
+code generation,nightmedia/Qwen3-DND-LoveCraft-Master-of-Horror-Jan-v1-256k-ctx-8B-qx86-mlx,3,1966,0.2,111
+code generation,uukuguy/speechless-code-mistral-7b-v1.0,3,1966,0.2,111
+code generation,zai-org/GLM-4.5-Air,3,1966,0.2,111
+code generation,01-ai/Yi-Coder-9B,2,1966,0.1,141
+code generation,BEE-spoke-data/smol_llama-101M-GQA,2,1966,0.1,141
+code generation,BEE-spoke-data/smol_llama-220M-GQA,2,1966,0.1,141
+code generation,HelpingAI/Cipher-20B,2,1966,0.1,141
+code generation,Locutusque/TinyMistral-248M-v2,2,1966,0.1,141
+code generation,Qwen/Qwen3.5-0.8B-Base,2,1966,0.1,141
+code generation,Qwen/Qwen3.5-122B-A10B,2,1966,0.1,141
+code generation,Slaxikov/Qwen3-17B-QiMing-V1.0-Total-Recall-Medium-GGUF,2,1966,0.1,141
+code generation,XuezhaOrg/Qwen3Novel-0.6B,2,1966,0.1,141
+code generation,allenai/OLMo-7B,2,1966,0.1,141
+code generation,allenai/Olmo-3-1025-7B,2,1966,0.1,141
+code generation,anas-awadalla/mpt-7b,2,1966,0.1,141
+code generation,bigcode/starcoder2-7b,2,1966,0.1,141
+code generation,bigcode/starcoderbase,2,1966,0.1,141
+code generation,codellama/CodeLlama-34b-Instruct-hf,2,1966,0.1,141
+code generation,dphn/dolphin-2.0-mistral-7b,2,1966,0.1,141
+code generation,facebook/bart-large,2,1966,0.1,141
+code generation,facebook/opt-350m,2,1966,0.1,141
+code generation,google-bert/bert-base-uncased,2,1966,0.1,141
+code generation,google-t5/t5-base,2,1966,0.1,141
+code generation,google/codegemma-1.1-7b-it,2,1966,0.1,141
+code generation,google/gemma-2-27b,2,1966,0.1,141
+code generation,google/gemma-3-27b-pt,2,1966,0.1,141
+code generation,huggyllama/llama-7b,2,1966,0.1,141
+code generation,ibm-research/PowerLM-3b,2,1966,0.1,141
+code generation,introvoyz041/Qwen3-MOE-2x8B-TNG-Deckard-Beta-16B-qx64-hi-mlx-mlx-6Bit,2,1966,0.1,141
+code generation,meta-llama/Llama-3.1-405B,2,1966,0.1,141
+code generation,microsoft/MiniLM-L12-H384-uncased,2,1966,0.1,141
+code generation,microsoft/Phi-3-medium-4k-instruct,2,1966,0.1,141
+code generation,milandean/Phi-3.5-mini,2,1966,0.1,141
+code generation,mistral-community/Mixtral-8x22B-v0.1,2,1966,0.1,141
+code generation,moonshotai/Kimi-K2-Instruct-0905,2,1966,0.1,141
+code generation,mradermacher/Mistral-Magistral-Devstral-Instruct-FUSED-CODER-Reasoning-36B-i1-GGUF,2,1966,0.1,141
+code generation,mradermacher/Qwen2.5-Microsoft-NextCoder-Olympic-Instruct-FUSED-CODER-Fast-11B-i1-GGUF,2,1966,0.1,141
+code generation,mradermacher/Qwen2.5-Wolverine-CODER-11B-V2-128k-ctx-GGUF,2,1966,0.1,141
+code generation,mradermacher/Qwen2.5-Wolverine-CODER-11B-V2-i1-GGUF,2,1966,0.1,141
+code generation,mradermacher/Qwen3-2x6B-TNG-Deckard-Alpha-II-12B-GGUF,2,1966,0.1,141
+code generation,mradermacher/Qwen3-42B-A3B-Spock-Brutal-Recall-Instruct-GGUF,2,1966,0.1,141
+code generation,mradermacher/Qwen3-6B-Almost-Human-XMEN-X3-X4-X2-X1-Dare-Complex-i1-GGUF,2,1966,0.1,141
+code generation,mradermacher/Qwen3-6B-Almost-Human-XMEN-X4-X2-X1-Dare-e32-GGUF,2,1966,0.1,141
+code generation,mradermacher/Qwen3-DND-Darkest-BIG-Jan-Horror-v1-256k-ctx-8B-i1-GGUF,2,1966,0.1,141
+code generation,mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-III-160-OMEGA-GGUF,2,1966,0.1,141
+code generation,mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-III-180-OMEGA-i1-GGUF,2,1966,0.1,141
+code generation,mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-i1-GGUF,2,1966,0.1,141
+code generation,mradermacher/Qwen3-Esper3-Reasoning-Instruct-6B-Brainstorm20x-Enhanced-E32-128k-ctx-i1-GGUF,2,1966,0.1,141
+code generation,mradermacher/Qwen3-MOE-4x4B-16B-Jan-Polaris-Instruct-Power-House-i1-GGUF,2,1966,0.1,141
+code generation,mradermacher/Qwen3-ST-Deep-Space-Nine-v3-256k-ctx-6B-GGUF,2,1966,0.1,141
+code generation,mradermacher/Qwen3-ST-TNG-DS9-Voyager-Unhinged-6B-i1-GGUF,2,1966,0.1,141
+code generation,mradermacher/Qwen3-Stargate-SG1-Uncensored-Abliterated-8B-i1-GGUF,2,1966,0.1,141
+code generation,mrfakename/qwen3-0.6b-writing,2,1966,0.1,141
+code generation,nextai-team/Moe-2x7b-QA-Code,2,1966,0.1,141
+code generation,openchat/openchat_3.5,2,1966,0.1,141
+code generation,openlm-research/open_llama_3b,2,1966,0.1,141
+code generation,replit/replit-code-v1-3b,2,1966,0.1,141
+code generation,stabilityai/stable-code-3b,2,1966,0.1,141
+code generation,stepfun-ai/Step-3.5-Flash,2,1966,0.1,141
+code generation,tiiuae/Falcon3-7B-Base,2,1966,0.1,141
+code generation,togethercomputer/LLaMA-2-7B-32K,2,1966,0.1,141
+code generation,upstage/SOLAR-10.7B-v1.0,2,1966,0.1,141
+code generation,zai-org/GLM-5,2,1966,0.1,141
+code generation,Abdo36/MentalLORALLAMA3,1,1966,0.1,201
+code generation,BarryFutureman/WildMarcoroni-Variant1-7B,1,1966,0.1,201
+code generation,Blackroot/Llama-3-8B-Abomination-LORA,1,1966,0.1,201
+code generation,ByteDance-Seed/Seed-OSS-36B-Base,1,1966,0.1,201
+code generation,ByteDance-Seed/Stable-DiffCoder-8B-Base,1,1966,0.1,201
+code generation,ClueAI/ChatYuan-large-v1,1,1966,0.1,201
+code generation,CohereLabs/c4ai-command-a-03-2025,1,1966,0.1,201
+code generation,DavidAU/L3-Dark-Planet-8B-V2-Eight-Orbs-Of-Power,1,1966,0.1,201
+code generation,DavidAU/L3.1-RP-Hero-BigTalker-8B,1,1966,0.1,201
+code generation,Dream-org/Dream-Coder-v0-Instruct-7B,1,1966,0.1,201
+code generation,EleutherAI/pythia-160m,1,1966,0.1,201
+code generation,EleutherAI/pythia-1b-deduped,1,1966,0.1,201
+code generation,Endevor/InfinityRP-v1-7B,1,1966,0.1,201
+code generation,EpistemeAI/Fireball-Meta-Llama-3.1-8B-Instruct-Agent-0.003-128K,1,1966,0.1,201
+code generation,EuroBERT/EuroBERT-210m,1,1966,0.1,201
+code generation,FelixChao/Sectumsempra-7B-DPO,1,1966,0.1,201
+code generation,GSAI-ML/LLaDA-8B-Base,1,1966,0.1,201
+code generation,GSAI-ML/LLaDA-8B-Instruct,1,1966,0.1,201
+code generation,Hastagaras/Halu-OAS-8B-Llama3,1,1966,0.1,201
+code generation,Hastagaras/Jamet-8B-L3-MK.V-Blackroot,1,1966,0.1,201
+code generation,HuggingFaceTB/SmolLM-1.7B,1,1966,0.1,201
+code generation,HuggingFaceTB/SmolLM-135M,1,1966,0.1,201
+code generation,HuggingFaceTB/SmolLM2-360M,1,1966,0.1,201
+code generation,HuggingFaceTB/SmolLM3-3B-Base,1,1966,0.1,201
+code generation,LGAI-EXAONE/EXAONE-4.0-32B,1,1966,0.1,201
+code generation,LiquidAI/LFM2-2.6B,1,1966,0.1,201
+code generation,LiquidAI/LFM2.5-1.2B-Base,1,1966,0.1,201
+code generation,MBZUAI/Llama-3-Nanda-10B-Chat,1,1966,0.1,201
+code generation,Maincode/Maincoder-1B,1,1966,0.1,201
+code generation,NeverSleep/Llama-3-Lumimaid-8B-v0.1-OAS,1,1966,0.1,201
+code generation,Nitral-AI/Hathor_Sofit-L3-8B-v1,1,1966,0.1,201
+code generation,Nitral-AI/Poppy_Porpoise-0.72-L3-8B,1,1966,0.1,201
+code generation,NoesisLab/Kai-0.35B-Instruct,1,1966,0.1,201
+code generation,NoesisLab/Kai-3B-Instruct,1,1966,0.1,201
+code generation,NousResearch/Llama-2-7b-hf,1,1966,0.1,201
+code generation,NousResearch/Meta-Llama-3-8B-Instruct,1,1966,0.1,201
+code generation,NyxKrage/Microsoft_Phi-4,1,1966,0.1,201
+code generation,Pinkstack/Fijik1.5-2.6b-a380m-base,1,1966,0.1,201
+code generation,QuixiAI/WestLake-7B-v2-laser,1,1966,0.1,201
+code generation,Qwen/Qwen1.5-7B-Chat,1,1966,0.1,201
+code generation,Qwen/Qwen2-0.5B,1,1966,0.1,201
+code generation,Qwen/Qwen2.5-VL-7B-Instruct,1,1966,0.1,201
+code generation,Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice,1,1966,0.1,201
+code generation,Qwen/Qwen3-VL-235B-A22B-Instruct,1,1966,0.1,201
+code generation,Qwen/Qwen3.5-2B-Base,1,1966,0.1,201
+code generation,Qwen/Qwen3.5-4B-Base,1,1966,0.1,201
+code generation,ResplendentAI/Smarts_Llama3,1,1966,0.1,201
+code generation,RthItalia/PINDARO-AI-CODE,1,1966,0.1,201
+code generation,Salesforce/codet5-large,1,1966,0.1,201
+code generation,Salesforce/codet5p-220m-bimodal,1,1966,0.1,201
+code generation,Salesforce/codet5p-220m-py,1,1966,0.1,201
+code generation,Sao10K/L3-8B-Niitama-v1,1,1966,0.1,201
+code generation,Sao10K/L3-8B-Stheno-v3.2,1,1966,0.1,201
+code generation,Sao10K/Llama-3.1-8B-Stheno-v3.4,1,1966,0.1,201
+code generation,Snowflake/snowflake-arctic-embed-l,1,1966,0.1,201
+code generation,Snowflake/snowflake-arctic-embed-m-long,1,1966,0.1,201
+code generation,StentorLabs/Stentor-30M,1,1966,0.1,201
+code generation,TIGER-Lab/MAmmoTH-7B-Mistral,1,1966,0.1,201
+code generation,TheDrummer/Llama-3SOME-8B-v2,1,1966,0.1,201
+code generation,Undi95/Meta-Llama-3-8B-hf,1,1966,0.1,201
+code generation,Undi95/Meta-Llama-3.1-8B-Claude,1,1966,0.1,201
+code generation,WhiteRabbitNeo/WhiteRabbitNeo-13B-v1,1,1966,0.1,201
+code generation,WisdomShell/CodeShell-7B,1,1966,0.1,201
+code generation,Zardos/Kant-Test-0.1-Mistral-7B,1,1966,0.1,201
+code generation,a-m-team/AM-Thinking-v1,1,1966,0.1,201
+code generation,aiXcoder/aixcoder-7b-base,1,1966,0.1,201
+code generation,aifeifei798/DarkIdol-Llama-3.1-8B-Instruct-1.2-Uncensored,1,1966,0.1,201
+code generation,allenai/OLMoE-1B-7B-0924,1,1966,0.1,201
+code generation,allenai/Olmo-3-1125-32B,1,1966,0.1,201
+code generation,andrijdavid/Marcoroni-7B-v3-GGUF,1,1966,0.1,201
+code generation,arcee-ai/AFM-4.5B-Base,1,1966,0.1,201
+code generation,athirdpath/NSFW_DPO_Noromaid-7b,1,1966,0.1,201
+code generation,autogluon/mitra-regressor,1,1966,0.1,201
+code generation,baffo32/decapoda-research-llama-7B-hf,1,1966,0.1,201
+code generation,baidu/ERNIE-4.5-0.3B-Paddle,1,1966,0.1,201
+code generation,bigcode/starencoder,1,1966,0.1,201
+code generation,bigscience/bloomz-7b1-mt,1,1966,0.1,201
+code generation,black-forest-labs/FLUX.1-dev,1,1966,0.1,201
+code generation,budecosystem/code-millenials-13b,1,1966,0.1,201
+code generation,budecosystem/code-millenials-34b,1,1966,0.1,201
+code generation,cgato/L3-TheSpice-8b-v0.8.3,1,1966,0.1,201
+code generation,cloudyu/Meta-Llama-3-8B-Instruct-DPO,1,1966,0.1,201
+code generation,codefuse-ai/CodeFuse-13B,1,1966,0.1,201
+code generation,codellama/CodeLlama-13b-Python-hf,1,1966,0.1,201
+code generation,codellama/CodeLlama-13b-hf,1,1966,0.1,201
+code generation,codellama/CodeLlama-34b-Python-hf,1,1966,0.1,201
+code generation,codellama/CodeLlama-70b-Python-hf,1,1966,0.1,201
+code generation,codeparrot/codeparrot-small-multi,1,1966,0.1,201
+code generation,deepseek-ai/DeepSeek-V2,1,1966,0.1,201
+code generation,dphn/dolphin-2.6-mistral-7b-dpo-laser,1,1966,0.1,201
+code generation,elyn-dev/Llama-3-Soliloquy-8B-v2,1,1966,0.1,201
+code generation,facebook/cwm,1,1966,0.1,201
+code generation,fblgit/UNA-TheBeagle-7b-v1,1,1966,0.1,201
+code generation,fblgit/una-cybertron-7b-v2-bf16,1,1966,0.1,201
+code generation,fxmeng/Mixtral-2x7B-Instruct-v0.1,1,1966,0.1,201
+code generation,google-t5/t5-large,1,1966,0.1,201
+code generation,google/gemma-2-9b,1,1966,0.1,201
+code generation,google/gemma-3n-E4B,1,1966,0.1,201
+code generation,google/siglip-so400m-patch14-384,1,1966,0.1,201
+code generation,google/t5-v1_1-base,1,1966,0.1,201
+code generation,google/t5-v1_1-large,1,1966,0.1,201
+code generation,gretelai/Phi-3-mini-128k-instruct,1,1966,0.1,201
+code generation,happzy2633/qwen2.5-7b-ins-v3,1,1966,0.1,201
+code generation,herisan/llama-3-8b_mental_health_counseling_conversations,1,1966,0.1,201
+code generation,huggyllama/llama-13b,1,1966,0.1,201
+code generation,hyungtae/mpt-30b,1,1966,0.1,201
+code generation,ibm-granite/granite-20b-code-base-r1.1,1,1966,0.1,201
+code generation,ibm-granite/granite-20b-code-instruct-r1.1,1,1966,0.1,201
+code generation,ibm-granite/granite-3.1-8b-base,1,1966,0.1,201
+code generation,ibm-research/PowerMoE-3b,1,1966,0.1,201
+code generation,inceptionai/Llama-3.1-Sherkala-8B-Chat,1,1966,0.1,201
+code generation,inceptionai/jais-30b-v1,1,1966,0.1,201
+code generation,inclusionAI/Ling-flash-base-2.0,1,1966,0.1,201
+code generation,inclusionAI/Ling-mini-base-2.0-20T,1,1966,0.1,201
+code generation,infly/OpenCoder-1.5B-Base,1,1966,0.1,201
+code generation,internlm/AlchemistCoder-CL-7B,1,1966,0.1,201
+code generation,introvoyz041/Qwen3-Esper3-Reasoning-CODER-Instruct-21B-Brainstorm20x-128k-ctx-q6-mlx-mlx-8Bit,1,1966,0.1,201
+code generation,kuleshov-group/mdlm-owt,1,1966,0.1,201
+code generation,lodrick-the-lafted/Olethros-8B,1,1966,0.1,201
+code generation,maldv/badger-lambda-llama-3-8b,1,1966,0.1,201
+code generation,md-nishat-008/TigerLLM-1B-it,1,1966,0.1,201
+code generation,md-nishat-008/TigerLLM-9B-it,1,1966,0.1,201
+code generation,meta-llama/CodeLlama-34b-hf,1,1966,0.1,201
+code generation,meta-llama/Llama-2-7b-chat-hf,1,1966,0.1,201
+code generation,meta-llama/Meta-Llama-3-70B,1,1966,0.1,201
+code generation,microsoft/CodeGPT-small-py,1,1966,0.1,201
+code generation,microsoft/Phi-3-small-8k-instruct,1,1966,0.1,201
+code generation,microsoft/phi-1,1,1966,0.1,201
+code generation,microsoft/wavecoder-ultra-6.7b,1,1966,0.1,201
+code generation,migtissera/Llama-3-8B-Synthia-v3.5,1,1966,0.1,201
+code generation,mistralai/Mistral-Nemo-Base-2407,1,1966,0.1,201
+code generation,mistralai/Pixtral-12B-Base-2409,1,1966,0.1,201
+code generation,moonshotai/Kimi-Linear-48B-A3B-Instruct,1,1966,0.1,201
+code generation,mradermacher/Almost-Human-X3-32bit-1460-6B-GGUF,1,1966,0.1,201
+code generation,mradermacher/Gemma-3-Darkest-Horror-PIT-OF-DAMNATION-4B-it-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/LFM2-Deep-Horror-4B-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/LFM2-Wee-Bit-Scary-4B-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/MiniMax-M2.1-REAP-50-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Mistral-2x24B-MOE-Magistral-2506-Devstral-2507-1.1-Coder-Reasoning-Ultimate-44B-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen2.5-3X7B-CoderInstruct-OlympicCoder-MS-Next-Coder-25B-v1-128k-ctx-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen2.5-6x7B-Six-Pack-Coder-Instruct-42B-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen2.5-8x7B-Vee-Eight-Coder-Instruct-53B-128k-ctx-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-16B-QiMing-V1.0-Total-Recall-Light-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-2x6B-TNG-Deckard-Alpha-12B-LH-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-2x6B-TNG-Deckard-Alpha-III-12B-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-53B-A3B-TOTAL-RECALL-MASTER-CODER-v1.4-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-8B-DND-Almost-Human-C-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Almost-Human-6B-III-Final-OMEGA2-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Almost-Human-X4-1640-6B-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Coder-42B-A3B-Instruct-TOTAL-RECALL-MASTER-CODER-M-512k-ctx-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Coder-42B-A3B-Instruct-TOTAL-RECALL-MASTER-CODER-M-768k-ctx-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-DND-Jan-v1-256k-ctx-Brainstorm40x-8B-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-III-150-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-III-75-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Deckard-Large-Heavy-6B-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Esper3-Reasoning-Instruct-6B-Brainstorm20x-Enhanced-E32-192k-ctx-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Esper3-Reasoning-Instruct-6B-Brainstorm20x-Enhanced-E32-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Instruct-F16-6B-Brainstorm20x-128k-ctx-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Instruct-F16-6B-Brainstorm20x-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Jan-DEMA-20x-6B-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-MOE-2x4B-8B-Jan-Nano-Instruct-II-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-MOE-2x6B-ST-The-Next-Generation-II-FreakStorm-12B-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-MOE-4x0.6B-2.4B-Writing-Thunder-V1.1-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-MOE-4x4B-16B-Jan-Polaris-Instruct-Power-House-V1.1-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Neo-Experimental-6B-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Polaris-Preview-128k-6B-Brainstorm20x-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-RA-TNG-1220-6B-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-RA-TNG-1500-6B-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-SG1-256k-ctx-6B-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-ST-Deep-Space-Nine-v1-256k-ctx-6B-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-ST-TNG-DS9-Voyager-Unhinged2-6B-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-ST-The-Next-Generation-32B-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-ST-The-Next-Generation-42B-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-ST-The-Next-Generation-II-FreakStorm3-Unhinged-6B-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Shining-Lucy-CODER-2.4B-e32-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Shining-Lucy-CODER-2.4B-e32-mix2-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Shining-Lucy-CODER-3.4B-Brainstorm20x-e32-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Silent-Scream-6B-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-TND-Double-Deckard-A-C-11B-220-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Yoyo-V4-42B-A3B-Thinking-TOTAL-RECALL-PKDick-V-i1-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Yoyo-V4-42B-A3B-Thinking-TOTAL-RECALL-ST-TNG-IV-GGUF,1,1966,0.1,201
+code generation,mradermacher/Qwen3-Yoyo-V4-42B-A3B-Thinking-TOTAL-RECALL-TNG-IV-PKDick-V-i1-GGUF,1,1966,0.1,201
+code generation,nightmedia/Qwen3-ST-Deep-Space-Nine-v2-256k-ctx-6B-qx86-hi-mlx,1,1966,0.1,201
+code generation,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,1966,0.1,201
+code generation,nvidia/NVIDIA-Nemotron-Nano-12B-v2-Base,1,1966,0.1,201
+code generation,openai-community/gpt2-large,1,1966,0.1,201
+code generation,openai/clip-vit-base-patch32,1,1966,0.1,201
+code generation,openai/clip-vit-large-patch14,1,1966,0.1,201
+code generation,optimum-intel-internal-testing/tiny-random-GPTBigCodeModel,1,1966,0.1,201
+code generation,princeton-nlp/Llama-3-Instruct-8B-SimPO,1,1966,0.1,201
+code generation,prithivMLmods/Triangulum-10B-it,1,1966,0.1,201
+code generation,rohitnagareddy/AdbhutMOE,1,1966,0.1,201
+code generation,semcoder/semcoder_1030,1,1966,0.1,201
+code generation,senseable/33x-coder,1,1966,0.1,201
+code generation,senseable/WestLake-7B-v2,1,1966,0.1,201
+code generation,soka0000/vclm-korean-7b,1,1966,0.1,201
+code generation,theo77186/Llama-3-8B-Instruct-norefusal,1,1966,0.1,201
+code generation,tokyotech-llm/Qwen3-Swallow-8B-CPT-v0.2,1,1966,0.1,201
+code generation,trillionlabs/Tri-21B,1,1966,0.1,201
+code generation,tuong-nguyen-prd/Phi-3.5-mini-128k-instruct,1,1966,0.1,201
+code generation,unsloth/codegemma-2b-bnb-4bit,1,1966,0.1,201
+code generation,uygarkurt/llama-3-merged-linear,1,1966,0.1,201
+code generation,vanillaOVO/supermario_v2,1,1966,0.1,201
+code generation,vicgalle/Configurable-Llama-3-8B-v0.2,1,1966,0.1,201
+code generation,vicgalle/Configurable-Llama-3-8B-v0.3,1,1966,0.1,201
+code generation,vicgalle/Humanish-Roleplay-Llama-3.1-8B,1,1966,0.1,201
+code generation,vicgalle/Roleplay-Hermes-3-Llama-3.1-8B,1,1966,0.1,201
+code generation,victunes/TherapyLlama-8B-v1,1,1966,0.1,201
+code generation,vngrs-ai/Kumru-2B-Base,1,1966,0.1,201
+code generation,vwxyzjn/EleutherAI_pythia-1b-deduped__sft__tldr,1,1966,0.1,201
+code generation,yam-peleg/Experiment24-7B,1,1966,0.1,201
+code generation,yhavinga/GLM-4.7-REAP-40p-GGUF,1,1966,0.1,201
+code generation,yulan-team/YuLan-Mini,1,1966,0.1,201
+code generation,zai-org/GLM-4-32B-Base-0414,1,1966,0.1,201
+code generation,zai-org/GLM-4.5-Air-Base,1,1966,0.1,201
+code generation,zai-org/GLM-4.5-Air-FP8,1,1966,0.1,201
+code generation,zai-org/chatglm2-6b,1,1966,0.1,201
+code representation,FacebookAI/roberta-base,4,8,50.0,1
+code representation,IQuestLab/IQuest-Coder-V1-40B-Base,3,8,37.5,2
+code representation,Qwen/Qwen2.5-32B,1,8,12.5,3
+code review,Qwen/Qwen2.5-7B,7,59,11.9,1
+code review,deepseek-ai/deepseek-coder-6.7b-base,4,59,6.8,2
+code review,Qwen/Qwen2.5-0.5B,3,59,5.1,3
+code review,Qwen/Qwen2.5-32B,3,59,5.1,3
+code review,Qwen/Qwen3-4B-Base,3,59,5.1,3
+code review,Qwen/Qwen3-8B-Base,3,59,5.1,3
+code review,FacebookAI/roberta-base,2,59,3.4,7
+code review,Qwen/Qwen2.5-14B,2,59,3.4,7
+code review,Qwen/Qwen2.5-3B,2,59,3.4,7
+code review,codellama/CodeLlama-7b-Instruct-hf,2,59,3.4,7
+code review,ibm-granite/granite-20b-code-base-8k,2,59,3.4,7
+code review,meta-llama/Llama-3.1-8B,2,59,3.4,7
+code review,nextai-team/Moe-2x7b-QA-Code,2,59,3.4,7
+code review,Qwen/Qwen3-30B-A3B-Base,1,59,1.7,14
+code review,Qwen/Qwen3-32B,1,59,1.7,14
+code review,Qwen/Qwen3.5-0.8B-Base,1,59,1.7,14
+code review,Qwen/Qwen3.5-27B,1,59,1.7,14
+code review,Salesforce/codet5-small,1,59,1.7,14
+code review,Salesforce/codet5p-110m-embedding,1,59,1.7,14
+code review,TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T,1,59,1.7,14
+code review,codellama/CodeLlama-70b-Instruct-hf,1,59,1.7,14
+code review,codellama/CodeLlama-7b-hf,1,59,1.7,14
+code review,deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,1,59,1.7,14
+code review,deepseek-ai/deepseek-coder-33b-base,1,59,1.7,14
+code review,google/codegemma-7b-it,1,59,1.7,14
+code review,google/gemma-2b-it,1,59,1.7,14
+code review,google/gemma-3-4b-pt,1,59,1.7,14
+code review,internlm/AlchemistCoder-DS-6.7B,1,59,1.7,14
+code review,meta-llama/Llama-2-13b,1,59,1.7,14
+code review,meta-llama/Llama-2-7b-chat-hf,1,59,1.7,14
+code review,meta-llama/Llama-3.2-1B,1,59,1.7,14
+code review,meta-llama/Meta-Llama-3-8B-Instruct,1,59,1.7,14
+code review,microsoft/Phi-3-mini-4k-instruct,1,59,1.7,14
+code review,microsoft/codereviewer,1,59,1.7,14
+code review,mistral-community/Mistral-7B-v0.2,1,59,1.7,14
+code review,nativemind/shridhar_8k,1,59,1.7,14
+code search,FacebookAI/roberta-base,10,59,16.9,1
+code search,microsoft/MiniLM-L12-H384-uncased,9,59,15.3,2
+code search,Qwen/Qwen2.5-0.5B,4,59,6.8,3
+code search,meta-llama/Llama-2-7b,4,59,6.8,3
+code search,Qwen/Qwen2.5-VL-3B-Instruct,3,59,5.1,5
+code search,jhu-clsp/ettin-encoder-17m,3,59,5.1,5
+code search,mixedbread-ai/mxbai-rerank-base-v1,3,59,5.1,5
+code search,Qwen/Qwen2.5-14B,2,59,3.4,8
+code search,bigcode/starcoder2-7b,2,59,3.4,8
+code search,google/codegemma-7b-it,2,59,3.4,8
+code search,google/gemma-7b,2,59,3.4,8
+code search,meta-llama/Llama-2-13b-hf,2,59,3.4,8
+code search,Alibaba-NLP/gte-Qwen2-1.5B-instruct,1,59,1.7,13
+code search,Alibaba-NLP/gte-Qwen2-7B-instruct,1,59,1.7,13
+code search,Qwen/Qwen2.5-3B,1,59,1.7,13
+code search,Qwen/Qwen2.5-7B,1,59,1.7,13
+code search,deepseek-ai/deepseek-coder-6.7b-base,1,59,1.7,13
+code search,google/mt5-base,1,59,1.7,13
+code search,huggingface/CodeBERTa-small-v1,1,59,1.7,13
+code search,lightonai/ColBERT-Zero,1,59,1.7,13
+code search,meta-llama/CodeLlama-7b-Instruct-hf,1,59,1.7,13
+code search,microsoft/mpnet-base,1,59,1.7,13
+code search,mistral-community/Mistral-7B-v0.2,1,59,1.7,13
+code search,openai-community/gpt2,1,59,1.7,13
+code search,uukuguy/speechless-code-mistral-7b-v1.0,1,59,1.7,13
+code summarization,Salesforce/codet5-base,8,32,25.0,1
+code summarization,google-t5/t5-base,6,32,18.8,2
+code summarization,FacebookAI/roberta-base,4,32,12.5,3
+code summarization,Salesforce/codet5p-110m-embedding,2,32,6.2,4
+code summarization,openai/gpt-oss-120b,2,32,6.2,4
+code summarization,Xenova/WizardCoder-1B-V1.0,1,32,3.1,6
+code summarization,deepseek-ai/deepseek-llm-7b-base,1,32,3.1,6
+code summarization,google-t5/t5-small,1,32,3.1,6
+code summarization,google/gemma-3-1b-pt,1,32,3.1,6
+code summarization,meta-llama/Llama-2-13b,1,32,3.1,6
+code summarization,meta-llama/Llama-2-7b,1,32,3.1,6
+code summarization,meta-llama/Llama-2-7b-chat-hf,1,32,3.1,6
+code summarization,microsoft/wavecoder-ultra-6.7b,1,32,3.1,6
+code summarization,openai-community/gpt2,1,32,3.1,6
+code summarization,zai-org/chatglm2-6b,1,32,3.1,6
+code translation,rombodawg/rombos_Replete-Coder-Llama3-8B,5,47,10.6,1
+code translation,Qwen/Qwen2-1.5B,4,47,8.5,2
+code translation,ibm-granite/granite-20b-code-base-8k,4,47,8.5,2
+code translation,CohereLabs/c4ai-command-r7b-arabic-02-2025,3,47,6.4,4
+code translation,bigcode/starcoder,3,47,6.4,4
+code translation,CohereLabs/c4ai-command-a-03-2025,2,47,4.3,6
+code translation,Qwen/Qwen2.5-14B,2,47,4.3,6
+code translation,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,2,47,4.3,6
+code translation,ibm-granite/granite-3b-code-base-128k,2,47,4.3,6
+code translation,ibm-granite/granite-3b-code-base-2k,2,47,4.3,6
+code translation,meta-llama/Llama-2-7b,2,47,4.3,6
+code translation,Qwen/Qwen2-1.5B-Instruct,1,47,2.1,12
+code translation,Qwen/Qwen2.5-0.5B,1,47,2.1,12
+code translation,Qwen/Qwen2.5-7B,1,47,2.1,12
+code translation,Qwen/Qwen3-0.6B-Base,1,47,2.1,12
+code translation,Qwen/Qwen3-4B-Base,1,47,2.1,12
+code translation,Salesforce/codet5-base,1,47,2.1,12
+code translation,Salesforce/codet5p-220m-bimodal,1,47,2.1,12
+code translation,bigcode/starcoderbase,1,47,2.1,12
+code translation,ibm-granite/granite-20b-code-base-r1.1,1,47,2.1,12
+code translation,ibm-granite/granite-8b-code-base-128k,1,47,2.1,12
+code translation,ibm-granite/granite-8b-code-base-4k,1,47,2.1,12
+code translation,meta-llama/Llama-3.2-3B-Instruct,1,47,2.1,12
+code translation,michaelnath/dummy_code_to_code_model,1,47,2.1,12
+code translation,microsoft/wavecoder-ultra-6.7b,1,47,2.1,12
+code translation,uclanlp/plbart-base,1,47,2.1,12
+code translation,zai-org/chatglm2-6b,1,47,2.1,12
+code understanding,Qwen/Qwen1.5-0.5B,8,70,11.4,1
+code understanding,Salesforce/codet5-base,7,70,10.0,2
+code understanding,google/gemma-7b,7,70,10.0,2
+code understanding,Salesforce/codet5p-110m-embedding,4,70,5.7,4
+code understanding,microsoft/Phi-3.5-mini-instruct,4,70,5.7,4
+code understanding,microsoft/Phi-3.5-vision-instruct,3,70,4.3,6
+code understanding,Qwen/Qwen2.5-32B,2,70,2.9,7
+code understanding,Qwen/Qwen2.5-VL-3B-Instruct,2,70,2.9,7
+code understanding,Qwen/Qwen3-1.7B-Base,2,70,2.9,7
+code understanding,Qwen/Qwen3-Coder-30B-A3B-Instruct,2,70,2.9,7
+code understanding,Salesforce/codegen-350M-nl,2,70,2.9,7
+code understanding,Salesforce/codet5-large,2,70,2.9,7
+code understanding,deepseek-ai/deepseek-coder-1.3b-base,2,70,2.9,7
+code understanding,EleutherAI/pythia-160m,1,70,1.4,14
+code understanding,FacebookAI/roberta-base,1,70,1.4,14
+code understanding,Qwen/Qwen1.5-1.8B,1,70,1.4,14
+code understanding,Qwen/Qwen2.5-3B,1,70,1.4,14
+code understanding,Qwen/Qwen2.5-7B,1,70,1.4,14
+code understanding,Qwen/Qwen3-4B-Base,1,70,1.4,14
+code understanding,Qwen/Qwen3-Coder-480B-A35B-Instruct,1,70,1.4,14
+code understanding,Salesforce/codegen-16B-nl,1,70,1.4,14
+code understanding,Salesforce/codegen-6B-nl,1,70,1.4,14
+code understanding,Salesforce/codet5p-220m-py,1,70,1.4,14
+code understanding,TroyDoesAI/Mermaid-Llama-3-5B-Pruned,1,70,1.4,14
+code understanding,TroyDoesAI/Mermaid-Llama-3-8B,1,70,1.4,14
+code understanding,TroyDoesAI/Mermaid-Llama-6.7B-RAG,1,70,1.4,14
+code understanding,TroyDoesAI/Mermaid-Llama-6.7B-RAG-Code-Instruct,1,70,1.4,14
+code understanding,codellama/CodeLlama-7b-Python-hf,1,70,1.4,14
+code understanding,gretelai/Phi-3-mini-128k-instruct,1,70,1.4,14
+code understanding,ibm-granite/granite-20b-code-base-8k,1,70,1.4,14
+code understanding,ibm-granite/granite-3.1-8b-base,1,70,1.4,14
+code understanding,meta-llama/Llama-2-7b,1,70,1.4,14
+code understanding,microsoft/CodeGPT-small-java-adaptedGPT2,1,70,1.4,14
+code understanding,milandean/Phi-3.5-mini,1,70,1.4,14
+code understanding,mistralai/Mistral-Nemo-Base-2407,1,70,1.4,14
+code understanding,openai/clip-vit-large-patch14,1,70,1.4,14
+code understanding,tuong-nguyen-prd/Phi-3.5-mini-128k-instruct,1,70,1.4,14
+coding,Qwen/Qwen2.5-7B,52,864,6.0,1
+coding,Qwen/Qwen2.5-32B,36,864,4.2,2
+coding,Qwen/Qwen2.5-1.5B,34,864,3.9,3
+coding,meta-llama/Llama-3.1-8B,34,864,3.9,3
+coding,Qwen/Qwen2.5-3B,22,864,2.5,5
+coding,Qwen/Qwen3-0.6B-Base,20,864,2.3,6
+coding,Qwen/Qwen3-1.7B-Base,20,864,2.3,6
+coding,openai/gpt-oss-120b,20,864,2.3,6
+coding,Qwen/Qwen2.5-14B,19,864,2.2,9
+coding,mistralai/Mistral-7B-v0.1,17,864,2.0,10
+coding,Qwen/Qwen3-30B-A3B-Thinking-2507,15,864,1.7,11
+coding,Qwen/Qwen3-4B-Thinking-2507,15,864,1.7,11
+coding,Qwen/Qwen3-Coder-30B-A3B-Instruct,15,864,1.7,11
+coding,mistral-community/Mistral-7B-v0.2,15,864,1.7,11
+coding,Qwen/Qwen2.5-0.5B,13,864,1.5,15
+coding,Qwen/Qwen3-4B-Base,12,864,1.4,16
+coding,deepseek-ai/deepseek-coder-6.7b-base,12,864,1.4,16
+coding,microsoft/Phi-3.5-vision-instruct,12,864,1.4,16
+coding,ibm-granite/granite-20b-code-base-8k,11,864,1.3,19
+coding,ibm-granite/granite-8b-code-base-4k,11,864,1.3,19
+coding,microsoft/phi-4,11,864,1.3,19
+coding,codellama/CodeLlama-34b-Instruct-hf,10,864,1.2,22
+coding,meta-llama/Llama-2-7b,10,864,1.2,22
+coding,Qwen/Qwen3-VL-8B-Instruct,9,864,1.0,24
+coding,meta-llama/Llama-3.1-70B,9,864,1.0,24
+coding,zai-org/GLM-4.5,9,864,1.0,24
+coding,Qwen/Qwen3-30B-A3B-Instruct-2507,8,864,0.9,27
+coding,bigcode/starcoder2-15b,8,864,0.9,27
+coding,ibm-granite/granite-3b-code-base-2k,8,864,0.9,27
+coding,Qwen/Qwen3-32B,7,864,0.8,30
+coding,Qwen/Qwen3-4B-Instruct-2507,7,864,0.8,30
+coding,ibm-granite/granite-3.1-8b-base,7,864,0.8,30
+coding,codellama/CodeLlama-13b-Instruct-hf,6,864,0.7,33
+coding,google/gemma-7b,6,864,0.7,33
+coding,microsoft/Phi-3.5-mini-instruct,6,864,0.7,33
+coding,uukuguy/speechless-code-mistral-7b-v1.0,6,864,0.7,33
+coding,LeroyDyer/SpydazWeb_AI_CyberTron_Ultra_7b,5,864,0.6,37
+coding,Qwen/Qwen2.5-72B,5,864,0.6,37
+coding,Qwen/Qwen3-8B-Base,5,864,0.6,37
+coding,codellama/CodeLlama-7b-Python-hf,5,864,0.6,37
+coding,ibm-granite/granite-3.0-2b-base,5,864,0.6,37
+coding,meta-llama/Llama-3.2-1B,5,864,0.6,37
+coding,EpistemeAI/Fireball-Meta-Llama-3.1-8B-Instruct-Agent-0.003-128K,4,864,0.5,43
+coding,KoboldAI/Mistral-7B-Erebus-v3,4,864,0.5,43
+coding,LeroyDyer/LCARS_AI_StarTrek_Computer,4,864,0.5,43
+coding,LeroyDyer/SpyazWeb_AI_DeepMind_Project,4,864,0.5,43
+coding,LeroyDyer/SpydazWeb_AI_Swahili_Project,4,864,0.5,43
+coding,Qwen/Qwen3-VL-30B-A3B-Instruct,4,864,0.5,43
+coding,Qwen/Qwen3-VL-30B-A3B-Thinking,4,864,0.5,43
+coding,Qwen/Qwen3-VL-8B-Thinking,4,864,0.5,43
+coding,bigcode/starcoder2-3b,4,864,0.5,43
+coding,bigcode/starcoderbase,4,864,0.5,43
+coding,codellama/CodeLlama-13b-Python-hf,4,864,0.5,43
+coding,codellama/CodeLlama-70b-Instruct-hf,4,864,0.5,43
+coding,codellama/CodeLlama-7b-Instruct-hf,4,864,0.5,43
+coding,codellama/CodeLlama-7b-hf,4,864,0.5,43
+coding,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,4,864,0.5,43
+coding,ibm-granite/granite-3b-code-base-128k,4,864,0.5,43
+coding,ibm-granite/granite-8b-code-base-128k,4,864,0.5,43
+coding,meta-llama/Meta-Llama-3-8B-Instruct,4,864,0.5,43
+coding,microsoft/Phi-3-mini-4k-instruct,4,864,0.5,43
+coding,microsoft/phi-1,4,864,0.5,43
+coding,mradermacher/Qwen3-8B-DND-Almost-Human-B-e32-i1-GGUF,4,864,0.5,43
+coding,nightmedia/Qwen3-DND-LoveCraft-Master-of-Horror-Jan-v1-256k-ctx-8B-qx86-mlx,4,864,0.5,43
+coding,openai/whisper-large-v2,4,864,0.5,43
+coding,tiiuae/falcon-7b,4,864,0.5,43
+coding,DavidAU/L3.2-Rogue-Creative-Instruct-Uncensored-Abliterated-7B,3,864,0.3,67
+coding,EleutherAI/gpt-neo-1.3B,3,864,0.3,67
+coding,NousResearch/Llama-2-7b-hf,3,864,0.3,67
+coding,Qwen/Qwen3-14B-Base,3,864,0.3,67
+coding,ServiceNow-AI/Apriel-1.5-15b-Thinker,3,864,0.3,67
+coding,TroyDoesAI/Abliterated-Merge-WIP,3,864,0.3,67
+coding,TroyDoesAI/Abliterated-Merge-WIP-2,3,864,0.3,67
+coding,TroyDoesAI/Abliterated-Merge-WIP-3,3,864,0.3,67
+coding,arcee-ai/Patent-Instruct-7b,3,864,0.3,67
+coding,axolotl-ai-co/tiny-mixtral-30m,3,864,0.3,67
+coding,baidu/ERNIE-4.5-21B-A3B-Thinking,3,864,0.3,67
+coding,bigcode/starcoder,3,864,0.3,67
+coding,bigcode/starcoderbase-1b,3,864,0.3,67
+coding,codellama/CodeLlama-34b-Python-hf,3,864,0.3,67
+coding,deepseek-ai/DeepSeek-R1-Distill-Qwen-14B,3,864,0.3,67
+coding,deepseek-ai/deepseek-coder-1.3b-base,3,864,0.3,67
+coding,meta-llama/Llama-3.1-405B,3,864,0.3,67
+coding,milandean/Phi-3.5-mini,3,864,0.3,67
+coding,mradermacher/Gemma-3-Darkest-Horror-4B-it-i1-GGUF,3,864,0.3,67
+coding,mradermacher/Mistral-2x24B-MOE-Power-Magistral-Devstral-Reasoning-Ultimate-44B-i1-GGUF,3,864,0.3,67
+coding,mradermacher/Mistral-Magistral-Devstral-Instruct-FUSED-CODER-Reasoning-36B-i1-GGUF,3,864,0.3,67
+coding,mradermacher/Qwen2.5-4x7B-Quad-Coder-Instruct-30B-128k-ctx-i1-GGUF,3,864,0.3,67
+coding,mradermacher/Qwen3-2x6B-TNG-Deckard-Alpha-II-12B-GGUF,3,864,0.3,67
+coding,mradermacher/Qwen3-Esper3-Reasoning-CODER-Instruct-6B-Brainstorm20x-i1-GGUF,3,864,0.3,67
+coding,mradermacher/Qwen3-ST-The-Next-Generation-II-FreakStorm2-E32-v1-256k-ctx-6B-i1-GGUF,3,864,0.3,67
+coding,uukuguy/speechless-tora-code-7b-v1.0,3,864,0.3,67
+coding,Dans-DiscountModels/Mistral-Small-24B-Base-2501-ChatML,2,864,0.2,93
+coding,Kwaipilot/KAT-Dev,2,864,0.2,93
+coding,LeroyDyer/QuietStar_Project,2,864,0.2,93
+coding,LeroyDyer/_Spydaz_Web_AI_MistralStar_001_Project,2,864,0.2,93
+coding,Qwen/Qwen1.5-1.8B-Chat,2,864,0.2,93
+coding,Qwen/Qwen3.5-9B-Base,2,864,0.2,93
+coding,Salesforce/codegen-350M-nl,2,864,0.2,93
+coding,Slaxikov/Qwen3-17B-QiMing-V1.0-Total-Recall-Medium-GGUF,2,864,0.2,93
+coding,XuezhaOrg/Qwen3Novel-0.6B,2,864,0.2,93
+coding,bigcode/octocoder,2,864,0.2,93
+coding,bigcode/starcoder2-7b,2,864,0.2,93
+coding,introvoyz041/Qwen3-MOE-2x8B-TNG-Deckard-Beta-16B-qx64-hi-mlx-mlx-6Bit,2,864,0.2,93
+coding,meta-llama/CodeLlama-7b-hf,2,864,0.2,93
+coding,meta-llama/Llama-2-7b-chat-hf,2,864,0.2,93
+coding,meta-llama/Llama-3.2-3B,2,864,0.2,93
+coding,microsoft/phi-1_5,2,864,0.2,93
+coding,microsoft/wavecoder-ultra-6.7b,2,864,0.2,93
+coding,mistral-community/Mixtral-8x22B-v0.1,2,864,0.2,93
+coding,mradermacher/Qwen2.5-Wolverine-CODER-11B-V2-128k-ctx-GGUF,2,864,0.2,93
+coding,mradermacher/Qwen2.5-Wolverine-CODER-11B-V2-i1-GGUF,2,864,0.2,93
+coding,mradermacher/Qwen3-42B-A3B-Spock-Brutal-Recall-Instruct-GGUF,2,864,0.2,93
+coding,mradermacher/Qwen3-6B-Almost-Human-XMEN-X3-X4-X2-X1-Dare-Complex-i1-GGUF,2,864,0.2,93
+coding,mradermacher/Qwen3-6B-Almost-Human-XMEN-X4-X2-X1-Dare-e32-GGUF,2,864,0.2,93
+coding,mradermacher/Qwen3-Almost-Human-Y1-LIN-7B-i1-GGUF,2,864,0.2,93
+coding,mradermacher/Qwen3-DND-Darkest-BIG-Jan-Horror-v1-256k-ctx-8B-i1-GGUF,2,864,0.2,93
+coding,mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-III-160-OMEGA-GGUF,2,864,0.2,93
+coding,mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-III-180-OMEGA-i1-GGUF,2,864,0.2,93
+coding,mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-i1-GGUF,2,864,0.2,93
+coding,mradermacher/Qwen3-Esper3-Reasoning-Instruct-6B-Brainstorm20x-Enhanced-E32-128k-ctx-i1-GGUF,2,864,0.2,93
+coding,mradermacher/Qwen3-MOE-4x4B-16B-Jan-Polaris-Instruct-Power-House-i1-GGUF,2,864,0.2,93
+coding,mradermacher/Qwen3-ST-Deep-Space-Nine-v3-256k-ctx-6B-GGUF,2,864,0.2,93
+coding,mradermacher/Qwen3-Stargate-SG1-Uncensored-Abliterated-8B-i1-GGUF,2,864,0.2,93
+coding,mrfakename/qwen3-0.6b-writing,2,864,0.2,93
+coding,openai-community/gpt2,2,864,0.2,93
+coding,stabilityai/stable-code-3b,2,864,0.2,93
+coding,01-ai/Yi-9B,1,864,0.1,128
+coding,01-ai/Yi-Coder-9B,1,864,0.1,128
+coding,Dream-org/Dream-Coder-v0-Instruct-7B,1,864,0.1,128
+coding,EleutherAI/gpt-neo-125m,1,864,0.1,128
+coding,HuggingFaceTB/SmolLM-1.7B,1,864,0.1,128
+coding,HuggingFaceTB/SmolLM-135M,1,864,0.1,128
+coding,LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct,1,864,0.1,128
+coding,LGAI-EXAONE/EXAONE-3.5-32B-Instruct,1,864,0.1,128
+coding,LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct,1,864,0.1,128
+coding,LH-Tech-AI/Apex-1-Instruct-350M,1,864,0.1,128
+coding,LLM360/Crystal,1,864,0.1,128
+coding,LiquidAI/LFM2-2.6B,1,864,0.1,128
+coding,Maincode/Maincoder-1B,1,864,0.1,128
+coding,Nanbeige/Nanbeige4-3B-Base,1,864,0.1,128
+coding,Pinkstack/Fijik1.5-2.6b-a380m-base,1,864,0.1,128
+coding,Qwen/Qwen1.5-1.8B,1,864,0.1,128
+coding,Qwen/Qwen3-Coder-480B-A35B-Instruct,1,864,0.1,128
+coding,Qwen/Qwen3-Coder-Next,1,864,0.1,128
+coding,Qwen/Qwen3-Next-80B-A3B-Thinking,1,864,0.1,128
+coding,Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice,1,864,0.1,128
+coding,Qwen/Qwen3-VL-2B-Instruct,1,864,0.1,128
+coding,Qwen/Qwen3-VL-4B-Thinking,1,864,0.1,128
+coding,RthItalia/PINDARO-AI-CODE,1,864,0.1,128
+coding,Salesforce/codet5-base,1,864,0.1,128
+coding,Severian/Nexus-IKM-Mistral-Instruct-v0.2-7B,1,864,0.1,128
+coding,Snowflake/snowflake-arctic-embed-m-long,1,864,0.1,128
+coding,baichuan-inc/Baichuan-7B,1,864,0.1,128
+coding,codellama/CodeLlama-13b-hf,1,864,0.1,128
+coding,codellama/CodeLlama-34b-hf,1,864,0.1,128
+coding,docling-project/CodeFormula,1,864,0.1,128
+coding,edumunozsala/TinyLlama-1431k-python-coder,1,864,0.1,128
+coding,eggbiscuit/DeepSeek-R1-Distill-Qwen2.5-3B-Instruct-BS17K,1,864,0.1,128
+coding,facebook/cwm,1,864,0.1,128
+coding,google/codegemma-7b-it,1,864,0.1,128
+coding,google/gemma-3-27b-pt,1,864,0.1,128
+coding,google/gemma-3-4b-pt,1,864,0.1,128
+coding,h2oai/h2o-danube-1.8b-base,1,864,0.1,128
+coding,huggyllama/llama-13b,1,864,0.1,128
+coding,huggyllama/llama-7b,1,864,0.1,128
+coding,ibm-granite/granite-20b-code-base-r1.1,1,864,0.1,128
+coding,ibm-granite/granite-20b-code-instruct-r1.1,1,864,0.1,128
+coding,inclusionAI/Ling-Coder-lite-base,1,864,0.1,128
+coding,inclusionAI/Ling-mini-base-2.0,1,864,0.1,128
+coding,internlm/AlchemistCoder-DS-6.7B,1,864,0.1,128
+coding,internlm/AlchemistCoder-L-7B,1,864,0.1,128
+coding,introvoyz041/Qwen3-Esper3-Reasoning-CODER-Instruct-21B-Brainstorm20x-128k-ctx-q6-mlx-mlx-8Bit,1,864,0.1,128
+coding,kaitchup/Phi-3-mini-4k-instruct-gptq-4bit,1,864,0.1,128
+coding,llm-agents/tora-code-7b-v1.0,1,864,0.1,128
+coding,md-nishat-008/TigerLLM-1B-it,1,864,0.1,128
+coding,md-nishat-008/TigerLLM-9B-it,1,864,0.1,128
+coding,meta-llama/CodeLlama-13b-Instruct-hf,1,864,0.1,128
+coding,meta-llama/Meta-Llama-3-8B,1,864,0.1,128
+coding,microsoft/DialoGPT-small,1,864,0.1,128
+coding,microsoft/Phi-3-medium-128k-instruct,1,864,0.1,128
+coding,microsoft/Phi-3-medium-4k-instruct,1,864,0.1,128
+coding,microsoft/Phi-4-mini-reasoning,1,864,0.1,128
+coding,microsoft/Phi-4-multimodal-instruct,1,864,0.1,128
+coding,mistralai/Codestral-22B-v0.1,1,864,0.1,128
+coding,mistralai/Ministral-3-3B-Base-2512,1,864,0.1,128
+coding,mistralai/Ministral-3-8B-Base-2512,1,864,0.1,128
+coding,mistralai/Mistral-Nemo-Base-2407,1,864,0.1,128
+coding,mistralai/Mixtral-8x7B-v0.1,1,864,0.1,128
+coding,moonshotai/Kimi-K2-Instruct-0905,1,864,0.1,128
+coding,mradermacher/Almost-Human-X3-32bit-1460-6B-GGUF,1,864,0.1,128
+coding,mradermacher/Gemma-3-Darkest-Horror-PIT-OF-DAMNATION-4B-it-i1-GGUF,1,864,0.1,128
+coding,mradermacher/LFM2-Deep-Horror-4B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/LFM2-Wee-Bit-Scary-4B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Mistral-2x24B-MOE-Magistral-2506-Devstral-2507-1.1-Coder-Reasoning-Ultimate-44B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen2.5-3X7B-CoderInstruct-OlympicCoder-MS-Next-Coder-25B-v1-128k-ctx-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen2.5-6x7B-Six-Pack-Coder-Instruct-42B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen2.5-8x7B-Vee-Eight-Coder-Instruct-53B-128k-ctx-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-16B-QiMing-V1.0-Total-Recall-Light-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-2x6B-TNG-Deckard-Alpha-III-12B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-8B-DND-Almost-Human-C-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Almost-Human-6B-III-240-OMEGA2-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Almost-Human-6B-III-Final-OMEGA2-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Almost-Human-X4-1640-6B-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-DND-Jan-v1-256k-ctx-Brainstorm40x-8B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-III-150-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-III-75-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Deckard-Large-Almost-Human-6B-III-Final-OMEGA-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Deckard-Large-Heavy-6B-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Esper3-Reasoning-Instruct-6B-Brainstorm20x-Enhanced-E32-192k-ctx-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Esper3-Reasoning-Instruct-6B-Brainstorm20x-Enhanced-E32-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Instruct-F16-6B-Brainstorm20x-128k-ctx-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Instruct-F16-6B-Brainstorm20x-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Jan-DEMA-20x-6B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-MOE-2x4B-8B-Jan-Nano-Instruct-II-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-MOE-2x6B-ST-The-Next-Generation-II-FreakStorm-12B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-MOE-2x8B-TNG-Deckard-Beta-16B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-MOE-4x0.6B-2.4B-Writing-Thunder-V1.1-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-MOE-4x4B-16B-Jan-Polaris-Instruct-Power-House-V1.1-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Polaris-Preview-128k-6B-Brainstorm20x-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-RA-TNG-1220-6B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-RA-TNG-1500-6B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-SG1-10S-III-INSTRUCT-Float32-256k-ctx-6B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-SG1-256k-ctx-6B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-ST-Deep-Space-Nine-v1-256k-ctx-6B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-ST-TNG-DS9-Voyager-Unhinged-6B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-ST-TNG-DS9-Voyager-Unhinged2-6B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-ST-The-Next-Generation-32B-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-ST-The-Next-Generation-42B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-ST-The-Next-Generation-II-FreakStorm3-Unhinged-6B-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Shining-Lucy-CODER-2.4B-e32-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Shining-Lucy-CODER-2.4B-e32-mix2-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Shining-Lucy-CODER-3.4B-Brainstorm20x-e32-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-TND-Double-Deckard-A-C-11B-220-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Yoyo-V4-42B-A3B-Thinking-TOTAL-RECALL-PKDick-V-i1-GGUF,1,864,0.1,128
+coding,mradermacher/Qwen3-Yoyo-V4-42B-A3B-Thinking-TOTAL-RECALL-ST-TNG-IV-GGUF,1,864,0.1,128
+coding,mradermacher/zen4-coder-pro-i1-GGUF,1,864,0.1,128
+coding,nextai-team/Moe-2x7b-QA-Code,1,864,0.1,128
+coding,nightmedia/Qwen3-ST-Deep-Space-Nine-v2-256k-ctx-6B-qx86-hi-mlx,1,864,0.1,128
+coding,refactai/Refact-1_6B-fim,1,864,0.1,128
+coding,semcoder/semcoder_1030,1,864,0.1,128
+coding,stabilityai/stablecode-completion-alpha-3b,1,864,0.1,128
+coding,zai-org/GLM-4.7-Flash,1,864,0.1,128
+coding,zai-org/chatglm2-6b,1,864,0.1,128
+coding,zjunlp/knowlm-13b-base-v1.0,1,864,0.1,128
+construction for security,Qwen/Qwen2.5-3B,6,15,40.0,1
+construction for security,Qwen/Qwen2.5-7B,3,15,20.0,2
+construction for security,Qwen/Qwen3-1.7B-Base,1,15,6.7,3
+construction for security,Qwen/Qwen3-8B-Base,1,15,6.7,3
+construction for security,deepseek-ai/deepseek-coder-1.3b-base,1,15,6.7,3
+construction for security,google-bert/bert-base-uncased,1,15,6.7,3
+construction for security,meta-llama/Llama-3.1-8B,1,15,6.7,3
+construction for security,openai-community/gpt2,1,15,6.7,3
+cybersecurity,Qwen/Qwen2.5-7B,4,30,13.3,1
+cybersecurity,meta-llama/Llama-3.1-8B,4,30,13.3,1
+cybersecurity,WhiteRabbitNeo/WhiteRabbitNeo-13B-v1,3,30,10.0,3
+cybersecurity,meta-llama/Meta-Llama-3-8B,2,30,6.7,4
+cybersecurity,mistral-community/Mistral-7B-v0.2,2,30,6.7,4
+cybersecurity,FacebookAI/roberta-base,1,30,3.3,6
+cybersecurity,WhiteRabbitNeo/Llama-3-WhiteRabbitNeo-8B-v2.0,1,30,3.3,6
+cybersecurity,WhiteRabbitNeo/WhiteRabbitNeo-33B-v1,1,30,3.3,6
+cybersecurity,WhiteRabbitNeo/WhiteRabbitNeo-33B-v1.5,1,30,3.3,6
+cybersecurity,answerdotai/ModernBERT-base,1,30,3.3,6
+cybersecurity,axolotl-ai-co/llama-3-8b-chatml,1,30,3.3,6
+cybersecurity,codellama/CodeLlama-13b-Instruct-hf,1,30,3.3,6
+cybersecurity,facebook/opt-2.7b,1,30,3.3,6
+cybersecurity,google/codegemma-7b-it,1,30,3.3,6
+cybersecurity,gradientai/Meta-Llama-3-8B-bf16,1,30,3.3,6
+cybersecurity,meta-llama/Llama-2-7b,1,30,3.3,6
+cybersecurity,meta-llama/Llama-3.2-1B,1,30,3.3,6
+cybersecurity,meta-llama/Meta-Llama-3-8B-Instruct,1,30,3.3,6
+cybersecurity,microsoft/Phi-3.5-vision-instruct,1,30,3.3,6
+cybersecurity,microsoft/phi-1_5,1,30,3.3,6
+data analysis,Qwen/Qwen2.5-14B,20,113,17.7,1
+data analysis,Qwen/Qwen2.5-7B,8,113,7.1,2
+data analysis,EssentialAI/rnj-1,5,113,4.4,3
+data analysis,meta-llama/Llama-3.1-8B,5,113,4.4,3
+data analysis,BSC-LT/salamandra-2b,4,113,3.5,5
+data analysis,BSC-LT/salamandra-7b,3,113,2.7,6
+data analysis,Qwen/Qwen2.5-3B,3,113,2.7,6
+data analysis,codellama/CodeLlama-7b-Instruct-hf,3,113,2.7,6
+data analysis,pipizhao/Pandalyst-7B-V1.1,3,113,2.7,6
+data analysis,pipizhao/Pandalyst_13B_V1.0,3,113,2.7,6
+data analysis,01-ai/Yi-Coder-9B,2,113,1.8,11
+data analysis,Qwen/Qwen2-72B,2,113,1.8,11
+data analysis,Qwen/Qwen2.5-0.5B,2,113,1.8,11
+data analysis,Qwen/Qwen2.5-1.5B,2,113,1.8,11
+data analysis,Qwen/Qwen2.5-32B,2,113,1.8,11
+data analysis,Qwen/Qwen2.5-72B,2,113,1.8,11
+data analysis,TIGER-Lab/MAmmoTH-7B-Mistral,2,113,1.8,11
+data analysis,andrijdavid/Marcoroni-7B-v3-GGUF,2,113,1.8,11
+data analysis,fblgit/UNA-TheBeagle-7b-v1,2,113,1.8,11
+data analysis,fblgit/UNA-dolphin-2.6-mistral-7b-dpo-laser,2,113,1.8,11
+data analysis,fblgit/una-cybertron-7b-v2-bf16,2,113,1.8,11
+data analysis,internlm/internlm2-base-20b,2,113,1.8,11
+data analysis,internlm/internlm2-base-7b,2,113,1.8,11
+data analysis,meta-llama/CodeLlama-7b-hf,2,113,1.8,11
+data analysis,meta-llama/Llama-3.1-70B,2,113,1.8,11
+data analysis,meta-llama/Llama-3.2-3B-Instruct,2,113,1.8,11
+data analysis,meta-llama/Meta-Llama-3-8B-Instruct,2,113,1.8,11
+data analysis,microsoft/Phi-3-mini-4k-instruct,2,113,1.8,11
+data analysis,mistral-community/Mistral-7B-v0.2,2,113,1.8,11
+data analysis,mistralai/Mistral-7B-v0.1,2,113,1.8,11
+data analysis,openchat/openchat_3.5,2,113,1.8,11
+data analysis,prem-research/prem-1B-SQL,2,113,1.8,11
+data analysis,EpistemeAI/Fireball-Meta-Llama-3.1-8B-Instruct-Agent-0.003-128K,1,113,0.9,33
+data analysis,NousResearch/Meta-Llama-3-8B,1,113,0.9,33
+data analysis,Qwen/Qwen3-4B-Base,1,113,0.9,33
+data analysis,Qwen/Qwen3-4B-Instruct-2507,1,113,0.9,33
+data analysis,Qwen/Qwen3-4B-Thinking-2507,1,113,0.9,33
+data analysis,Qwen/Qwen3-8B-Base,1,113,0.9,33
+data analysis,Qwen/Qwen3.5-0.8B-Base,1,113,0.9,33
+data analysis,Salesforce/codegen-350M-nl,1,113,0.9,33
+data analysis,TroyDoesAI/Mermaid-Llama-3-5B-Pruned,1,113,0.9,33
+data analysis,TroyDoesAI/Mermaid-Llama-3-8B,1,113,0.9,33
+data analysis,aifeifei798/DarkIdol-Llama-3.1-8B-Instruct-1.2-Uncensored,1,113,0.9,33
+data analysis,answerdotai/ModernBERT-base,1,113,0.9,33
+data analysis,baidu/ERNIE-4.5-0.3B-Paddle,1,113,0.9,33
+data analysis,bigcode/starcoder2-3b,1,113,0.9,33
+data analysis,codellama/CodeLlama-13b-hf,1,113,0.9,33
+data analysis,google/gemma-3n-E4B,1,113,0.9,33
+data analysis,internlm/internlm2-chat-7b,1,113,0.9,33
+data analysis,meta-llama/Meta-Llama-3-70B,1,113,0.9,33
+data analysis,meta-llama/Meta-Llama-3-8B,1,113,0.9,33
+data analysis,microsoft/MiniLM-L12-H384-uncased,1,113,0.9,33
+data analysis,microsoft/phi-1,1,113,0.9,33
+data analysis,nvidia/NVIDIA-Nemotron-Nano-12B-v2-Base,1,113,0.9,33
+data analysis,openai/gpt-oss-120b,1,113,0.9,33
+data analysis,prince-canuma/Llama-3-6B-v0,1,113,0.9,33
+data analysis,sapienzanlp/Minerva-7B-base-v1.0,1,113,0.9,33
+data analysis,sentence-transformers/all-distilroberta-v1,1,113,0.9,33
+data analysis,tiiuae/Falcon3-7B-Base,1,113,0.9,33
+debugging,Qwen/Qwen2.5-7B,2,19,10.5,1
+debugging,TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T,2,19,10.5,1
+debugging,deepseek-ai/deepseek-llm-7b-base,2,19,10.5,1
+debugging,meta-llama/Llama-3.2-3B,2,19,10.5,1
+debugging,mistral-community/Mistral-7B-v0.2,2,19,10.5,1
+debugging,LLM4Binary/llm4decompile-6.7b-v1.5,1,19,5.3,6
+debugging,QuixiAI/TinyDolphin-2.8.1-1.1b,1,19,5.3,6
+debugging,Qwen/Qwen2.5-0.5B,1,19,5.3,6
+debugging,Qwen/Qwen3-4B-Base,1,19,5.3,6
+debugging,Qwen/Qwen3-4B-Instruct-2507,1,19,5.3,6
+debugging,Qwen/Qwen3-4B-Thinking-2507,1,19,5.3,6
+debugging,Qwen/Qwen3.5-35B-A3B-Base,1,19,5.3,6
+debugging,deepseek-ai/deepseek-coder-33b-base,1,19,5.3,6
+debugging,dphn/dolphin-2.6-mistral-7b-dpo-laser,1,19,5.3,6
+debugging,fblgit/UNA-TheBeagle-7b-v1,1,19,5.3,6
+debugging,google-bert/bert-base-uncased,1,19,5.3,6
+debugging,google/gemma-7b,1,19,5.3,6
+debugging,meta-llama/CodeLlama-7b-Instruct-hf,1,19,5.3,6
+debugging,meta-llama/Llama-3.1-8B,1,19,5.3,6
+debugging,microsoft/mpnet-base,1,19,5.3,6
+debugging,mistralai/Mistral-7B-v0.1,1,19,5.3,6
+debugging,vihangd/DopeyTinyLlama-1.1B-v1,1,19,5.3,6
+defect detection,FacebookAI/roberta-base,3,14,21.4,1
+defect detection,HuggingFaceM4/siglip-so400m-14-980-flash-attn2-navit,1,14,7.1,2
+defect detection,Qwen/Qwen2.5-VL-7B-Instruct,1,14,7.1,2
+defect detection,Salesforce/codet5-base,1,14,7.1,2
+defect detection,Ultralytics/YOLO11,1,14,7.1,2
+defect detection,WisdomShell/CodeShell-7B,1,14,7.1,2
+defect detection,amaye15/autoencoder,1,14,7.1,2
+defect detection,bigcode/starcoderbase,1,14,7.1,2
+defect detection,google/efficientnet-b0,1,14,7.1,2
+defect detection,google/gemma-7b,1,14,7.1,2
+defect detection,meta-llama/Llama-3.1-8B,1,14,7.1,2
+defect detection,mrm8488/codebert2codebert-finetuned-code-defect-detection,1,14,7.1,2
+defect detection,ultralyticsplus/yolov8s,1,14,7.1,2
+design pattern,01-ai/Yi-Coder-9B,2,18,11.1,1
+design pattern,Qwen/Qwen2.5-14B,2,18,11.1,1
+design pattern,Qwen/Qwen2.5-32B,2,18,11.1,1
+design pattern,Qwen/Qwen3-4B-Base,2,18,11.1,1
+design pattern,FacebookAI/roberta-base,1,18,5.6,5
+design pattern,Qwen/Qwen2.5-1.5B,1,18,5.6,5
+design pattern,Qwen/Qwen2.5-3B,1,18,5.6,5
+design pattern,Qwen/Qwen2.5-7B,1,18,5.6,5
+design pattern,Qwen/Qwen3-0.6B-Base,1,18,5.6,5
+design pattern,Qwen/Qwen3-8B-Base,1,18,5.6,5
+design pattern,ServiceNow-AI/Apriel-1.5-15b-Thinker,1,18,5.6,5
+design pattern,meta-llama/Meta-Llama-3-8B-Instruct,1,18,5.6,5
+design pattern,microsoft/Phi-3-mini-4k-instruct,1,18,5.6,5
+design pattern,mradermacher/Qwen3-32B-VL-GLM-4.7-Flash-HI16-Heretic-Uncensored-Thinking-GGUF,1,18,5.6,5
+design pattern,mradermacher/Qwen3-32B-VL-Instruct-Polaris-HI16-Heretic-Uncensored-i1-GGUF,1,18,5.6,5
+information security,Qwen/Qwen2.5-3B,5,33,15.2,1
+information security,meta-llama/Llama-3.1-8B,5,33,15.2,1
+information security,Qwen/Qwen2.5-7B,4,33,12.1,3
+information security,Qwen/Qwen3-0.6B-Base,3,33,9.1,4
+information security,google-bert/bert-base-uncased,2,33,6.1,5
+information security,meta-llama/Llama-3.2-3B-Instruct,2,33,6.1,5
+information security,FacebookAI/roberta-base,1,33,3.0,7
+information security,Qwen/Qwen2.5-0.5B,1,33,3.0,7
+information security,Qwen/Qwen3.5-27B,1,33,3.0,7
+information security,allenai/OLMo-7B,1,33,3.0,7
+information security,codellama/CodeLlama-7b-hf,1,33,3.0,7
+information security,google/gemma-2-2b,1,33,3.0,7
+information security,google/gemma-3-1b-pt,1,33,3.0,7
+information security,meta-llama/Llama-3.1-70B,1,33,3.0,7
+information security,microsoft/Phi-3-mini-4k-instruct,1,33,3.0,7
+information security,mistral-community/Mistral-7B-v0.2,1,33,3.0,7
+information security,mistralai/Ministral-3-3B-Base-2512,1,33,3.0,7
+information security,unsloth/Mistral-Nemo-Instruct-2407-bnb-4bit,1,33,3.0,7
+logging,google-bert/bert-base-uncased,4,42,9.5,1
+logging,Qwen/Qwen2.5-3B,3,42,7.1,2
+logging,mistral-community/Mistral-7B-v0.2,3,42,7.1,2
+logging,FacebookAI/roberta-base,2,42,4.8,4
+logging,Qwen/Qwen3-0.6B-Base,2,42,4.8,4
+logging,TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T,2,42,4.8,4
+logging,answerdotai/ModernBERT-base,2,42,4.8,4
+logging,01-ai/Yi-Coder-9B,1,42,2.4,8
+logging,DIvest1ng/LogBert,1,42,2.4,8
+logging,EleutherAI/pythia-14m,1,42,2.4,8
+logging,EleutherAI/pythia-70m,1,42,2.4,8
+logging,EssentialAI/rnj-1,1,42,2.4,8
+logging,HuggingFaceTB/SmolLM2-360M,1,42,2.4,8
+logging,HuggingFaceTB/SmolLM3-3B-Base,1,42,2.4,8
+logging,NousResearch/Llama-2-7b-chat-hf,1,42,2.4,8
+logging,QuixiAI/TinyDolphin-2.8.1-1.1b,1,42,2.4,8
+logging,Qwen/Qwen2.5-0.5B,1,42,2.4,8
+logging,Qwen/Qwen2.5-32B,1,42,2.4,8
+logging,Qwen/Qwen3-30B-A3B-Base,1,42,2.4,8
+logging,Qwen/Qwen3-8B-Base,1,42,2.4,8
+logging,Qwen/Qwen3-Coder-480B-A35B-Instruct,1,42,2.4,8
+logging,Tongyi-MAI/Z-Image,1,42,2.4,8
+logging,albert/albert-base-v2,1,42,2.4,8
+logging,codellama/CodeLlama-7b-hf,1,42,2.4,8
+logging,dphn/dolphin-2.6-mistral-7b-dpo-laser,1,42,2.4,8
+logging,facebook/bart-base,1,42,2.4,8
+logging,fblgit/UNA-TheBeagle-7b-v1,1,42,2.4,8
+logging,google-bert/bert-base-cased,1,42,2.4,8
+logging,google-t5/t5-small,1,42,2.4,8
+logging,google/gemma-2b-it,1,42,2.4,8
+logging,meta-llama/Llama-3.2-3B-Instruct,1,42,2.4,8
+logging,meta-llama/Meta-Llama-3-8B,1,42,2.4,8
+logging,microsoft/mpnet-base,1,42,2.4,8
+logging,mistralai/Mistral-7B-v0.1,1,42,2.4,8
+logging,openai-community/gpt2,1,42,2.4,8
+logging,vihangd/DopeyTinyLlama-1.1B-v1,1,42,2.4,8
+logging,yulan-team/YuLan-Mini,1,42,2.4,8
+program repair,bigcode/starcoder,2,12,16.7,1
+program repair,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,2,12,16.7,1
+program repair,Qwen/Qwen2.5-1.5B,1,12,8.3,3
+program repair,Salesforce/codet5-small,1,12,8.3,3
+program repair,Salesforce/codet5p-110m-embedding,1,12,8.3,3
+program repair,codellama/CodeLlama-13b-Instruct-hf,1,12,8.3,3
+program repair,codellama/CodeLlama-70b-hf,1,12,8.3,3
+program repair,codellama/CodeLlama-7b-Instruct-hf,1,12,8.3,3
+program repair,meta-llama/CodeLlama-7b-Instruct-hf,1,12,8.3,3
+program repair,tiiuae/Falcon3-3B-Instruct,1,12,8.3,3
+program synthesis,Salesforce/codegen-350M-nl,10,56,17.9,1
+program synthesis,prashrex/codegen2,8,56,14.3,2
+program synthesis,Salesforce/codegen-16B-nl,7,56,12.5,3
+program synthesis,bigscience/bloom,7,56,12.5,3
+program synthesis,Salesforce/codegen-2B-nl,5,56,8.9,5
+program synthesis,Salesforce/codegen-6B-nl,4,56,7.1,6
+program synthesis,Salesforce/codegen2-1B_P,2,56,3.6,7
+program synthesis,nvidia/Nemotron-4-340B-Base,2,56,3.6,7
+program synthesis,openai/gpt-oss-120b,2,56,3.6,7
+program synthesis,EleutherAI/gpt-neo-125m,1,56,1.8,10
+program synthesis,Qwen/Qwen3-0.6B-Base,1,56,1.8,10
+program synthesis,Salesforce/codegen2-16B_P,1,56,1.8,10
+program synthesis,Salesforce/codegen2-7B_P,1,56,1.8,10
+program synthesis,bigscience/bloomz-3b,1,56,1.8,10
+program synthesis,bigscience/bloomz-7b1-mt,1,56,1.8,10
+program synthesis,deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct,1,56,1.8,10
+program synthesis,google-t5/t5-base,1,56,1.8,10
+program synthesis,google-t5/t5-small,1,56,1.8,10
+rapid prototyping,openai/gpt-oss-120b,3,14,21.4,1
+rapid prototyping,Qwen/Qwen2.5-7B,2,14,14.3,2
+rapid prototyping,Qwen/Qwen3-4B-Base,2,14,14.3,2
+rapid prototyping,Qwen/Qwen3-8B-Base,2,14,14.3,2
+rapid prototyping,FacebookAI/roberta-base,1,14,7.1,5
+rapid prototyping,Salesforce/codegen-350M-nl,1,14,7.1,5
+rapid prototyping,bigscience/bloom,1,14,7.1,5
+rapid prototyping,facebook/bart-large,1,14,7.1,5
+rapid prototyping,google/gemma-7b,1,14,7.1,5
+rapid prototyping,google/t5-v1_1-large,1,14,7.1,5
+rapid prototyping,mistral-community/Mistral-7B-v0.2,1,14,7.1,5
+rapid prototyping,mistralai/Mistral-7B-v0.1,1,14,7.1,5
+rapid prototyping,openai-community/gpt2,1,14,7.1,5
+sentiment analysis,google-bert/bert-base-uncased,6,28,21.4,1
+sentiment analysis,Qwen/Qwen2.5-3B,2,28,7.1,2
+sentiment analysis,VietAI/vit5-base,2,28,7.1,2
+sentiment analysis,01-ai/Yi-Coder-9B,1,28,3.6,4
+sentiment analysis,BAAI/bge-m3,1,28,3.6,4
+sentiment analysis,FacebookAI/roberta-base,1,28,3.6,4
+sentiment analysis,FacebookAI/roberta-large,1,28,3.6,4
+sentiment analysis,Qwen/Qwen2.5-1.5B,1,28,3.6,4
+sentiment analysis,answerdotai/ModernBERT-base,1,28,3.6,4
+sentiment analysis,answerdotai/ModernBERT-large,1,28,3.6,4
+sentiment analysis,flax-community/indonesian-roberta-base,1,28,3.6,4
+sentiment analysis,google-bert/bert-base-cased,1,28,3.6,4
+sentiment analysis,google-bert/bert-large-uncased,1,28,3.6,4
+sentiment analysis,indobenchmark/indobert-lite-base-p2,1,28,3.6,4
+sentiment analysis,meta-llama/Llama-3.1-8B,1,28,3.6,4
+sentiment analysis,meta-llama/Meta-Llama-3-8B,1,28,3.6,4
+sentiment analysis,microsoft/mpnet-base,1,28,3.6,4
+sentiment analysis,mradermacher/Viet-Sailor-4B-Instruct-GGUF,1,28,3.6,4
+sentiment analysis,openai-community/gpt2,1,28,3.6,4
+sentiment analysis,sentence-transformers/bert-base-nli-mean-tokens,1,28,3.6,4
+sentiment analysis,xlnet/xlnet-base-cased,1,28,3.6,4
+static analysis,Qwen/Qwen2.5-7B,5,22,22.7,1
+static analysis,Qwen/Qwen2.5-3B,4,22,18.2,2
+static analysis,FacebookAI/roberta-base,3,22,13.6,3
+static analysis,Qwen/Qwen2.5-0.5B,1,22,4.5,4
+static analysis,Qwen/Qwen2.5-14B,1,22,4.5,4
+static analysis,codellama/CodeLlama-34b-Python-hf,1,22,4.5,4
+static analysis,codellama/CodeLlama-7b-Instruct-hf,1,22,4.5,4
+static analysis,google/gemma-3-1b-pt,1,22,4.5,4
+static analysis,google/gemma-3-4b-pt,1,22,4.5,4
+static analysis,intfloat/e5-large-v2,1,22,4.5,4
+static analysis,meta-llama/Llama-3.1-8B,1,22,4.5,4
+static analysis,meta-llama/Llama-3.2-3B,1,22,4.5,4
+static analysis,openai/gpt-oss-120b,1,22,4.5,4
+system design,deepseek-ai/deepseek-coder-6.7b-base,3,19,15.8,1
+system design,01-ai/Yi-Coder-9B,2,19,10.5,2
+system design,Qwen/Qwen2.5-1.5B,2,19,10.5,2
+system design,mistralai/Mistral-7B-v0.1,2,19,10.5,2
+system design,MiniMaxAI/MiniMax-M2.5,1,19,5.3,5
+system design,Qwen/Qwen2.5-14B,1,19,5.3,5
+system design,Qwen/Qwen2.5-7B,1,19,5.3,5
+system design,Qwen/Qwen3-0.6B-Base,1,19,5.3,5
+system design,Qwen/Qwen3-8B-Base,1,19,5.3,5
+system design,Qwen/Qwen3-Coder-30B-A3B-Instruct,1,19,5.3,5
+system design,Salesforce/codet5-base,1,19,5.3,5
+system design,bigcode/starcoder2-3b,1,19,5.3,5
+system design,deepseek-ai/DeepSeek-V3.2-Exp-Base,1,19,5.3,5
+system design,meta-llama/Llama-2-7b,1,19,5.3,5
+test generation,Salesforce/codet5p-110m-embedding,2,10,20.0,1
+test generation,meta-llama/CodeLlama-13b-hf,2,10,20.0,1
+test generation,Qwen/Qwen2.5-14B,1,10,10.0,3
+test generation,Qwen/Qwen2.5-32B,1,10,10.0,3
+test generation,codellama/CodeLlama-7b-hf,1,10,10.0,3
+test generation,meta-llama/Llama-3.1-8B,1,10,10.0,3
+test generation,openai/gpt-oss-120b,1,10,10.0,3
+test generation,optimum-intel-internal-testing/tiny-random-GPTBigCodeModel,1,10,10.0,3
+verification,meta-llama/Llama-3.1-8B,6,34,17.6,1
+verification,Qwen/Qwen2.5-3B,4,34,11.8,2
+verification,Qwen/Qwen3-8B-Base,2,34,5.9,3
+verification,Sao10K/L3-8B-Stheno-v3.2,2,34,5.9,3
+verification,openai/gpt-oss-120b,2,34,5.9,3
+verification,BAAI/bge-base-en-v1.5,1,34,2.9,6
+verification,Qwen/Qwen2.5-1.5B,1,34,2.9,6
+verification,Qwen/Qwen2.5-14B,1,34,2.9,6
+verification,Qwen/Qwen2.5-32B,1,34,2.9,6
+verification,Qwen/Qwen2.5-7B,1,34,2.9,6
+verification,Qwen/Qwen3-VL-235B-A22B-Thinking,1,34,2.9,6
+verification,Qwen/Qwen3.5-0.8B-Base,1,34,2.9,6
+verification,Qwen/Qwen3.5-397B-A17B,1,34,2.9,6
+verification,Yhhhhhhhhh/deepseeker-coder-6.7b-base-yh,1,34,2.9,6
+verification,answerdotai/ModernBERT-base,1,34,2.9,6
+verification,codellama/CodeLlama-7b-hf,1,34,2.9,6
+verification,google-t5/t5-large,1,34,2.9,6
+verification,google/codegemma-7b-it,1,34,2.9,6
+verification,ibm-granite/granite-20b-code-base-8k,1,34,2.9,6
+verification,ibm-granite/granite-3.0-8b-base,1,34,2.9,6
+verification,intfloat/multilingual-e5-base,1,34,2.9,6
+verification,meta-llama/Llama-3.2-3B,1,34,2.9,6
+verification,mistral-community/Mistral-7B-v0.2,1,34,2.9,6
+vulnerability detection,FacebookAI/roberta-base,7,41,17.1,1
+vulnerability detection,Qwen/Qwen2.5-7B,4,41,9.8,2
+vulnerability detection,ibm-granite/granite-20b-code-base-8k,4,41,9.8,2
+vulnerability detection,meta-llama/Llama-3.1-8B,4,41,9.8,2
+vulnerability detection,Qwen/Qwen2.5-0.5B,2,41,4.9,5
+vulnerability detection,Sao10K/L3-8B-Stheno-v3.2,2,41,4.9,5
+vulnerability detection,ibm-granite/granite-3b-code-base-128k,2,41,4.9,5
+vulnerability detection,ibm-granite/granite-3b-code-base-2k,2,41,4.9,5
+vulnerability detection,NousResearch/Llama-2-7b-chat-hf,1,41,2.4,9
+vulnerability detection,Qwen/Qwen3-4B-Base,1,41,2.4,9
+vulnerability detection,Salesforce/codet5p-110m-embedding,1,41,2.4,9
+vulnerability detection,deepseek-ai/deepseek-coder-6.7b-base,1,41,2.4,9
+vulnerability detection,google/gemma-3-1b-pt,1,41,2.4,9
+vulnerability detection,google/gemma-3-4b-pt,1,41,2.4,9
+vulnerability detection,ibm-granite/granite-20b-code-base-r1.1,1,41,2.4,9
+vulnerability detection,ibm-granite/granite-8b-code-base-128k,1,41,2.4,9
+vulnerability detection,ibm-granite/granite-8b-code-base-4k,1,41,2.4,9
+vulnerability detection,microsoft/graphcodebert-base,1,41,2.4,9
+vulnerability detection,microsoft/phi-1_5,1,41,2.4,9
+vulnerability detection,mistral-community/Mistral-7B-v0.2,1,41,2.4,9
+vulnerability detection,mistralai/Ministral-8B-Instruct-2410,1,41,2.4,9
+vulnerability detection,openai-community/gpt2,1,41,2.4,9

@@ -33,8 +33,8 @@ DEFAULT_MAX_DEPTH = 30
 DEFAULT_MIN_TRAVERSE_CONFIDENCE = "medium"
 DEFAULT_OPENAI_MODEL = "gpt-4o-mini"
 DEFAULT_INPUT_FILE = r"C:\Users\laram\Desktop\analysis_final\kg_build\AllSEmodels.csv"
-DEFAULT_EDGES_OUTPUT_FILE = "found_edges.csv"
-EDGES_CSV_HEADER = ["m1.id", "m2.id", "type(r)", "r.confidence", "r.evidence"]
+DEFAULT_EDGES_OUTPUT_FILE = str(Path(__file__).resolve().with_name("lineage_results.csv"))
+EDGES_CSV_HEADER = ["model_id", "base_id", "inference_type", "confidence", "inference_source"]
 
 REL_KIND_TO_EDGE = {
     "adapter": "IS_ADAPTER_OF",
@@ -567,9 +567,10 @@ class LineageFinder:
         min_traverse_confidence: str = DEFAULT_MIN_TRAVERSE_CONFIDENCE,
         openai_api_key: Optional[str] = None,
         openai_model: str = DEFAULT_OPENAI_MODEL,
-        use_openai_inference: bool = False,
+        use_openai_inference: bool = True,
         interactive: bool = True,
         edges_output_path: str = DEFAULT_EDGES_OUTPUT_FILE,
+        write_to_neo4j: bool = True,
     ):
         self.driver = GraphDatabase.driver(neo4j_uri, auth=(neo4j_user, neo4j_password))
         self.hf_api = HfApi(token=hf_token) if hf_token else HfApi()
@@ -577,6 +578,7 @@ class LineageFinder:
         self.max_retries = max_retries
         self.min_traverse_confidence = min_traverse_confidence
         self.interactive = interactive
+        self.write_to_neo4j = write_to_neo4j
 
         self.processed_models: Set[str] = set()
         # Now tracks (child, kind, base) so we don't write the same edge twice.
@@ -602,6 +604,7 @@ class LineageFinder:
         self._edges_writer = csv.writer(self._edges_file, quoting=csv.QUOTE_ALL)
         self._edges_writer.writerow(EDGES_CSV_HEADER)
         self._edges_file.flush()
+        os.fsync(self._edges_file.fileno())
         self.edges_written: int = 0
 
     def close(self) -> None:
@@ -935,14 +938,16 @@ class LineageFinder:
         resolved base model.
         """
         edge_type = REL_KIND_TO_EDGE[candidate.kind]
+        inference_source = candidate.source        if candidate.source == "openai_inference" else candidate.source + " | " + candidate.evidence
         self._edges_writer.writerow([
             candidate.child_id,
             candidate.base_id,
-            edge_type,
+            candidate.kind,
             candidate.confidence,
-            candidate.evidence,
+            inference_source,
         ])
         self._edges_file.flush()
+        os.fsync(self._edges_file.fileno())
         self.edges_written += 1
 
     # Kept for reference / future re-enable. Not called from run_for_seeds.
@@ -1111,11 +1116,10 @@ class LineageFinder:
                     candidate.kind,
                     candidate.base_id.lower(),
                 )
-                if edge_key not in self.created_edges:
-                    self._write_lineage_edge(candidate)
-                    if candidate.confidence == "high":
-                        self._merge_lineage_edge(candidate)
-                    self.created_edges.add(edge_key)
+                self._write_lineage_edge(candidate)
+                if self.write_to_neo4j and candidate.confidence == "high":
+                    self._merge_lineage_edge(candidate)
+                self.created_edges.add(edge_key)
 
                 if depth < self.max_depth and confidence_at_least(
                     candidate.confidence, self.min_traverse_confidence
@@ -1155,8 +1159,9 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--interactive", action="store_true", default=False,
                         help="Pause before each edge to accept, skip, or override.")
     parser.add_argument("--edges-output", default=DEFAULT_EDGES_OUTPUT_FILE,
-                        help="CSV file to append found edges to (columns: "
-                             "m1.id, m2.id, type(r), r.confidence, r.evidence).")
+                        help="CSV file to append found edges to (columns: model_id, base_id, inference_type, confidence, inference_source).")
+    parser.add_argument("--csv-only", action="store_true", default=True,
+                        help="Only write CSV output and skip Neo4j relationship writes.")
     return parser.parse_args()
 
 
@@ -1186,6 +1191,7 @@ def main() -> None:
         use_openai_inference=args.use_openai_inference,
         interactive=args.interactive,
         edges_output_path=args.edges_output,
+        write_to_neo4j=not args.csv_only,
     )
     try:
         finder.run_for_seeds(seed_model_ids)

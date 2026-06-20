@@ -1,0 +1,75 @@
+\begin{table}[t]
+\centering
+\caption{Base model concentration per SE task (HHI and top ancestor coverage).}
+\label{tab:task_concentration}
+\footnotesize
+\begin{tabular}{lrrrrl}
+\toprule
+SE Task & $n$ & Bases & HHI & Top-1 (\%) & Concentration \\
+\midrule
+  quality management & 1 & 1 & 1.000 & 100.0 & Highly concentrated \\
+  preventive maintenance & 1 & 1 & 1.000 & 100.0 & Highly concentrated \\
+  corrective maintenance & 1 & 1 & 1.000 & 100.0 & Highly concentrated \\
+  coreference detection & 1 & 1 & 1.000 & 100.0 & Highly concentrated \\
+  structural design & 1 & 1 & 1.000 & 100.0 & Highly concentrated \\
+  functional requirement & 2 & 1 & 1.000 & 100.0 & Highly concentrated \\
+  requirements engineering & 1 & 1 & 1.000 & 100.0 & Highly concentrated \\
+  log parsing & 1 & 1 & 1.000 & 100.0 & Highly concentrated \\
+  security design & 1 & 1 & 1.000 & 100.0 & Highly concentrated \\
+  specification generation & 2 & 1 & 1.000 & 100.0 & Highly concentrated \\
+  code coverage prediction & 1 & 1 & 1.000 & 100.0 & Highly concentrated \\
+  code clone detection & 1 & 1 & 1.000 & 100.0 & Highly concentrated \\
+  bug prediction & 1 & 1 & 1.000 & 100.0 & Highly concentrated \\
+  bug localization & 1 & 1 & 1.000 & 100.0 & Highly concentrated \\
+  requirements analysis & 3 & 2 & 0.556 & 66.7 & Highly concentrated \\
+  use cases generation & 2 & 2 & 0.500 & 50.0 & Highly concentrated \\
+  gui testing & 2 & 2 & 0.500 & 50.0 & Highly concentrated \\
+  software security & 2 & 2 & 0.500 & 50.0 & Highly concentrated \\
+  decompilation & 2 & 2 & 0.500 & 50.0 & Highly concentrated \\
+  requirements classification & 4 & 2 & 0.500 & 50.0 & Highly concentrated \\
+  code comment generation & 4 & 3 & 0.375 & 50.0 & Highly concentrated \\
+  api recommendation & 5 & 3 & 0.360 & 40.0 & Highly concentrated \\
+  requirements specification & 3 & 3 & 0.333 & 33.3 & Highly concentrated \\
+  system requirement & 3 & 3 & 0.333 & 33.3 & Highly concentrated \\
+  software architecture & 3 & 3 & 0.333 & 33.3 & Highly concentrated \\
+  testing automation & 3 & 3 & 0.333 & 33.3 & Highly concentrated \\
+  type inference & 3 & 3 & 0.333 & 33.3 & Highly concentrated \\
+  software quality & 3 & 3 & 0.333 & 33.3 & Highly concentrated \\
+  quality assurance & 10 & 6 & 0.300 & 50.0 & Highly concentrated \\
+  instruction generation & 5 & 4 & 0.280 & 40.0 & Highly concentrated \\
+  software design & 4 & 4 & 0.250 & 25.0 & Highly concentrated \\
+  construction for security & 15 & 8 & 0.227 & 40.0 & Moderately concentrated \\
+  security testing & 7 & 5 & 0.225 & 28.6 & Moderately concentrated \\
+  software testing & 5 & 5 & 0.225 & 40.0 & Moderately concentrated \\
+  software maintenance & 6 & 5 & 0.222 & 33.3 & Moderately concentrated \\
+  software requirement & 6 & 5 & 0.222 & 33.3 & Moderately concentrated \\
+  code representation & 10 & 6 & 0.220 & 30.0 & Moderately concentrated \\
+  program repair & 5 & 5 & 0.200 & 20.0 & Moderately concentrated \\
+  architectural design & 2 & 5 & 0.200 & 50.0 & Moderately concentrated \\
+  test generation & 8 & 7 & 0.160 & 25.0 & Moderately concentrated \\
+  code summarization & 24 & 13 & 0.135 & 25.0 & Unconcentrated \\
+  static analysis & 21 & 13 & 0.125 & 23.8 & Unconcentrated \\
+  defect detection & 14 & 12 & 0.102 & 21.4 & Unconcentrated \\
+  system design & 18 & 12 & 0.099 & 16.7 & Unconcentrated \\
+  information security & 33 & 19 & 0.096 & 21.2 & Unconcentrated \\
+  program synthesis & 41 & 22 & 0.096 & 24.4 & Unconcentrated \\
+  code editing & 35 & 17 & 0.086 & 17.1 & Unconcentrated \\
+  rapid prototyping & 14 & 14 & 0.080 & 14.3 & Unconcentrated \\
+  cybersecurity & 28 & 18 & 0.079 & 14.3 & Unconcentrated \\
+  design pattern & 18 & 15 & 0.075 & 11.1 & Unconcentrated \\
+  vulnerability detection & 35 & 20 & 0.068 & 11.4 & Unconcentrated \\
+  code translation & 35 & 21 & 0.066 & 11.4 & Unconcentrated \\
+  sentiment analysis & 26 & 20 & 0.065 & 15.4 & Unconcentrated \\
+  code search & 51 & 27 & 0.059 & 13.7 & Unconcentrated \\
+  code understanding & 60 & 32 & 0.057 & 13.3 & Unconcentrated \\
+  verification & 36 & 27 & 0.054 & 13.9 & Unconcentrated \\
+  debugging & 16 & 22 & 0.050 & 12.5 & Unconcentrated \\
+  data analysis & 110 & 66 & 0.044 & 18.2 & Unconcentrated \\
+  code review & 55 & 37 & 0.041 & 10.9 & Unconcentrated \\
+  logging & 39 & 34 & 0.034 & 7.7 & Unconcentrated \\
+  code completion & 378 & 237 & 0.015 & 7.7 & Unconcentrated \\
+  coding & 880 & 254 & 0.013 & 5.3 & Unconcentrated \\
+  code generation & 1886 & 546 & 0.012 & 4.2 & Unconcentrated \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,49 @@
+task,strategy,residual,direction,observed
+code search,Adapter,9.62,over-represented,22
+code review,Adapter,8.49,over-represented,20
+construction for security,Adapter,6.76,over-represented,7
+code completion,Quantized,5.96,over-represented,213
+verification,Adapter,5.52,over-represented,11
+information security,Adapter,5.34,over-represented,9
+static analysis,Adapter,4.36,over-represented,6
+coding,Adapter,-4.26,under-represented,26
+code editing,Quantized,4.14,over-represented,24
+code summarization,Quantized,-3.78,under-represented,2
+code search,Quantized,-3.76,under-represented,8
+code translation,Original,3.67,over-represented,33
+debugging,Merge,3.66,over-represented,3
+system design,Original,3.55,over-represented,18
+program repair,Fine-tuned,3.47,over-represented,12
+sentiment analysis,Quantized,-3.34,under-represented,3
+code review,Quantized,-3.32,under-represented,10
+code generation,Adapter,-3.25,under-represented,97
+debugging,Adapter,3.23,over-represented,5
+code representation,Original,3.16,over-represented,10
+coding,Quantized,3.1,over-represented,364
+design pattern,Fine-tuned,2.97,over-represented,14
+rapid prototyping,Adapter,2.9,over-represented,3
+quality assurance,Fine-tuned,2.81,over-represented,9
+code understanding,Original,2.79,over-represented,38
+logging,Quantized,-2.77,under-represented,7
+Other Tasks (software quality assurance),Adapter,2.74,over-represented,6
+logging,Adapter,2.7,over-represented,7
+code summarization,Fine-tuned,2.7,over-represented,28
+code completion,Fine-tuned,-2.63,under-represented,184
+Other Tasks (software quality assurance),Quantized,-2.62,under-represented,5
+debugging,Fine-tuned,-2.43,under-represented,5
+program repair,Quantized,-2.41,under-represented,0
+Other Tasks (software maintenance),Quantized,-2.39,under-represented,1
+system design,Fine-tuned,-2.33,under-represented,8
+Other Tasks (software quality assurance),Original,2.31,over-represented,17
+Other Tasks (software implementation),Quantized,-2.3,under-represented,1
+code generation,Merge,2.29,over-represented,55
+data analysis,Merge,2.26,over-represented,6
+code completion,Original,-2.21,under-represented,105
+verification,Quantized,-2.21,under-represented,8
+sentiment analysis,Original,2.2,over-represented,17
+quality assurance,Quantized,-2.14,under-represented,0
+instruction generation,Original,2.13,over-represented,6
+rapid prototyping,Original,-2.1,under-represented,0
+code editing,Fine-tuned,-2.09,under-represented,10
+coding,Original,-2.04,under-represented,237
+software requirement,Quantized,-2.04,under-represented,0

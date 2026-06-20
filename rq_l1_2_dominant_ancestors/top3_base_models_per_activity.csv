@@ -1,0 +1,16 @@
+se_activity,rank,base_model,n_derived_models,share_pct
+requirements engineering,1,google/gemma-7b,3,15.0
+requirements engineering,2,google-bert/bert-base-multilingual-cased,2,10.0
+requirements engineering,3,meta-llama/Llama-3.1-8B,2,10.0
+software design,1,Qwen/Qwen3-4B-Base,4,8.0
+software design,2,Qwen/Qwen2.5-7B,4,8.0
+software design,3,Qwen/Qwen3-8B-Base,3,6.0
+software implementation,1,Qwen/Qwen2.5-7B,110,3.9
+software implementation,2,meta-llama/Llama-3.1-8B,106,3.8
+software implementation,3,mistralai/Mistral-7B-v0.1,100,3.6
+software maintenance,1,google-bert/bert-base-uncased,12,7.6
+software maintenance,2,Qwen/Qwen2.5-7B,10,6.3
+software maintenance,3,FacebookAI/roberta-base,7,4.4
+software quality assurance,1,meta-llama/Llama-3.1-8B,18,10.1
+software quality assurance,2,Qwen/Qwen2.5-7B,15,8.4
+software quality assurance,3,FacebookAI/roberta-base,11,6.1

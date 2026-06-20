@@ -1,0 +1,323 @@
+model_id,base_id,inference_type,confidence,inference_source,Accept,1. sütun
+187tino/Qwen3-4B-Instruct-2507-heretic,Qwen/Qwen3-4B-Instruct-2507,finetune,high,openai_inference,TRUE,
+Abel252/BriskFO_Coderv1,deepseek-ai/deepseek-coder-1.3b-instruct,adapter,high,openai_inference,TRUE,
+ABrain/NNGPT-UniqueArch-Rag,deepseek-ai/deepseek-coder-7b-instruct-v1.5,finetune,high,openai_inference,TRUE,
+activebus/BERT_Review,google-bert/bert-base-uncased,finetune,high,openai_inference,TRUE,
+Adocados/GTA1-32B-vllm,Salesforce/GTA1-32B,finetune,high,openai_inference,FALSE,MIRROR
+AfricaKing/CodeBERT-02,FacebookAI/roberta-base,finetune,high,openai_inference,FALSE,MIRROR COPPY
+aiplanet/effi-13b-quant,meta-llama/Llama-2-13b,quantized,high,openai_inference,TRUE,ES
+aiqtech/GLM-4.6,zai-org/GLM-4.5,finetune,high,openai_inference,FALSE,mirror coppy
+ajibawa-2023/Code-Llama-3-8B,meta-llama/Llama-3.1-8B-Instruct,finetune,high,openai_inference,TRUE,es
+allenai/open-instruct-opt-6.7b-tulu,facebook/opt-6.7b,finetune,high,openai_inference,TRUE,
+allenai/tulu-7b,meta-llama/Llama-3.1-8B-Instruct,finetune,high,openai_inference,TRUE,
+Alukard284/super-cool-model,bigcode/starcoder,finetune,high,openai_inference,FALSE,MIRROR COPPY
+AMead10/c4ai-command-r-08-2024-awq,CohereLabs/c4ai-command-r-08-2024,quantized,high,openai_inference,TRUE,
+amirMohammadi/Dorna-Llama3-8B-Instruct-Quantized4Bit,PartAI/Dorna-Llama3-8B-Instruct,quantized,high,openai_inference,TRUE,
+ammarnasr/codegen-350M-mono-swift,WithinUsAI/Opus4.7-GODs.Ghost.Codex-4B.GGuF,adapter,high,openai_inference,TRUE,
+ankit-ml11/automerge-codet5,Salesforce/codet5-small,finetune,high,openai_inference,TRUE,
+ArmurAI/L3_8B_Solana_Smart_Contract_Analyser,Lewdiculous/L3-8B-Stheno-v3.2-GGUF-IQ-Imatrix,finetune,high,openai_inference,FALSE,wrong base mdeol
+ashrielbrian/jina-embeddings-v4,Qwen/Qwen2.5-VL-3B-Instruct,finetune,high,openai_inference,TRUE,
+askalgore/Phi-3.5-mini-instruct-heretic,microsoft/Phi-3.5-mini-instruct,finetune,high,openai_inference,TRUE,"ES, DESCENDANT"
+atharvapawar/securix_Llama-2-7B-Chat-GGML,fixie-ai/ultravox-v0_5-llama-3_2-1b,finetune,high,openai_inference,FALSE,
+AventIQ-AI/Code-Generation-Multi-Model,Salesforce/codegen-350M-multi,finetune,high,openai_inference,TRUE,
+Banjiloma/phi-3.5-mini-instruct-pump1_0.0,microsoft/Phi-3.5-mini-instruct,finetune,high,openai_inference,TRUE,
+beowolx/CodeNinja-1.0-OpenChat-7B,openchat/openchat-3.5-1210,finetune,high,openai_inference,TRUE,"say enhanced, renewed, IS"
+bigcode/santacoderpack,bigcode/santacoder,finetune,high,openai_inference,TRUE,
+Bin12345/AutoCoder,Yhhhhhhhhh/deepseeker-coder-6.7b-base-yh,finetune,high,openai_inference,FALSE,"Not a real base model !!!, halusination bevause map the first deepseeker mdoel it found "
+blockblockblock/Llama3-8B-Instruct-Replete-Adapted-bpw2.25-exl2,rombodawg/rombos_Replete-Coder-Llama3-8B,adapter,high,openai_inference,TRUE,
+budecosystem/code-millenials-8b,budecosystem/code-millenials-34b,finetune,high,openai_inference,FALSE,wrongg base model
+budecosystem/genz-13b-v2,meta-llama/Llama-2-13b,finetune,high,openai_inference,TRUE,
+c01zaut/codegemma-7b-it-rk3588-1.1.1,google/codegemma-7b-it,quantized,high,openai_inference,TRUE,ES
+casale-xyz/codestral-vit-mlx,mistralai/Codestral-22B-v0.1,quantized,high,openai_inference,TRUE,
+ChiKoi7/Gemma-2-Llama-Swallow-2b-it-v0.1-Heretic-GGUF,tokyotech-llm/Gemma-2-Llama-Swallow-2b-it-v0.1,finetune,high,openai_inference,TRUE,
+chincyk/PyCodeGen,Salesforce/codegen-350M-mono,finetune,high,openai_inference,TRUE,
+chutesai/Ling-1T-FP8,inclusionAI/Ling-mini-2.0,finetune,high,openai_inference,FALSE,
+claudios/codebert-base,microsoft/codebert-base,finetune,high,openai_inference,TRUE,"his is an unofficial reupload of microsoft/codebert-base in the SafeTensors format using transformers 4.40.1. The goal of this reupload is to prevent older models that are still relevant baselines from becoming stale as a result of changes in HuggingFace. Additionally, I may include minor corrections, such as model max length configuration."
+claudios/cotext-1-cc,razent/cotext-1-cc,finetune,high,openai_inference,FALSE,RE UPLOAD !! 
+Cloudy1225/stackoverflow-roberta-base-sentiment,cardiffnlp/twitter-roberta-base-sentiment,finetune,high,openai_inference,TRUE,
+cminja/deepseek-coder-v2-lite-instruct-GGUF,deepseek-ai/DeepSeek-Coder-V2-Lite-Base,finetune,high,openai_inference,FALSE,NO
+codellama/CodeLlama-7b-hf,fixie-ai/ultravox-v0_5-llama-3_2-1b,finetune,high,openai_inference,FALSE,
+codeparrot/codeparrot-small-complexity-prediction,codeparrot/codeparrot-small-multi,finetune,high,openai_inference,TRUE,ES
+CodeRosetta/CodeRosetta_fortran2cpp_ft,CodeRosetta/CodeRosetta_cpp2cuda_ft,finetune,high,openai_inference,TRUE,
+CohereLabs/c4ai-command-a-03-2025,CohereLabs/c4ai-command-r7b-arabic-02-2025,finetune,high,openai_inference,FALSE,WRONG
+CohereLabs/c4ai-command-r-plus-4bit,CohereLabs/c4ai-command-r-plus,quantized,high,openai_inference,TRUE,ES
+Crystalcareai/CrystalMistral,mistralai/Mistral-7B-Instruct-v0.3,finetune,high,openai_inference,TRUE,
+deep-analysis-research/test-qwen3-32b,Qwen/Qwen2.5-3B-Instruct,finetune,high,openai_inference,TRUE,
+DeepXR/Helion-V2,DeepXR/Helion-V1,finetune,high,openai_inference,FALSE,decrelared base model
+devadigaprathamesh/MistralXGo-7B,mistralai/Mistral-7B-Instruct-v0.3,finetune,high,openai_inference,TRUE,
+developerasaad/Qwen3-0.6B,bachvnju/qwen3-0.6b-coder,quantized,high,openai_inference,TRUE,
+devngho/phi4-jamo-tokenizer,microsoft/phi-4,merge,high,openai_inference,TRUE,ES
+devngho/phi4-jamo-tokenizer,devngho/jamo-tokenizer-exp1,merge,high,openai_inference,TRUE,ES
+DevShubham/Codellama-70B-AWQ,codellama/CodeLlama-70b-hf,quantized,high,openai_inference,TRUE,
+dgtalbug/stable-code-instruct-3b,stabilityai/stable-code-instruct-3b,finetune,high,openai_inference,TRUE,MIRROR COPPY
+Dhruv-Panicker/logpt-gpt2-log-analyzer,openai-community/gpt2,finetune,high,openai_inference,TRUE,
+dongbobo/workspace-snapshot-d60140a3,mm-tool/MyAwesomeModel-v1,finetune,high,openai_inference,FALSE,NOT REAL MODEL
+DunnBC22/distilbert-base-uncased-US_Airline_Twitter_Sentiment_Analysis,distilbert/distilbert-base-uncased,finetune,high,openai_inference,TRUE,
+duyntnet/granite-8b-code-instruct-imatrix-GGUF,ibm-granite/granite-8b-code-base-4k,finetune,high,openai_inference,TRUE,
+duyntnet/Qwen2.5-Coder-1.5B-imatrix-GGUF,Qwen/Qwen2.5-Coder-1.5B,quantized,high,openai_inference,TRUE,
+duyntnet/Qwen2.5-Coder-14B-Instruct-imatrix-GGUF,Qwen/Qwen2.5-Coder-14B-Instruct,quantized,high,openai_inference,TRUE,
+duyntnet/Qwen2.5-Coder-7B-Instruct-imatrix-GGUF,Qwen/Qwen2.5-Coder-7B-Instruct,quantized,high,openai_inference,TRUE,
+elsagranger/VirtualCompiler,codellama/CodeLlama-34b-Instruct-hf,finetune,high,openai_inference,TRUE,based on 34B CodeLlama
+emissary-ai/Python-Tab-Completion-CodeLlama-70b,codellama/CodeLlama-70b-hf,finetune,high,openai_inference,FALSE,mirorr
+ericflo/Llama-3.1-8B-ContinuedTraining2-FFT,meta-llama/Llama-3.1-8B,finetune,high,openai_inference,TRUE,
+ernie-research/ernie-code-560m,lmstudio-community/ERNIE-4.5-21B-A3B-MLX-4bit,finetune,high,openai_inference,FALSE,
+estrogen/c4ai-command-r7b-12-2024,CohereLabs/c4ai-command-r7b-arabic-02-2025,finetune,high,openai_inference,FALSE,dublicate model
+Extremely4606/paligemma24_12_30,google/paligemma-3b-mix-224,finetune,high,openai_inference,TRUE,
+fireballoon/baichuan-vicuna-7b,baichuan-inc/Baichuan-7B,finetune,high,openai_inference,TRUE,ES
+fireballoon/baichuan-vicuna-7b,baichuan-inc/Baichuan-7B,finetune,high,openai_inference,TRUE,
+flagopen/CodeLlama-7b-Python-taco,ego-hf/CodeLlama-7b-Python,finetune,high,openai_inference,TRUE,
+flax-community/gpt-neo-125M-apps-all,EleutherAI/gpt-neo-125m,finetune,high,openai_inference,TRUE,
+FredZhang7/claudegpt-code-logic-debugger-v0.1,mistralai/Codestral-22B-v0.1,quantized,high,openai_inference,TRUE,
+fredzzp/open-dcoder-0.5B,Qwen/Qwen2.5-3B-Instruct,finetune,high,openai_inference,TRUE,IS
+Gambet2026/MiniMax-M2.5,MiniMaxAI/MiniMax-M2.1,finetune,high,openai_inference,FALSE,This is a duplicate model not a lineage 
+ganscs/Qwen3-4B-Instruct-2507-heretic,Qwen/Qwen3-4B-Instruct-2507,finetune,high,openai_inference,TRUE,
+ganscs/Qwen3-4B-Instruct-2507-heretic,Qwen/Qwen3-4B-Instruct-2507,finetune,high,openai_inference,FALSE,
+ginipick/GLM-4.6,zai-org/GLM-4.5,finetune,high,openai_inference,FALSE,MIRROR
+ginipick/MiniMax-M2,MiniMaxAI/MiniMax-M2.7,finetune,high,openai_inference,FALSE,MIRROR
+google/codegemma-2b-GGUF,google/gemma-4-26B-A4B-it,finetune,high,openai_inference,FALSE,wrong
+hasan-toontech/codegen-phaser,Salesforce/codegen-350M-mono,finetune,high,openai_inference,TRUE,
+Hash0x/Roblox-Coder-Llama-7B-v1,codellama/CodeLlama-7b-Instruct-hf,finetune,high,openai_inference,TRUE,es
+hyrinmansoor/qwen3-4b-instruct-2507,Qwen/Qwen3-4B,finetune,high,openai_inference,TRUE,
+ICONNAI/ICONN-e1-Beta,ICONNAI/ICONN-1-Mini-Beta,finetune,high,openai_inference,TRUE,
+InferenceIllusionist/Hyperion-1.5-Mistral-7B-iMat-GGUF,mistralai/Mistral-7B-v0.1,finetune,high,openai_inference,TRUE,
+iamtarun/pycompetitive-codegen350M-qlora,Salesforce/codegen-350M-mono,finetune,high,openai_inference,TRUE,
+ianshank/phi-35-moe-instruct,microsoft/Phi-3.5-vision-instruct,finetune,high,openai_inference,TRUE,FROM CODE
+ibm-granite/granite-20b-code-base-r1.1,ibm-granite/granite-20b-code-base-8k,finetune,high,openai_inference,TRUE,
+ibm-granite/granite-8b-code-base-128k,ibm-granite/granite-8b-code-base-4k,finetune,high,openai_inference,TRUE,
+iMR8/Qwen3-32B,Qwen/Qwen2.5-3B-Instruct,finetune,high,openai_inference,FALSE,MIRROR MODEL
+indischepartij/TinyUltra-4x1.1B-Base-Alpha,TinyLlama/TinyLlama-1.1B-Chat-v1.0,merge,high,openai_inference,TRUE,ES
+indischepartij/TinyUltra-4x1.1B-Base-Alpha,vihangd/DopeyTinyLlama-1.1B-v1,merge,high,openai_inference,TRUE,ES
+indischepartij/TinyUltra-4x1.1B-Base-Alpha,QuixiAI/TinyDolphin-2.8.1-1.1b,merge,high,openai_inference,TRUE,ES
+indischepartij/TinyUltra-4x1.1B-Base-Alpha,Josephgflowers/Tinyllama-Cinder-1.3B-Reason-Test,merge,high,openai_inference,TRUE,
+internlm/internlm2-chat-20b-sft,internlm/internlm2-20b,finetune,high,openai_inference,TRUE,
+ise-uiuc/Magicoder-DS-6.7B,deepseek-ai/deepseek-coder-6.7b-base,finetune,high,openai_inference,TRUE,
+jcordon5/Mistral-7B-cybersecurity-rules,mistralai/Mistral-7B-Instruct-v0.2,finetune,high,openai_inference,FALSE,
+jdeschena/sdtt,kuleshov-group/mdlm-owt,finetune,high,openai_inference,FALSE,
+jncraton/Phi-3-mini-4k-instruct-ct2-int8,microsoft/Phi-3-mini-4k-instruct,finetune,high,openai_inference,TRUE,
+jncraton/Salesforce-.-codegen-350M-mono,Salesforce/codegen-350M-multi,finetune,high,openai_inference,TRUE,
+josephj6802/codereviewer,microsoft/codereviewer,finetune,high,openai_inference,TRUE,
+K00B404/GPT_2_CODE,openai-community/gpt2-medium,finetune,high,openai_inference,TRUE,IS
+kaiiddo/A3ON-1B,kaiiddo/A3ON,finetune,high,openai_inference,TRUE,
+kanchisaw/oxide-compiler-model,TinyLlama/TinyLlama-1.1B-Chat-v1.0,adapter,high,openai_inference,TRUE,
+kanchisaw/oxide-compiler-model,TinyLlama/TinyLlama-1.1B-Chat-v1.0,adapter,high,openai_inference,TRUE,
+kazutaka/Qwen3-4B-Instruct-2507-custom-1,Qwen/Qwen3-4B,finetune,high,openai_inference,TRUE,
+kucaantunes/VGG16Covid19,microsoft/resnet-50,finetune,high,openai_inference,FALSE,
+kumapo/Phi-4-multimodal-instruct,microsoft/Phi-4-multimodal-instruct,finetune,high,openai_inference,TRUE,IS
+kyleavery/Qwen3-4B-Thinking-2507,Qwen/Qwen3-4B,finetune,high,openai_inference,TRUE,
+lafarizo/code_translation_v1,michaelnath/dummy_code_to_code_model,finetune,high,openai_inference,TRUE,
+lamia2462/CodeLlama,codellama/CodeLlama-7b-hf,finetune,high,openai_inference,FALSE,MIRROR COPPY
+Larousquette/Qwen3-4B-Instruct-2507-heretic-v4,Qwen/Qwen3-4B-Instruct-2507,finetune,high,openai_inference,TRUE,
+LeroyDyer/_Spydaz_Web_AI_MistralStar_V2,RichardErkhov/grimjim_-_Mistral-Starling-merge-trial3-7B-gguf,finetune,high,openai_inference,FALSE,
+LeroyDyer/QuietStar_Project,RichardErkhov/grimjim_-_Mistral-Starling-merge-trial3-7B-gguf,finetune,high,openai_inference,FALSE,no
+LH-Tech-AI/htmLLM-124M,openai-community/gpt2,finetune,high,openai_inference,TRUE,IS
+llm-jp/llm-jp-3-172b-beta2,llm-jp/llm-jp-3-172b-beta1,finetune,high,openai_inference,TRUE,
+LLM4APR/CodeLlama-70B_for_NTR,mradermacher/CodeLlama-70b-Instruct-hf-i1-GGUF,finetune,high,openai_inference,FALSE,wrong base model: codellama/CodeLlama-70b-hf
+lmstudio-community/Hyperion-3.0-Mistral-7B-DPO-GGUF,Locutusque/Hyperion-3.0-Mistral-7B-DPO,finetune,high,openai_inference,TRUE,
+localmodels/WizardCoder-15B-V1.0-GPTQ,bigcode/starcoder,finetune,high,openai_inference,FALSE,
+Locutusque/Hercules-3.0-Mistral-7B,mistralai/Mistral-7B-v0.1,finetune,high,openai_inference,TRUE,
+Locutusque/Hercules-4.0-Yi-34B,01-ai/Yi-34B,finetune,high,openai_inference,TRUE,
+Locutusque/Hyperion-1.5-Mistral-7B,mistralai/Mistral-7B-v0.1,finetune,high,openai_inference,TRUE,say finetuned and frim name it make sense its finetuned from M7B
+Locutusque/Hyperion-2.0-Mistral-7B,mistralai/Mistral-7B-v0.1,finetune,high,openai_inference,TRUE,
+Locutusque/hyperion-small-preview,Qwen/Qwen1.5-1.8B,finetune,high,openai_inference,TRUE,
+Locutusque/OpenCerebrum-1.0-7b-DPO,mistral-community/Mistral-7B-v0.2,finetune,high,openai_inference,TRUE,
+Locutusque/OpenCerebrum-1.0-7b-SFT,mistral-community/Mistral-7B-v0.2,finetune,high,openai_inference,TRUE,ES
+Locutusque/OpenCerebrum-2.0-7B,mistral-community/Mistral-7B-v0.2,finetune,high,openai_inference,TRUE,
+lt-asset/Waffle_VLM_WebSight,HuggingFaceM4/VLM_WebSight_finetuned,finetune,high,openai_inference,TRUE,
+m-a-p/OpenCodeInterpreter-DS-6.7B,deepseek-ai/deepseek-coder-6.7b-base,finetune,high,openai_inference,TRUE,
+M4-ai/tau-0.5B,Qwen/Qwen1.5-0.5B,finetune,high,openai_inference,TRUE,
+M4-ai/tau-0.5B-instruct,M4-ai/tau-0.5B,finetune,high,openai_inference,TRUE,"ES, IF"
+M4-ai/tau-0.5B-instruct-DPOP,M4-ai/tau-0.5B,finetune,high,openai_inference,TRUE,
+M4-ai/tau-1.8B,Qwen/Qwen1.5-1.8B,finetune,high,openai_inference,TRUE,
+maddes8cht/stabilityai-stablecode-instruct-alpha-3b-gguf,stabilityai/stablecode-completion-alpha-3b,finetune,high,openai_inference,TRUE,
+matt0xdev/Affine-dark,cyankiwi/Qwen3-Next-80B-A3B-Instruct-AWQ-4bit,finetune,high,openai_inference,FALSE,This is a duplicate model
+michaelfeil/ct2fast-codegen-2B-multi,Salesforce/codegen-2B-multi,quantized,high,openai_inference,TRUE,ES
+michaelfeil/ct2fast-codegen2-1B,Salesforce/codegen2-1B_P,quantized,high,openai_inference,TRUE,
+michaelfeil/ct2fast-starchat-beta,HuggingFaceH4/starchat-beta,quantized,high,openai_inference,TRUE,ES
+microsoft/codebert-base,FacebookAI/roberta-base,finetune,high,openai_inference,TRUE,
+microsoft/GRIN-MoE,microsoft/Phi-3.5-MoE-instruct,finetune,high,openai_inference,FALSE,base
+microsoft/Phi-3-mini-4k-instruct,microsoft/Phi-3.5-mini-instruct,finetune,high,openai_inference,FALSE,
+microsoft/Phi-3-small-128k-instruct,microsoft/Phi-3-small-8k-instruct,finetune,high,openai_inference,FALSE,ROOT MODEL
+microsoft/Phi-3.5-MoE-instruct,microsoft/Phi-3.5-vision-instruct,finetune,high,openai_inference,FALSE,ROOT MODEL
+model-attribution-challenge/codegen-350M-multi,Salesforce/codegen-350M-nl,finetune,high,openai_inference,TRUE,ES
+mrm8488/codebert-base-finetuned-detect-insecure-code,microsoft/codebert-base,finetune,high,openai_inference,TRUE,
+mrm8488/codeBERTaJS,huggingface/CodeBERTa-small-v1,finetune,high,openai_inference,FALSE,say inspired?
+mrm8488/CodeBERTaPy,huggingface/CodeBERTa-small-v1,finetune,high,openai_inference,FALSE,BASE model
+mrSoul7766/gemma-2b-it-python-code-gen-adapter,google/gemma-2b-it,finetune,high,openai_inference,TRUE,
+muhammedAdnan3/LawBuddy,meta-llama/Llama-2-7b-chat-hf,adapter,high,openai_inference,TRUE,"IS, not sure"
+Mungert/AceInstruct-1.5B-GGUF,mradermacher/LLDS-A-GRPO-Qwen2.5-7B-Base-i1-GGUF,finetune,high,openai_inference,FALSE,WRONG
+Nethermind/Mpt-Instruct-DotNet-XS,Nethermind/Mpt-Instruct-DotNet-S,finetune,high,openai_inference,TRUE,
+nextai-team/Moe-3x7b-QA-Code-Inst,nextai-team/Moe-2x7b-QA-Code,finetune,high,openai_inference,TRUE,FROM NAME
+nhatkarit000/my-finetune-nhatkarit-with-SP-SU25-data-v2,sentence-transformers/all-MiniLM-L6-v2,finetune,high,openai_inference,TRUE,
+niansong1996/lever-wikitq-codex,google-t5/t5-large,finetune,high,openai_inference,TRUE,
+nllg/detikzify-v2-8b,meta-llama/Llama-3.1-8B,finetune,high,openai_inference,TRUE,
+NoirZangetsu/Qwen2.5-0.5B-Flutter-2,unsloth/Qwen2.5-Coder-0.5B-Instruct-bnb-4bit,finetune,high,openai_inference,TRUE,
+Nokia/nlgp-natural,openai-community/gpt2,finetune,high,openai_inference,FALSE,
+nold/internlm2-chat-20b-GGUF,internlm/internlm2-chat-20b,quantized,high,openai_inference,TRUE,
+Nondzu/Mistral-7B-codealpaca-lora,mistralai/Mistral-7B-Instruct-v0.1,adapter,high,openai_inference,TRUE,From name
+NTUYG/ComFormer,facebook/bart-base,finetune,high,openai_inference,TRUE,
+nvidia/Minitron-8B-Base,Nitrals-Quants/Nemotron-15b-Thinker-v0.1-Q4_K_M-GGUF,finetune,high,openai_inference,FALSE,
+nvidia/Nemotron-4-340B-Base,nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4,finetune,high,openai_inference,FALSE,base model
+nvidia/prompt-task-and-complexity-classifier,microsoft/deberta-v3-base,finetune,high,openai_inference,TRUE,
+okayjosh/iso25010-qwen2.5-7b-iso25010-lora32,Qwen/Qwen2.5-7B-Instruct,adapter,high,openai_inference,TRUE,
+openbmb/Eurus-70b-nca,openbmb/Eurus-70b-sft,finetune,high,openai_inference,TRUE,ES
+openbmb/Eurus-7b-kto,openbmb/Eurus-7b-sft,finetune,high,openai_inference,TRUE,
+opencsg/opencsg-stable-code-3b-v1,stabilityai/stable-code-3b,finetune,high,openai_inference,TRUE,
+opencsg/opencsg-starcoder2-7b-v0.1,bigcode/starcoder2-3b,finetune,high,openai_inference,TRUE,ES
+OpenMOSE/qwen3-vl-30b-text,Qwen/Qwen3-VL-30B-A3B-Instruct,finetune,high,openai_inference,FALSE,no
+openvoid/prox-7b-sft,mistral-community/Mistral-7B-v0.2,finetune,high,openai_inference,TRUE,
+ordlibrary/DeepSolanaCoder,SkunkworksAI/falcon-180b,finetune,high,openai_inference,TRUE,
+Pasta009/IF-CL-MC-34B,codellama/CodeLlama-34b-Instruct-hf,finetune,high,openai_inference,TRUE,
+patched-codes/patched-coder-34b,TheBloke/CodeLlama-34B-Python-GGUF,finetune,high,openai_inference,FALSE,wrong base model: codellama/CodeLlama-34b-Python-hf
+pblair-basis/Mistral-7B-v0.1,mistralai/Mistral-7B-v0.1,finetune,high,openai_inference,TRUE,IS
+piratos/ct2fast-starchat-beta,bigcode/starcoderplus,finetune,high,openai_inference,TRUE,
+Plaban81/codegen-finetuned-python,meta-llama/Llama-2-7b,finetune,high,openai_inference,TRUE,
+PLM-Team/PLM-1.8B-Base,PLM-Team/PLM-1.8B-Instruct,finetune,high,openai_inference,FALSE,"no, IT INSELF IS A BASE MODEL"
+pranavthombare/Phi-3-mini-4k-instruct,microsoft/Phi-3.5-vision-instruct,finetune,high,openai_inference,FALSE,base mdeol
+PRMMODEL/qwen3-4b,Qwen/Qwen3-4B,finetune,high,openai_inference,TRUE,
+qazimbhat1/Crystal-based-MLLM-7B,AlekseyKorshuk/vicuna-7b,finetune,high,openai_inference,TRUE,
+Qiskit/granite-8b-qiskit,ibm-granite/granite-8b-code-base-4k,finetune,high,openai_inference,TRUE,
+qualcomm/Qwen2.5-7B-Instruct,Qwen/Qwen2.5-7B,finetune,high,openai_inference,TRUE,
+QuantFactory/Minitron-4B-Base-GGUF,nvidia/Minitron-4B-Base,quantized,high,openai_inference,TRUE,IS
+quim-motger/reviewBERT-large,google-bert/bert-large-uncased,finetune,high,openai_inference,TRUE,
+quim-motger/t-frex-bert-base-uncased,google-bert/bert-base-uncased,finetune,high,openai_inference,TRUE,
+QuixiAI/yayi2-30b-llama,wenge-research/yayi2-30b,finetune,high,openai_inference,TRUE,
+Qwen/CodeQwen1.5-7B,Qwen/Qwen1.5-MoE-A2.7B,finetune,high,openai_inference,FALSE,IT IS A BASE MODEL
+Qwen/CodeQwen1.5-7B-AWQ,Qwen/Qwen1.5-MoE-A2.7B,quantized,high,openai_inference,TRUE,
+R0k1e/UltraLink-LM,meta-llama/Llama-2-13b-hf,finetune,high,openai_inference,TRUE,"SAME ARTHITECTURE, ES"
+rainmana/Qwen3-4B-Instruct-2507-heretic,Qwen/Qwen3-4B-Instruct-2507,finetune,high,openai_inference,TRUE,
+Rblxscripter/RblxScripter,openai-community/gpt2,finetune,high,openai_inference,TRUE,
+RedHatAI/granite-4.0-h-small,ibm-granite/granite-4.0-h-small-base,finetune,high,openai_inference,TRUE,
+RedHatAI/starcoder2-7b-quantized.w8a8,bigcode/starcoder2-7b,quantized,high,openai_inference,TRUE,
+renanperes/BERPT,google-bert/bert-base-uncased,finetune,high,openai_inference,TRUE,
+RicardoLee/Llama2-chat-7B-Chinese-withCode3W-LoRA,meta-llama/Llama-2-7b-chat-hf,adapter,high,openai_inference,TRUE,
+RichardErkhov/bigcode_-_tiny_starcoder_py-4bits,bigcode/tiny_starcoder_py,quantized,high,openai_inference,TRUE,
+RichardErkhov/Bin12345_-_AutoCoder_QW_7B-4bits,Qwen/CodeQwen1.5-7B-Chat,quantized,high,openai_inference,TRUE,
+RichardErkhov/cfahlgren1_-_OpenHermes-Llama_3B-gguf,openlm-research/open_llama_3b_v2,quantized,high,openai_inference,TRUE,
+RichardErkhov/codellama_-_CodeLlama-13b-Instruct-hf-gguf,codellama/CodeLlama-13b-Instruct-hf,quantized,high,openai_inference,TRUE,
+RichardErkhov/codellama_-_CodeLlama-34b-Instruct-hf-gguf,codellama/CodeLlama-34b-Instruct-hf,quantized,high,openai_inference,TRUE,
+RichardErkhov/codellama_-_CodeLlama-70b-hf-gguf,codellama/CodeLlama-70b-hf,quantized,high,openai_inference,TRUE,
+RichardErkhov/codellama_-_CodeLlama-7b-Instruct-hf-gguf,codellama/CodeLlama-7b-Instruct-hf,quantized,high,openai_inference,TRUE,
+RichardErkhov/gradientai_-_Meta-Llama-3-8B-bf16-gguf,gradientai/Meta-Llama-3-8B-bf16,quantized,high,openai_inference,TRUE,
+RichardErkhov/HridaAI_-_Hrida-T2SQL-3B-128k-V0.1-gguf,HridaAI/Hrida-T2SQL-3B-128k-V0.1,quantized,high,openai_inference,TRUE,
+RichardErkhov/ibm-granite_-_granite-20b-code-instruct-gguf,ibm-granite/granite-20b-code-base-8k,quantized,high,openai_inference,TRUE,
+RichardErkhov/ibm-granite_-_granite-34b-code-base-8k-gguf,ibm-granite/granite-34b-code-base-8k,quantized,high,openai_inference,TRUE,
+RichardErkhov/ibm-granite_-_granite-3b-code-base-128k-gguf,ibm-granite/granite-3b-code-base-128k,quantized,high,openai_inference,TRUE,
+RichardErkhov/ibm-granite_-_granite-3b-code-instruct-128k-gguf,ibm-granite/granite-3b-code-base-128k,quantized,high,openai_inference,TRUE,
+RichardErkhov/internlm_-_internlm2-chat-7b-gguf,internlm/internlm2-chat-7b,quantized,high,openai_inference,TRUE,
+RichardErkhov/LLM4Binary_-_llm4decompile-22b-v2-gguf,LLM4Binary/llm4decompile-22b-v2,quantized,high,openai_inference,TRUE,
+RichardErkhov/Locutusque_-_Hercules-3.0-Mistral-7B-gguf,Locutusque/Hercules-3.0-Mistral-7B,quantized,high,openai_inference,TRUE,ES
+RichardErkhov/Locutusque_-_Hercules-4.0-Yi-34B-gguf,Locutusque/Hercules-4.0-Yi-34B,quantized,high,openai_inference,TRUE,
+RichardErkhov/Locutusque_-_Llama-3-NeuralHercules-5.0-8B-gguf,meta-llama/Meta-Llama-3-8B,quantized,high,openai_inference,TRUE,
+RichardErkhov/m-a-p_-_OpenCodeInterpreter-DS-1.3B-gguf,deepseek-ai/deepseek-coder-1.3b-base,quantized,high,openai_inference,TRUE,
+RichardErkhov/m-a-p_-_OpenCodeInterpreter-DS-6.7B-gguf,m-a-p/OpenCodeInterpreter-DS-6.7B,quantized,high,openai_inference,TRUE,
+RichardErkhov/m-a-p_-_OpenCodeInterpreter-SC2-3B-gguf,m-a-p/OpenCodeInterpreter-SC2-3B,quantized,high,openai_inference,TRUE,
+RichardErkhov/M4-ai_-_tau-0.5B-instruct-DPOP-4bits,M4-ai/tau-0.5B,quantized,high,openai_inference,TRUE,
+RichardErkhov/MadMarx37_-_deepseek-coder-1.3b-python-peft-awq,deepseek-ai/deepseek-coder-1.3b-base,quantized,high,openai_inference,TRUE,
+RichardErkhov/maharnab_-_gpt2_pycode-4bits,maharnab/gpt2_pycode,quantized,high,openai_inference,TRUE,
+RichardErkhov/MaLA-LM_-_emma-500-llama2-7b-gguf,meta-llama/Llama-2-7b-hf,quantized,high,openai_inference,TRUE,
+RichardErkhov/MaziyarPanahi_-_calme-2.1-llama3.1-70b-gguf,meta-llama/Llama-3.1-70B-Instruct,quantized,high,openai_inference,TRUE,
+RichardErkhov/MaziyarPanahi_-_calme-2.1-qwen2.5-72b-gguf,Qwen/Qwen2.5-72B,quantized,high,openai_inference,TRUE,
+RichardErkhov/MaziyarPanahi_-_calme-2.3-llama3.1-70b-gguf,meta-llama/Llama-3.1-70B-Instruct,quantized,high,openai_inference,TRUE,ES
+RichardErkhov/MaziyarPanahi_-_calme-2.3-llama3.1-70b-gguf,meta-llama/Llama-3.1-70B-Instruct,quantized,high,openai_inference,TRUE,
+RichardErkhov/meta-llama_-_CodeLlama-13b-hf-gguf,meta-llama/CodeLlama-13b-hf,quantized,high,openai_inference,TRUE,
+RichardErkhov/meta-llama_-_CodeLlama-70b-Instruct-hf-gguf,meta-llama/CodeLlama-70b-Instruct-hf,quantized,high,openai_inference,TRUE,
+RichardErkhov/meta-llama_-_CodeLlama-7b-Instruct-hf-gguf,meta-llama/CodeLlama-7b-Instruct-hf,quantized,high,openai_inference,TRUE,
+RichardErkhov/Mr-Vicky-01_-_Gemma-2B-Finetuined-pythonCode-8bits,Mr-Vicky-01/Gemma-2B-Finetuined-pythonCode,quantized,high,openai_inference,TRUE,
+RichardErkhov/mrm8488_-_mistral-7b-ft-AgentInstruct-gguf,mrm8488/mistral-7b-ft-AgentInstruct,quantized,high,openai_inference,TRUE,
+RichardErkhov/neuralmagic_-_Llama-2-7b-evolcodealpaca-4bits,meta-llama/Llama-2-7b-hf,quantized,high,openai_inference,TRUE,
+RichardErkhov/openbmb_-_Eurus-7b-kto-gguf,openbmb/Eurus-7b-kto,quantized,high,openai_inference,TRUE,
+RichardErkhov/openbmb_-_Eurus-7b-sft-gguf,openbmb/Eurus-7b-sft,quantized,high,openai_inference,TRUE,
+RichardErkhov/opencsg_-_opencsg-starcoder2-15b-v0.1-gguf,opencsg/opencsg-starcoder2-15b-v0.1,quantized,high,openai_inference,TRUE,
+RichardErkhov/premai-io_-_prem-1B-SQL-gguf,prem-research/prem-1B-SQL,quantized,high,openai_inference,TRUE,
+RichardErkhov/Qiskit_-_granite-8b-qiskit-gguf,Qiskit/granite-8b-qiskit,quantized,high,openai_inference,TRUE,
+RichardErkhov/Qwen_-_Qwen2.5-Coder-0.5B-awq,Qwen/Qwen2.5-0.5B,quantized,high,openai_inference,TRUE,
+RichardErkhov/Qwen_-_Qwen2.5-Coder-1.5B-Instruct-gguf,Qwen/Qwen2.5-Coder-1.5B,quantized,high,openai_inference,TRUE,
+RichardErkhov/Qwen_-_Qwen2.5-Coder-7B-gguf,Qwen/Qwen2.5-Coder-7B,quantized,high,openai_inference,TRUE,
+RichardErkhov/rombodawg_-_rombos_Replete-Coder-Llama3-8B-gguf,rombodawg/rombos_Replete-Coder-Llama3-8B,quantized,high,openai_inference,TRUE,
+RichardErkhov/SenseLLM_-_ReflectionCoder-CL-34B-gguf,SenseLLM/ReflectionCoder-CL-34B,quantized,high,openai_inference,TRUE,ES
+RichardErkhov/smallcloudai_-_Refact-1_6B-fim-gguf,refactai/Refact-1_6B-fim,quantized,high,openai_inference,TRUE,
+RichardErkhov/stabilityai_-_stablecode-completion-alpha-3b-4k-gguf,stabilityai/stablecode-completion-alpha-3b-4k,quantized,high,openai_inference,TRUE,
+RichardErkhov/TechxGenus_-_CursorCore-Yi-1.5B-gguf,TechxGenus/CursorCore-Yi-1.5B,quantized,high,openai_inference,TRUE,
+RichardErkhov/thesven_-_Aether-Qwen2-0.5B-SFT-v0.0.2-gguf,thesven/Aether-Qwen2-0.5B-SFT-v0.0.2,quantized,high,openai_inference,TRUE,
+RichardErkhov/tuong-nguyen-prd_-_Phi-3.5-mini-128k-instruct-gguf,tuong-nguyen-prd/Phi-3.5-mini-128k-instruct,quantized,high,openai_inference,TRUE,
+RichardErkhov/unsloth_-_Qwen2.5-Coder-1.5B-gguf,unsloth/Qwen2.5-Coder-1.5B,quantized,high,openai_inference,TRUE,
+RichardErkhov/unsloth_-_Qwen2.5-Coder-7B-gguf,Qwen/Qwen2.5-Coder-7B,quantized,high,openai_inference,TRUE,
+RichardErkhov/unsloth_-_Qwen2.5-Coder-7B-Instruct-gguf,unsloth/Qwen2.5-Coder-7B-Instruct,quantized,high,openai_inference,TRUE,
+RichardErkhov/uukuguy_-_speechless-codellama-orca-airoboros-13b-0.10e-gguf,uukuguy/speechless-codellama-orca-airoboros-13b-0.10e,quantized,high,openai_inference,TRUE,
+RichardErkhov/wenbopan_-_Faro-Yi-9B-gguf,wenbopan/Faro-Yi-9B,quantized,high,openai_inference,TRUE,
+RichardErkhov/WisdomShell_-_CodeShell-7B-gguf,WisdomShell/CodeShell-7B,quantized,high,openai_inference,TRUE,
+Robertp423/Qwen3-32B-Devum-Merged,Qwen/Qwen3-32B,merge,high,openai_inference,TRUE,NOT SURE ABOUT THE ADOPTATION TYPE
+sadiqj/camlcoder,replit/replit-code-v1-3b,finetune,high,openai_inference,TRUE,ES
+Salesforce/codegen-16B-multi,Salesforce/codegen-16B-nl,finetune,high,openai_inference,TRUE,
+Salesforce/codegen-350M-nl,Salesforce/codegen-350M-mono,finetune,high,openai_inference,FALSE,
+Salesforce/codet5-base-codexglue-sum-javascript,Salesforce/codet5-base,finetune,high,openai_inference,TRUE,ES
+Salesforce/codet5-base-codexglue-sum-python,Salesforce/codet5-base,finetune,high,openai_inference,TRUE,
+Salesforce/codet5p-220m-bimodal,Salesforce/codet5p-220m,finetune,high,openai_inference,TRUE,IS
+sambanovasystems/codegen-16B-mono-toolbench,Salesforce/codegen-16B-mono,finetune,high,openai_inference,TRUE,
+sambanovasystems/codegen-16B-mono-toolbench,Salesforce/codegen-16B-mono,finetune,high,openai_inference,TRUE,
+sanchit-gandhi/Mistral-7B-Instruct-v0.1,mistralai/Mistral-7B-v0.1,finetune,high,openai_inference,TRUE,"IF, ES"
+SandLogicTechnologies/Gemma-2-9b-it-GGUF,google/gemma-2-9b-it,quantized,high,openai_inference,TRUE,ES
+sarahlintang/IndoBERT,google-bert/bert-base-uncased,finetune,high,openai_inference,TRUE,
+scholasolomon/Phi-3-mini-128k-instruct,microsoft/Phi-3.5-mini-instruct,finetune,high,openai_inference,FALSE,Mirror/copy of
+SebastianBodza/DElefant,malteos/bloom-6b4-clp-german,finetune,high,openai_inference,TRUE,
+SEBIS/code_trans_t5_base_api_generation_multitask_finetune,google-t5/t5-base,finetune,high,openai_inference,TRUE,NES
+SEBIS/code_trans_t5_base_source_code_summarization_python,google-t5/t5-base,finetune,high,openai_inference,TRUE,
+SEBIS/code_trans_t5_base_source_code_summarization_sql_multitask,google-t5/t5-base,finetune,high,openai_inference,TRUE,
+SEBIS/code_trans_t5_small_api_generation,google-t5/t5-small,finetune,high,openai_inference,TRUE,say based on
+SEBIS/code_trans_t5_small_api_generation,google-t5/t5-small,finetune,high,openai_inference,TRUE,
+sh0ck0r/Qwen3-VL-2B-Thinking-heretic,Qwen/Qwen3-VL-2B-Thinking,finetune,high,openai_inference,TRUE,
+shibing624/code-autocomplete-distilgpt2-python,openai-community/gpt2,finetune,high,openai_inference,TRUE,
+Shoriful025/codebert_vulnerability_scanner,microsoft/codebert-base,finetune,high,openai_inference,TRUE,
+Shoriful025/codetransformer-python-s,openai-community/gpt2,finetune,high,openai_inference,TRUE,"IS, COUD BE ADAPTER ALSO"
+shpotes/codegen-350M-mono,Salesforce/codegen-350M-mono,finetune,high,openai_inference,FALSE,MIRROR
+SkyworkAIGC/SkyCode,Narsil/gpt3,finetune,high,openai_inference,FALSE,base model
+sokada/codegen25-7b-multi-gguf-with-dummy-tokenizer,Salesforce/codegen25-7b-multi_P,finetune,high,openai_inference,FALSE,wrong adaptation type quantitantion
+StringChaos/R2E-TestgenAgent,Qwen/Qwen2.5-Coder-32B-Instruct,finetune,high,openai_inference,TRUE,
+Sudhanshu1304/table-extraction,PaddlePaddle/PaddleOCR-VL-1.5-GGUF,finetune,high,openai_inference,FALSE,WRONG
+suka-nlp/Llama_2_finetune,meta-llama/Llama-2-7b-hf,finetune,high,openai_inference,TRUE,
+support-pvelocity/Llama-2-7B-instruct-text2sql,meta-llama/Llama-2-7b-chat-hf,finetune,high,openai_inference,TRUE,
+sureal01/distilgpt2-code-generator,distilbert/distilgpt2,finetune,high,openai_inference,TRUE,
+SYSUSELab/DCS-CodeMistral-7B-It-SupCon-CSN,uukuguy/speechless-code-mistral-7b-v1.0,adapter,high,openai_inference,TRUE,"ES, This is a PEFT adapter"
+SYSUSELab/DCS-DeepSeekCoder-6.7B-It-MNTP,deepseek-ai/deepseek-coder-6.7b-instruct,adapter,high,openai_inference,TRUE,
+SYSUSELab/DCS-Gemma-7B-It-MNTP,google/gemma-7b-it,adapter,high,openai_inference,TRUE,
+SYSUSELab/DCS-Llama2-1.3B-It-MNTP,princeton-nlp/Sheared-LLaMA-1.3B,adapter,high,openai_inference,TRUE,ES
+SYSUSELab/DCS-Qwen2.5-Coder-7B-It-MNTP,Qwen/Qwen2.5-Coder-7B-Instruct,adapter,high,openai_inference,TRUE,
+syzymon/long_llama_code_7b,codellama/CodeLlama-7b-hf,finetune,high,openai_inference,TRUE,ES
+t4gandhi/Mistral-7B-Instruct-v0.2,mistral-community/Mistral-7B-v0.2,finetune,high,openai_inference,TRUE,
+tachyphylaxis/Qwen3-235B-A22B-INT4MIX,Qwen/Qwen2.5-3B-Instruct,finetune,high,openai_inference,TRUE,
+tanujrai/StarCoderBase-1B-GGUF,bigcode/starcoderbase-1b,quantized,high,openai_inference,TRUE,
+Tasfiya025/CodeBERTa-Python-DocGen,FacebookAI/roberta-base,finetune,high,openai_inference,TRUE,
+Tasfiya025/CodeBERTa-Python-DocGenk,FacebookAI/roberta-base,finetune,high,openai_inference,TRUE,
+TechxGenus/starcoder2-15b-instruct,bigcode/starcoder2-15b,finetune,high,openai_inference,TRUE,ES
+TechxGenus/starcoder2-3b-instruct,bigcode/starcoder2-3b,finetune,high,openai_inference,TRUE,ES
+Tele-AI/TeleChat-12B-v2,Tele-AI/telechat-7B,finetune,high,openai_inference,TRUE,
+Tele-AI/TeleChat-1B,Tele-AI/telechat-7B,finetune,high,openai_inference,TRUE,
+TheBloke/starchat-beta-GGML,bigcode/starcoderplus,finetune,high,openai_inference,TRUE,
+TheBloke/tulu-13B-GGML,allenai/tulu-13b,finetune,high,openai_inference,TRUE,
+thelamapi/next-32b,Qwen/Qwen3-0.6B,finetune,high,openai_inference,TRUE,
+thesven/Llama3-8B-SFT-code_bagel-bnb-4bit,meta-llama/Meta-Llama-3-8B-Instruct,finetune,high,openai_inference,TRUE,
+Thireus/Qwen3.5-0.8B-THIREUS-IQ1_BN-SPECIAL_SPLIT,Qwen/Qwen3.5-0.8B,quantized,high,openai_inference,TRUE,ES
+ThoughtFocusAI/CodeGeneration-CodeT5-base,Salesforce/codet5-base,finetune,high,openai_inference,TRUE,
+tokyotech-llm/Swallow-MX-8x7b-NVE-v0.1,mistralai/Mixtral-8x7B-Instruct-v0.1,finetune,high,openai_inference,TRUE,
+TommyZQ/phi-1_5,microsoft/phi-1,finetune,high,openai_inference,FALSE,Mirror coppy of m-phi
+Translsis/qwen3-4b-instruct-2507,Qwen/Qwen3-4B,finetune,high,openai_inference,TRUE,
+Trilogix1/Qwen_Coder_F32,Qwen/Qwen3-Coder-30B-A3B-Instruct,quantized,high,openai_inference,TRUE,
+tripincloud/Cloud-Coder-7B-R,Qwen/Qwen2.5-3B-Instruct,finetune,high,openai_inference,TRUE,is
+Utkarsh524/codellama_misra-c_finetuned_full_model_1,codellama/CodeLlama-7b-Instruct-hf,finetune,high,openai_inference,TRUE,
+uukuguy/speechless-codellama-dolphin-orca-platypus-34b,TheBloke/Phind-CodeLlama-34B-v2-GGUF,finetune,high,openai_inference,TRUE,
+uukuguy/speechless-mistral-7B-v0.2-mixed-1,mistral-community/Mistral-7B-v0.2,finetune,high,openai_inference,TRUE,ES
+Vittal-M/Qwen2.5-3B-MCP-Pentest,Qwen/Qwen2.5-3B,adapter,high,openai_inference,TRUE,ES
+wenge-research/yayi2-30b,chargoddard/llama-2-34b-uncode,finetune,high,openai_inference,FALSE,WRONG
+wexyyyyyy/Qwen3-4B-Instruct-2507-heretic,Qwen/Qwen3-4B-Instruct-2507,finetune,high,openai_inference,TRUE,ES
+ynklab/XCodeBERT,FacebookAI/xlm-roberta-base,finetune,high,openai_inference,TRUE,
+yoniebans/starcoder2-3b-qlora-solidity,bigcode/starcoder2-3b,finetune,high,openai_inference,TRUE,
+YorkieOH10/AlchemistCoder-DS-6.7B-Q8_0-GGUF,internlm/AlchemistCoder-DS-6.7B,quantized,high,openai_inference,TRUE,
+yulan-team/YuLan-Mini-Instruct,yulan-team/YuLan-Mini,finetune,high,openai_inference,TRUE,NAME
+ZahrizhalAli/llama-7b-code-generation,huggyllama/llama-7b,adapter,high,openai_inference,TRUE,
+ZAM-ITI-110/Distil_Bert_V3,distilbert/distilbert-base-cased,finetune,high,openai_inference,TRUE,
+zhengchenphd/ICE-GRT,lmsys/vicuna-13b-v1.5-16k,finetune,high,openai_inference,TRUE,
+zi1k9mgw/Qwen3-32B-heretic,Qwen/Qwen3-32B,finetune,high,openai_inference,TRUE,
+ziyan1119/Qwen3-8B-250424-gptq-32g_new,Qwen/Qwen3-8B,quantized,high,openai_inference,TRUE,
+zjunlp/OneKE,hfl/chinese-alpaca-2-13b,finetune,high,openai_inference,TRUE,
+zjunlp/zhixi-13b-lora,huggyllama/llama-13b,adapter,high,openai_inference,FALSE,Adaptation type correct but base model quastionale
+zooai/nano-1,Qwen/Qwen3-0.6B,quantized,high,openai_inference,TRUE,SAY BASED ON 

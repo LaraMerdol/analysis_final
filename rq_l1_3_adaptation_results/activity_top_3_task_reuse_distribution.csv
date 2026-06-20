@@ -1,0 +1,15 @@
+activity_name,rank,task_id,total_models,Original_count,Original_pct,Fine-tuned_count,Fine-tuned_pct,Quantized_count,Quantized_pct,Adapter_count,Adapter_pct,Merge_count,Merge_pct
+requirements engineering,1,Other Tasks (requirements engineering),27,10,37.04,10,37.04,7,25.93,0,0.0,0,0.0
+requirements engineering,2,software requirement,10,5,50.0,5,50.0,0,0.0,0,0.0,0,0.0
+software design,1,system design,37,18,48.65,8,21.62,8,21.62,2,5.41,1,2.7
+software design,2,design pattern,19,1,5.26,14,73.68,3,15.79,0,0.0,1,5.26
+software design,3,Other Tasks (software design),14,4,28.57,8,57.14,1,7.14,0,0.0,1,7.14
+software implementation,1,code generation,2545,578,22.71,1046,41.1,769,30.22,97,3.81,55,2.16
+software implementation,2,coding,1101,237,21.53,456,41.42,364,33.06,26,2.36,18,1.63
+software implementation,3,code completion,526,105,19.96,184,34.98,213,40.49,19,3.61,5,0.95
+software maintenance,1,code review,80,21,26.25,29,36.25,10,12.5,20,25.0,0,0.0
+software maintenance,2,logging,56,14,25.0,27,48.21,7,12.5,7,12.5,1,1.79
+software maintenance,3,sentiment analysis,45,17,37.78,24,53.33,3,6.67,0,0.0,1,2.22
+software quality assurance,1,vulnerability detection,57,16,28.07,27,47.37,11,19.3,3,5.26,0,0.0
+software quality assurance,2,verification,52,18,34.62,15,28.85,8,15.38,11,21.15,0,0.0
+software quality assurance,3,Other Tasks (software quality assurance),42,17,40.48,15,35.71,4,9.52,6,14.29,0,0.0

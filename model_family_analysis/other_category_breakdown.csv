@@ -1,0 +1,88 @@
+org,n_models,total_descendants,models
+openai,3,23,openai/whisper-large-v2; openai/clip-vit-large-patch14; openai/clip-vit-base-patch32
+LeroyDyer,5,19,LeroyDyer/SpydazWeb_AI_CyberTron_Ultra_7b; LeroyDyer/SpydazWeb_AI_Swahili_Project; LeroyDyer/SpyazWeb_AI_DeepMind_Project
+microsoft,6,18,microsoft/MiniLM-L12-H384-uncased; microsoft/mpnet-base; microsoft/wavecoder-ultra-6.7b
+TroyDoesAI,3,9,TroyDoesAI/Abliterated-Merge-WIP-3; TroyDoesAI/Abliterated-Merge-WIP-2; TroyDoesAI/Abliterated-Merge-WIP
+uukuguy,2,8,uukuguy/speechless-zephyr-code-functionary-7b; uukuguy/speechless-tora-code-7b-v1.0
+prashrex,1,8,prashrex/codegen2
+BSC-LT,2,7,BSC-LT/salamandra-2b; BSC-LT/salamandra-7b
+EssentialAI,1,7,EssentialAI/rnj-1
+fblgit,2,7,fblgit/UNA-TheBeagle-7b-v1; fblgit/una-cybertron-7b-v2-bf16
+pipizhao,2,6,pipizhao/Pandalyst-7B-V1.1; pipizhao/Pandalyst_13B_V1.0
+Xwin-LM,2,6,Xwin-LM/XwinCoder-34B; Xwin-LM/XwinCoder-13B
+facebook,4,5,facebook/opt-350m; facebook/opt-2.7b; facebook/opt-1.3b
+Kwaipilot,1,5,Kwaipilot/KAT-Dev
+WhiteRabbitNeo,3,5,WhiteRabbitNeo/WhiteRabbitNeo-13B-v1; WhiteRabbitNeo/WhiteRabbitNeo-33B-v1.5; WhiteRabbitNeo/WhiteRabbitNeo-33B-v1
+mradermacher,4,4,mradermacher/Viet-Sailor-4B-Instruct-GGUF; mradermacher/oh-dcft-v3.1-claude-3-5-sonnet-20241022-GGUF; mradermacher/zen4-coder-pro-i1-GGUF
+arcee-ai,2,4,arcee-ai/Patent-Instruct-7b; arcee-ai/AFM-4.5B-Base
+openchat,1,4,openchat/openchat_3.5
+OpenLemur,1,4,OpenLemur/lemur-70b-chat-v1
+mixedbread-ai,1,3,mixedbread-ai/mxbai-rerank-base-v1
+refactai,2,3,refactai/Refact-1_6B-fim; refactai/Refact-1_6-base
+andrijdavid,1,3,andrijdavid/Marcoroni-7B-v3-GGUF
+ibm-research,2,3,ibm-research/PowerLM-3b; ibm-research/PowerMoE-3b
+jhu-clsp,1,3,jhu-clsp/ettin-encoder-17m
+TheBloke,1,3,TheBloke/CodeUp-Alpha-13B-HF-GGUF
+IQuestLab,1,3,IQuestLab/IQuest-Coder-V1-40B-Base
+QuixiAI,2,2,QuixiAI/TinyDolphin-2.8.1-1.1b; QuixiAI/WestLake-7B-v2-laser
+intfloat,2,2,intfloat/multilingual-e5-base; intfloat/e5-large-v2
+md-nishat-008,2,2,md-nishat-008/TigerLLM-9B-it; md-nishat-008/TigerLLM-1B-it
+google,2,2,google/efficientnet-b0; google/siglip-so400m-patch14-384
+GSAI-ML,2,2,GSAI-ML/LLaDA-8B-Base; GSAI-ML/LLaDA-8B-Instruct
+budecosystem,2,2,budecosystem/code-millenials-34b; budecosystem/code-millenials-13b
+stepfun-ai,1,2,stepfun-ai/Step-3.5-Flash
+HelpingAI,1,2,HelpingAI/Cipher-20B
+nextai-team,1,2,nextai-team/Moe-2x7b-QA-Code
+NoesisLab,2,2,NoesisLab/Kai-3B-Instruct; NoesisLab/Kai-0.35B-Instruct
+senseable,2,2,senseable/WestLake-7B-v2; senseable/33x-coder
+Nitral-AI,2,2,Nitral-AI/Hathor_Sofit-L3-8B-v1; Nitral-AI/Poppy_Porpoise-0.72-L3-8B
+prem-research,1,2,prem-research/prem-1B-SQL
+pdelobelle,1,1,pdelobelle/robbert-v2-dutch-ner
+yulan-team,1,1,yulan-team/YuLan-Mini
+prithivMLmods,1,1,prithivMLmods/Triangulum-10B-it
+lodrick-the-lafted,1,1,lodrick-the-lafted/Olethros-8B
+lightonai,1,1,lightonai/ColBERT-Zero
+yam-peleg,1,1,yam-peleg/Experiment24-7B
+michaelnath,1,1,michaelnath/dummy_code_to_code_model
+vngrs-ai,1,1,vngrs-ai/Kumru-2B-Base
+ultralyticsplus,1,1,ultralyticsplus/yolov8s
+vanillaOVO,1,1,vanillaOVO/supermario_v2
+soka0000,1,1,soka0000/vclm-korean-7b
+trillionlabs,1,1,trillionlabs/Tri-21B
+nativemind,1,1,nativemind/shridhar_8k
+rohitnagareddy,1,1,rohitnagareddy/AdbhutMOE
+sapienzanlp,1,1,sapienzanlp/Minerva-7B-base-v1.0
+semcoder,1,1,semcoder/semcoder_1030
+llm-agents,1,1,llm-agents/tora-code-7b-v1.0
+codeparrot,1,1,codeparrot/codeparrot-small-multi
+kuleshov-group,1,1,kuleshov-group/mdlm-owt
+RthItalia,1,1,RthItalia/PINDARO-AI-CODE
+ClueAI,1,1,ClueAI/ChatYuan-large-v1
+DIvest1ng,1,1,DIvest1ng/LogBert
+Dream-org,1,1,Dream-org/Dream-Coder-v0-Instruct-7B
+Endevor,1,1,Endevor/InfinityRP-v1-7B
+EuroBERT,1,1,EuroBERT/EuroBERT-210m
+FelixChao,1,1,FelixChao/Sectumsempra-7B-DPO
+Hastagaras,1,1,Hastagaras/Jamet-8B-L3-MK.V-Blackroot
+HelloKKMe,1,1,HelloKKMe/GTA1-7B
+LH-Tech-AI,1,1,LH-Tech-AI/Apex-1-Instruct-350M
+LLM360,1,1,LLM360/Crystal
+LLM4Binary,1,1,LLM4Binary/llm4decompile-6.7b-v1.5
+Maincode,1,1,Maincode/Maincoder-1B
+Pinkstack,1,1,Pinkstack/Fijik1.5-2.6b-a380m-base
+StentorLabs,1,1,StentorLabs/Stentor-30M
+indobenchmark,1,1,indobenchmark/indobert-lite-base-p2
+Ultralytics,1,1,Ultralytics/YOLO11
+WisdomShell,1,1,WisdomShell/CodeShell-7B
+a-m-team,1,1,a-m-team/AM-Thinking-v1
+aiXcoder,1,1,aiXcoder/aixcoder-7b-base
+amaye15,1,1,amaye15/autoencoder
+athirdpath,1,1,athirdpath/NSFW_DPO_Noromaid-7b
+autogluon,1,1,autogluon/mitra-regressor
+black-forest-labs,1,1,black-forest-labs/FLUX.1-dev
+codefuse-ai,1,1,codefuse-ai/CodeFuse-13B
+BarryFutureman,1,1,BarryFutureman/WildMarcoroni-Variant1-7B
+h2oai,1,1,h2oai/h2o-danube-1.8b-base
+huawei-noah,1,1,huawei-noah/TinyBERT_General_4L_312D
+inceptionai,1,1,inceptionai/jais-30b-v1
+zjunlp,1,1,zjunlp/knowlm-13b-base-v1.0

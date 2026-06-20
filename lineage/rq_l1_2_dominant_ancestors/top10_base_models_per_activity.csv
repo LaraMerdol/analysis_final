@@ -1,0 +1,51 @@
+se_activity,rank,base_model,n_derived_models,share_pct
+requirements engineering,1,DeepPavlov/rubert-base-cased,2,9.5
+requirements engineering,2,meta-llama/Llama-3.1-8B,2,9.5
+requirements engineering,3,openai/gpt-oss-20b,2,9.5
+requirements engineering,4,google-bert/bert-base-uncased,2,9.5
+requirements engineering,5,Qwen/Qwen3-4B-Base,1,4.8
+requirements engineering,6,Salesforce/codet5-base,1,4.8
+requirements engineering,7,answerdotai/ModernBERT-large,1,4.8
+requirements engineering,8,distilbert/distilbert-base-cased,1,4.8
+requirements engineering,9,FacebookAI/roberta-base,1,4.8
+requirements engineering,10,google/gemma-2-9b,1,4.8
+software design,1,Qwen/Qwen3-4B-Base,4,8.2
+software design,2,Qwen/Qwen2.5-7B,4,8.2
+software design,3,mistralai/Mistral-7B-v0.1,3,6.1
+software design,4,Qwen/Qwen2.5-14B,3,6.1
+software design,5,Qwen/Qwen2.5-32B,3,6.1
+software design,6,deepseek-ai/deepseek-coder-6.7b-base,3,6.1
+software design,7,Qwen/Qwen3-8B-Base,3,6.1
+software design,8,01-ai/Yi-Coder-9B,2,4.1
+software design,9,microsoft/codebert-base,2,4.1
+software design,10,deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B,2,4.1
+software implementation,1,Qwen/Qwen2.5-7B,106,4.0
+software implementation,2,mistralai/Mistral-7B-v0.1,93,3.5
+software implementation,3,meta-llama/Llama-3.1-8B,81,3.0
+software implementation,4,Qwen/Qwen3-0.6B-Base,79,3.0
+software implementation,5,Qwen/Qwen2.5-14B,67,2.5
+software implementation,6,Qwen/Qwen2.5-1.5B,61,2.3
+software implementation,7,codellama/CodeLlama-7b-hf,57,2.1
+software implementation,8,Qwen/Qwen3-4B-Base,56,2.1
+software implementation,9,Qwen/Qwen3-1.7B-Base,54,2.0
+software implementation,10,Qwen/Qwen2.5-32B,52,1.9
+software maintenance,1,Qwen/Qwen2.5-7B,11,7.7
+software maintenance,2,google-bert/bert-base-uncased,7,4.9
+software maintenance,3,distilbert/distilbert-base-uncased,6,4.2
+software maintenance,4,Qwen/Qwen3-4B-Base,4,2.8
+software maintenance,5,FacebookAI/roberta-base,4,2.8
+software maintenance,6,meta-llama/Llama-3.1-8B,4,2.8
+software maintenance,7,Qwen/Qwen3-8B-Base,4,2.8
+software maintenance,8,deepseek-ai/deepseek-coder-6.7b-base,4,2.8
+software maintenance,9,mistralai/Mistral-7B-v0.3,3,2.1
+software maintenance,10,codellama/CodeLlama-7b-hf,3,2.1
+software quality assurance,1,meta-llama/Llama-3.1-8B,17,10.0
+software quality assurance,2,Qwen/Qwen2.5-7B,15,8.8
+software quality assurance,3,Qwen/Qwen2.5-3B,7,4.1
+software quality assurance,4,microsoft/codebert-base,6,3.5
+software quality assurance,5,google-bert/bert-base-uncased,6,3.5
+software quality assurance,6,FacebookAI/roberta-base,4,2.4
+software quality assurance,7,codellama/CodeLlama-7b-hf,4,2.4
+software quality assurance,8,Qwen/Qwen3.5-2B-Base,3,1.8
+software quality assurance,9,Qwen/Qwen2.5-0.5B,3,1.8
+software quality assurance,10,Salesforce/codet5p-220m,3,1.8
