@@ -1,6 +1,0 @@
-activity_name,n_models,mean_depth,median_depth,max_depth,pct_depth_0,pct_depth_1,pct_depth_2plus
-requirements engineering,30,0.97,1.00,2,33.33,36.67,30.00
-software design,69,1.61,2.00,5,27.54,18.84,53.62
-software implementation,3636,1.43,1.00,26,23.02,39.22,37.76
-software maintenance,221,1.31,1.00,6,28.51,32.58,38.91
-software quality assurance,261,1.24,1.00,5,31.42,28.35,40.23

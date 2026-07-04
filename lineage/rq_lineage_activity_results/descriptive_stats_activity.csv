@@ -1,6 +1,0 @@
-activity_name,n,mean,median,std,min,max,q25,q75,skew,pct_zero,iqr
-requirements engineering,31,0.839,1.000,0.820,0,4,0.000,1.000,1.865,32.258,1.000
-software design,71,1.408,1.000,1.226,0,5,0.000,2.000,0.410,30.986,2.000
-software implementation,3742,1.243,1.000,1.290,0,25,0.000,2.000,3.414,28.461,2.000
-software maintenance,225,1.107,1.000,1.190,0,7,0.000,2.000,1.442,36.444,2.000
-software quality assurance,267,1.202,1.000,1.291,0,7,0.000,2.000,1.320,36.330,2.000
